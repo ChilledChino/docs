@@ -54,7 +54,7 @@
         "type": "fix",
         "scope": "bot",
         "text": "Starboard keeps private messages private",
-        "desc": "A starred message is only copied to a starboard channel when nobody can read it there who could not read the original channel, including members who were blocked from it personally. A copy that becomes unsafe is removed, and copies are checked again when roles or channel permissions change, including copies left in a board you moved or turned off. A removal that fails is retried until it works. Copies from before this release are located and checked too.",
+        "desc": "A starred message is only copied to a starboard channel when nobody can read it there who could not read the original channel, including members who were blocked from it personally. A copy that becomes unsafe is removed, and copies are checked again when roles or channel permissions change, including copies left in a board you moved or turned off. A removal that fails is retried until it works. Copies from before this release are located and checked too. Copies that cannot be found are listed in the Starboard panel so a manager can point to their channel.",
         "timestamp": "2026-11-20T10:41:14Z"
       },
       {
