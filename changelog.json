@@ -10,9 +10,16 @@
     "changes": [
       {
         "type": "feat",
+        "scope": "dashboard",
+        "text": "Easier ways around the dashboard",
+        "desc": "Chino's logo at the top of the server list takes you back to the main site, and the path at the top of each page can be clicked to go back a level. Ctrl K now also finds the main site's pages and, as you type, pages of every server you manage.",
+        "timestamp": "2026-11-20T13:11:00Z"
+      },
+      {
+        "type": "feat",
         "scope": "ai",
         "text": "Server knowledge crawls documentation sites and converts to Markdown",
-        "desc": "Web page knowledge sources now convert HTML to clean Markdown with headings and code blocks. Pointing to a documentation root automatically checks sitemaps (including sitemap indexes) or crawls subpages up to 50 pages and 8 hops deep, citing exact subpage links with a rich inspector on the dashboard. A slow site can no longer hold up other servers' refreshes, a refresh that cannot read every page keeps the pages it missed, and a refresh cut off by a restart is picked up again.",
+        "desc": "Web page knowledge sources now convert HTML to clean Markdown with headings and code blocks. Pointing to a documentation root automatically checks sitemaps (including sitemap indexes) or crawls subpages up to 50 pages and 8 hops deep, citing exact subpage links with a rich inspector on the dashboard. A slow site can no longer hold up other servers' refreshes, a refresh that cannot read every page keeps the pages it missed, and a refresh cut off by a restart is picked up again. A website source keeps answering from its last good copy while it refreshes or if the site is down.",
         "timestamp": "2026-11-20T11:21:00Z"
       },
       {
@@ -47,7 +54,7 @@
         "type": "fix",
         "scope": "bot",
         "text": "Starboard keeps private messages private",
-        "desc": "A starred message is only copied to a starboard channel when nobody can read it there who could not read the original channel, including members who were blocked from it personally. A copy that becomes unsafe is removed, and copies are checked again when roles or channel permissions change, including copies left in a board you moved or turned off. A removal that fails is retried until it works.",
+        "desc": "A starred message is only copied to a starboard channel when nobody can read it there who could not read the original channel, including members who were blocked from it personally. A copy that becomes unsafe is removed, and copies are checked again when roles or channel permissions change, including copies left in a board you moved or turned off. A removal that fails is retried until it works. Copies from before this release are located and checked too.",
         "timestamp": "2026-11-20T10:41:14Z"
       },
       {
