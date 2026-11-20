@@ -10,6 +10,55 @@
     "changes": [
       {
         "type": "fix",
+        "scope": "bot",
+        "text": "Starboard keeps private messages private",
+        "desc": "A starred message is only copied to a starboard channel when nobody can read it there who could not read the original channel.",
+        "timestamp": "2026-11-20T10:41:14Z"
+      },
+      {
+        "type": "fix",
+        "scope": "analytics",
+        "text": "Analytics keep the history you chose",
+        "desc": "Each server's own retention setting is used when old statistics are cleared, within what its plan allows, including servers that turned collection off.",
+        "timestamp": "2026-11-20T10:41:14Z"
+      },
+      {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Recordings are cleaned up more reliably",
+        "desc": "A recording is deleted only after a late playback upload can finish, a merged file can be rebuilt after someone opts out, and one unreachable recorder no longer holds up deleting other meetings.",
+        "timestamp": "2026-11-20T10:41:14Z"
+      },
+      {
+        "type": "fix",
+        "scope": "together",
+        "text": "Plan Together invites, edits and reminders hold up under load",
+        "desc": "An invite cannot admit more people than a plan holds or after it was revoked, an old edit can no longer undo an archive, and someone removed from a plan stops getting its reminders.",
+        "timestamp": "2026-11-20T10:41:14Z"
+      },
+      {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Deleted shop roles are refunded",
+        "desc": "If a role bought in the shop is deleted before it could be given, the purchase is refunded instead of staying pending.",
+        "timestamp": "2026-11-20T10:41:14Z"
+      },
+      {
+        "type": "fix",
+        "scope": "moderation",
+        "text": "Ghost pings are caught on quick deletes",
+        "desc": "A message that mentions someone and is deleted right away is now detected even when the database is slow.",
+        "timestamp": "2026-11-20T10:41:14Z"
+      },
+      {
+        "type": "fix",
+        "scope": "automations",
+        "text": "Joins and role changes are not crowded out",
+        "desc": "During a busy period messages can no longer fill the whole automation queue, so rules for joins and role changes still run, and dropped events are logged.",
+        "timestamp": "2026-11-20T10:41:14Z"
+      },
+      {
+        "type": "fix",
         "scope": "ai",
         "text": "Keep completed chat turns in order",
         "desc": "A chat waits for its current request to finish saving before accepting another message, so overlapping requests cannot overwrite a recent turn.",
