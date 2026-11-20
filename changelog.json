@@ -12,14 +12,14 @@
         "type": "feat",
         "scope": "ai",
         "text": "Server knowledge crawls documentation sites and converts to Markdown",
-        "desc": "Web page knowledge sources now convert HTML to clean Markdown with headings and code blocks. Pointing to a documentation root automatically checks sitemaps or crawls subpages up to 50 pages and 8 hops deep, citing exact subpage links with a rich inspector on the dashboard.",
+        "desc": "Web page knowledge sources now convert HTML to clean Markdown with headings and code blocks. Pointing to a documentation root automatically checks sitemaps (including sitemap indexes) or crawls subpages up to 50 pages and 8 hops deep, citing exact subpage links with a rich inspector on the dashboard. A slow site can no longer hold up other servers' refreshes, a refresh that cannot read every page keeps the pages it missed, and a refresh cut off by a restart is picked up again.",
         "timestamp": "2026-11-20T11:21:00Z"
       },
       {
         "type": "fix",
         "scope": "bot",
         "text": "Voice room join codes respect the blacklist",
-        "desc": "Someone the room's owner blocked can no longer get in with a code. Codes are now long and random, wrong guesses are limited, rooms without a user limit accept joins again, and two people claiming the same room can no longer both win.",
+        "desc": "Someone blocked from the room, including a room you claimed, can no longer get in with a code. Codes are now long and random, wrong guesses are limited, rooms without a user limit accept joins again, and two people claiming the same room can no longer both win.",
         "timestamp": "2026-11-20T11:12:46Z"
       },
       {
@@ -47,7 +47,7 @@
         "type": "fix",
         "scope": "bot",
         "text": "Starboard keeps private messages private",
-        "desc": "A starred message is only copied to a starboard channel when nobody can read it there who could not read the original channel, including members who were blocked from it personally. A copy that becomes unsafe is removed.",
+        "desc": "A starred message is only copied to a starboard channel when nobody can read it there who could not read the original channel, including members who were blocked from it personally. A copy that becomes unsafe is removed, and copies are checked again when roles or channel permissions change.",
         "timestamp": "2026-11-20T10:41:14Z"
       },
       {
