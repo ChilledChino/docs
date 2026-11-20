@@ -11,8 +11,36 @@
       {
         "type": "fix",
         "scope": "bot",
+        "text": "Voice room join codes respect the blacklist",
+        "desc": "Someone the room's owner blocked can no longer get in with a code. Codes are now long and random, wrong guesses are limited, rooms without a user limit accept joins again, and two people claiming the same room can no longer both win.",
+        "timestamp": "2026-11-20T11:12:46Z"
+      },
+      {
+        "type": "fix",
+        "scope": "bot",
+        "text": "A recorder outage no longer cuts off the end of a meeting",
+        "desc": "When a recording is stopped while the recorder is briefly unreachable, Chino waits for the last audio to upload and marks a gap if it never does.",
+        "timestamp": "2026-11-20T11:12:46Z"
+      },
+      {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Birthday announcements and roles are retried",
+        "desc": "A short Discord error no longer costs a member their announcement or role for the year. A message that was delivered is never sent twice.",
+        "timestamp": "2026-11-20T11:12:46Z"
+      },
+      {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Reaction role clean-up no longer shows an error",
+        "desc": "Clicking a reaction role whose last role was deleted removes the panel and answers the click normally.",
+        "timestamp": "2026-11-20T11:12:46Z"
+      },
+      {
+        "type": "fix",
+        "scope": "bot",
         "text": "Starboard keeps private messages private",
-        "desc": "A starred message is only copied to a starboard channel when nobody can read it there who could not read the original channel.",
+        "desc": "A starred message is only copied to a starboard channel when nobody can read it there who could not read the original channel, including members who were blocked from it personally. A copy that becomes unsafe is removed.",
         "timestamp": "2026-11-20T10:41:14Z"
       },
       {
@@ -33,7 +61,7 @@
         "type": "fix",
         "scope": "together",
         "text": "Plan Together invites, edits and reminders hold up under load",
-        "desc": "An invite cannot admit more people than a plan holds or after it was revoked, an old edit can no longer undo an archive, and someone removed from a plan stops getting its reminders.",
+        "desc": "An invite cannot admit more people than a plan holds or after it was revoked, an old edit can no longer undo an archive, and someone removed from a plan, or a plan that is archived, stops getting its reminders.",
         "timestamp": "2026-11-20T10:41:14Z"
       },
       {
