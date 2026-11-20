@@ -9,6 +9,13 @@
     "summary": "Voice recordings, auto-renewing premium with fair upgrades and downgrades, your plan on the home page, and many reliability fixes.",
     "changes": [
       {
+        "type": "feat",
+        "scope": "ai",
+        "text": "Server knowledge crawls documentation sites and converts to Markdown",
+        "desc": "Web page knowledge sources now convert HTML to clean Markdown with headings and code blocks. Pointing to a documentation root automatically checks sitemaps or crawls subpages up to 50 pages and 8 hops deep, citing exact subpage links with a rich inspector on the dashboard.",
+        "timestamp": "2026-11-20T11:21:00Z"
+      },
+      {
         "type": "fix",
         "scope": "bot",
         "text": "Voice room join codes respect the blacklist",
