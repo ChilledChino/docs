@@ -217,6 +217,27 @@
         "text": "Make recording opt-outs more reliable",
         "desc": "Concurrent opt-outs use the latest participant list, and removal of stored playback files is retried if storage is unavailable.",
         "timestamp": "2026-11-20T07:08:08Z"
+      },
+      {
+        "type": "fix",
+        "scope": "ai",
+        "text": "Quieter mentions in servers with AI off",
+        "desc": "Mentioning Chino in a server with AI off no longer shows Chino typing before the notice. The server_id option of /ask now works only in DMs, as its description says.",
+        "timestamp": "2026-11-21T07:09:21Z"
+      },
+      {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Reference pages stay up while they are rewritten",
+        "desc": "Rewriting the reference pages from the admin panel keeps the current pages until the new ones are ready, and readers no longer wait while they are written.",
+        "timestamp": "2026-11-21T07:09:21Z"
+      },
+      {
+        "type": "fix",
+        "scope": "dashboard",
+        "text": "Premium page stays fast when the plan list is unreachable",
+        "desc": "If the plan list cannot be loaded, the Premium page keeps showing the last copy for a minute instead of waiting on every visit.",
+        "timestamp": "2026-11-21T07:09:21Z"
       }
     ]
   },
