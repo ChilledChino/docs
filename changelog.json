@@ -124,7 +124,7 @@
         "type": "feat",
         "scope": "dashboard",
         "text": "Premium renews automatically",
-        "desc": "Premium is now a monthly PayPal subscription. Upgrading charges only the difference for the rest of the month and switches at once, downgrading switches when your paid month ends, and cancelling stops future charges while you keep what you paid for. If a payment fails, premium stays on for a few days while PayPal retries. If you paid month by month, you can turn on auto-renew without paying twice.",
+        "desc": "Premium is now a monthly PayPal subscription. Upgrading charges only the difference for the rest of the month and switches at once, downgrading switches when your paid month ends, and cancelling stops future charges while you keep what you paid for. If a payment fails, premium stays on for a few days while PayPal retries. If you paid month by month, you can turn on auto-renew without paying twice. If you pay an older price, an upgrade charges the difference from what you really pay, and money returned for a plan you already replaced no longer ends your current one.",
         "timestamp": "2026-11-20T08:50:39Z"
       },
       {
@@ -138,7 +138,7 @@
         "type": "feat",
         "scope": "bot",
         "text": "Billing control panel for the owner",
-        "desc": "The admin panel lists every subscriber and their billing history, and lets the owner set prices, give premium for a chosen period, cancel auto-renew and refund the last payment.",
+        "desc": "The admin panel lists every subscriber and their billing history, and lets the owner set prices, give premium for a chosen period, cancel auto-renew and refund the last payment. Extending a gift adds days after the current end and never shortens or lowers time someone paid for, and a refund only ends premium when the owner chooses so.",
         "timestamp": "2026-11-20T08:50:39Z"
       },
       {
