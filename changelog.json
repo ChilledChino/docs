@@ -11,6 +11,13 @@
       {
         "type": "feat",
         "scope": "dashboard",
+        "text": "Preview of the new Aserith home page at /beta",
+        "desc": "ChilledChino is becoming Aserith. A first look at the new space-themed home page is at /beta, with the animated sanctuary in the hero. The current home page stays as it is for now.",
+        "timestamp": "2026-11-21T06:03:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "dashboard",
         "text": "Easier ways around the dashboard",
         "desc": "Chino's logo at the top of the server list takes you back to the main site, and the path at the top of each page can be clicked to go back a level. Ctrl K now also finds the main site's pages and, as you type, pages of every server you manage.",
         "timestamp": "2026-11-20T13:11:00Z"
