@@ -9,11 +9,18 @@
     "summary": "Voice recordings, auto-renewing premium with fair upgrades and downgrades, your plan on the home page, and many reliability fixes.",
     "changes": [
       {
-        "type": "feat",
+        "type": "change",
         "scope": "dashboard",
-        "text": "Preview of the new Aserith home page at /beta",
-        "desc": "ChilledChino is becoming Aserith. A first look at the new space-themed home page is at /beta, with the animated sanctuary in the hero. The current home page stays as it is for now.",
-        "timestamp": "2026-11-21T06:03:00Z"
+        "text": "A new default look for the workspace",
+        "desc": "The chat and dashboard have a new default theme, Midnight: a navy night sky with a lavender accent, rounder controls and a serif for page titles. Your own colour choice is kept, and the other themes work as before.",
+        "timestamp": "2026-11-21T10:30:00Z"
+      },
+      {
+        "type": "change",
+        "scope": "ai",
+        "text": "A calmer chat page",
+        "desc": "Conversation search now sits behind a small magnifier until you have enough chats to need it, the usage panel starts closed, and the orb steps aside in a conversation unless Chino is working on a reply. Its colours now stay close to your theme.",
+        "timestamp": "2026-11-21T10:30:00Z"
       },
       {
         "type": "feat",
