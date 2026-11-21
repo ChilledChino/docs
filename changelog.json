@@ -238,6 +238,13 @@
         "text": "Premium page stays fast when the plan list is unreachable",
         "desc": "If the plan list cannot be loaded, the Premium page keeps showing the last copy for a minute instead of waiting on every visit.",
         "timestamp": "2026-11-21T07:09:21Z"
+      },
+      {
+        "type": "change",
+        "scope": "dashboard",
+        "text": "Subscription page moves into the dashboard",
+        "desc": "Your plan, renewal, orders and premium history now open at /me/subscription inside the dashboard, next to your other personal pages. Old links still work. The Account, Security and Subscription buttons in Discord open the new pages.",
+        "timestamp": "2026-11-21T07:29:06Z"
       }
     ]
   },

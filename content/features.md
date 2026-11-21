@@ -88,7 +88,7 @@ Every live feature in ChilledChino, ranked from most important to least importan
 | Feature | What it does | Discord | Web |
 |---|---|---|---|
 | [**3-Level RBAC**](/docs/admin/permissions) | `None` / `Read` / `Write` per role or member across [delegable modules](/docs/reference/permissions) | Enforced in panels | `/dashboard/<id>/permissions` |
-| [**User-Owned Premium**](/docs/admin/plans) | 5 tiers (Free to Luminary), monthly auto-renew, shared to servers ([up to date data](/docs/reference/pricing)) | [`/account`](/docs/reference/commands) (`premium`) | `/premium`, `/user/subscription` |
+| [**User-Owned Premium**](/docs/admin/plans) | 5 tiers (Free to Luminary), monthly auto-renew, shared to servers ([up to date data](/docs/reference/pricing)) | [`/account`](/docs/reference/commands) (`premium`) | `/premium`, `/me/subscription` |
 | [**Backup & Revisions**](/docs/admin/backup-revisions) | Export/import server settings JSON + draft/publish/rollback history | - | `/dashboard/<id>/insights` |
 | [**Tickets & Feedback**](/docs/support/tickets) | Submit bugs/feedback and reply via web or Discord DMs | [`/report`](/docs/reference/commands), [`/tickets`](/docs/reference/commands) | `/feedback`, `/tickets` |
 
