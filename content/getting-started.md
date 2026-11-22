@@ -29,3 +29,5 @@ Server AI starts **off** until an admin configures it. Until then Chino does not
 
 - Use the **Ask Chino** assistant on `/docs` to search documentation or jump to dashboard pages.
 - Submit a bug report or feature request with [`/report`](/docs/reference/commands) in Discord or on `/feedback` (see [Bug Reports, Feedback & Tickets](/docs/support/tickets)).
+
+Not sure where to start? See [I want to...](/docs/goals) for quick recipes by goal.

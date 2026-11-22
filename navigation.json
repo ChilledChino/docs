@@ -13,6 +13,11 @@
     },
     {
       "type": "page",
+      "name": "I want to...",
+      "url": "/docs/goals"
+    },
+    {
+      "type": "page",
       "name": "Master Feature List",
       "url": "/docs/features"
     },
