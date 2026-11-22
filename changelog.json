@@ -10,6 +10,41 @@
     "changes": [
       {
         "type": "feat",
+        "scope": "bot",
+        "text": "Chino says hello and shares tips",
+        "desc": "When Chino joins a server it posts one short message on how to start, with a link to that server’s dashboard. After /play, /ban, /warn or /ask it may add a one-line tip about a related feature, at most once a day per tip.",
+        "timestamp": "2026-11-22T04:00:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "A setup checklist for your server",
+        "desc": "Each server’s dashboard now shows how many features are set up and links to the ones that are not, such as modlogs, greetings, roles, leveling, auto responses and giveaways.",
+        "timestamp": "2026-11-22T04:00:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "ai",
+        "text": "Ask what Chino can do for your server",
+        "desc": "The chat now suggests asking what Chino can do for your server, as a quick tour of its features.",
+        "timestamp": "2026-11-22T04:00:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "docs",
+        "text": "An “I want to…” page in the docs",
+        "desc": "Short recipes for common goals, such as stopping raids, welcoming members or running a support desk, each pointing to the right command or dashboard page.",
+        "timestamp": "2026-11-22T04:00:00Z"
+      },
+      {
+        "type": "fix",
+        "scope": "dashboard",
+        "text": "Support desk preview plays on Safari",
+        "desc": "The support desk recording on the home page now has an MP4 version, so it plays on Safari and older iPhones.",
+        "timestamp": "2026-11-22T04:00:00Z"
+      },
+      {
+        "type": "feat",
         "scope": "dashboard",
         "text": "A welcome page after you add Chino to a server",
         "desc": "After you add Chino, Discord now brings you back to the site with a short welcome: a link straight to that server’s dashboard and the first three things to try. If you cancel the invite, the page says nothing was added.",
