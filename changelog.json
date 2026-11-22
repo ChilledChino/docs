@@ -252,6 +252,48 @@
         "text": "Subscription page moves into the dashboard",
         "desc": "Your plan, renewal, orders and premium history now open at /me/subscription inside the dashboard, next to your other personal pages. Old links still work. The Account, Security and Subscription buttons in Discord open the new pages.",
         "timestamp": "2026-11-21T07:29:06Z"
+      },
+      {
+        "type": "feat",
+        "scope": "moderation",
+        "text": "Ban appeals on the web",
+        "desc": "Banned members can sign in on the site and appeal a ban, once per server, with the questions your server sets. Moderators review appeals in the dashboard; accepting one unbans the member. Turn it on under Ban appeals.",
+        "timestamp": "2026-11-22T03:15:13Z"
+      },
+      {
+        "type": "feat",
+        "scope": "bot",
+        "text": "YouTube, Twitch and Bluesky alerts",
+        "desc": "Post new YouTube uploads, Twitch streams going live and new Bluesky posts into a channel, with an optional role ping and your own message. Set them up on the Social alerts page; old posts are never re-posted when you add a feed.",
+        "timestamp": "2026-11-22T03:15:13Z"
+      },
+      {
+        "type": "feat",
+        "scope": "bot",
+        "text": "Staff application forms",
+        "desc": "Build a form of up to five questions, post an Apply button in a channel, and review answers in Discord or the dashboard. Accepting can give the applicant a role and both decisions send them a DM.",
+        "timestamp": "2026-11-22T03:15:13Z"
+      },
+      {
+        "type": "feat",
+        "scope": "moderation",
+        "text": "Server snapshots, restore and anti-nuke",
+        "desc": "Save a snapshot of your roles and channels by hand or once a day, compare it with the server and bring back deleted roles and channels. Optional anti-nuke protection removes dangerous permissions from anyone who deletes or bans in bulk, and alerts a channel. Off by default.",
+        "timestamp": "2026-11-22T03:15:13Z"
+      },
+      {
+        "type": "feat",
+        "scope": "analytics",
+        "text": "Member retention in analytics",
+        "desc": "The analytics page now shows joins and leaves per day, how many members from each week are still here and still talking after 7 and 30 days, who went quiet, and where new members post first.",
+        "timestamp": "2026-11-22T03:15:13Z"
+      },
+      {
+        "type": "feat",
+        "scope": "bot",
+        "text": "Keyword alerts",
+        "desc": "Members can save up to 10 words with /keywords and get a DM when someone says one in a channel they can see. Admins turn it on, choose the channels, block words and see who watches what on the Keyword alerts page. Off by default, limited to 5 alerts an hour.",
+        "timestamp": "2026-11-22T03:15:13Z"
       }
     ]
   },
