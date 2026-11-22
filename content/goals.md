@@ -16,7 +16,7 @@ Open a desk in the dashboard so members can start private tickets with your staf
 
 ## Play music together
 
-Join a voice channel and use [`/music`](/docs/reference/commands). Everyone can queue songs, and the web DJ lets you run it from the dashboard. See [Playback](/docs/music/playback) and [Web DJ](/docs/music/web-dj).
+Join a voice channel and use [`/play`](/docs/reference/commands) with a song name. Everyone can queue songs, and the web DJ lets you run it from the dashboard. See [Playback](/docs/music/playback) and [Web DJ](/docs/music/web-dj).
 
 ## Reward active members
 
