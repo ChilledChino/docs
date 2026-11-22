@@ -11,6 +11,83 @@
       {
         "type": "feat",
         "scope": "bot",
+        "text": "Detect repeated cross-channel spam",
+        "desc": "Admins can configure AutoMod to flag repeated messages or images posted across channels and choose a moderation response.",
+        "timestamp": "2026-11-22T17:50:00Z"
+      },
+      {
+        "type": "fix",
+        "scope": "ai",
+        "text": "Chino can name its creator",
+        "desc": "When asked who created Chino, it can credit Takiyo.",
+        "timestamp": "2026-11-22T17:40:28Z"
+      },
+      {
+        "type": "fix",
+        "scope": "ai",
+        "text": "Follow redirects when reading links",
+        "desc": "Chino can follow public short links before reading the destination, subject to your enabled sources and security checks.",
+        "timestamp": "2026-11-22T17:30:23Z"
+      },
+      {
+        "type": "change",
+        "scope": "ai",
+        "text": "Name AI steps by their action",
+        "desc": "Chat describes link reading and GitHub lookups in plain language, so you can tell what Chino is doing at a glance.",
+        "timestamp": "2026-11-22T17:09:29Z"
+      },
+      {
+        "type": "change",
+        "scope": "ai",
+        "text": "Choose tools using the conversation",
+        "desc": "Chino can use the conversation to decide when to look something up or continue investigating a source. You can ask follow-up questions in your own words.",
+        "timestamp": "2026-11-22T15:13:14Z"
+      },
+      {
+        "type": "fix",
+        "scope": "ai",
+        "text": "Keep the source in context when asking a follow-up",
+        "desc": "Chino can continue investigating a link you recently shared without asking you to paste it again. It uses the conversation to choose tools for the request.",
+        "timestamp": "2026-11-22T14:53:34Z"
+      },
+      {
+        "type": "feat",
+        "scope": "ai",
+        "text": "Inspect public GitHub source, issues, and pull requests",
+        "desc": "Chino can browse repository files, read source, and inspect issues and pull request changes. When code search is configured, it can also find symbols and text within a public repository.",
+        "timestamp": "2026-11-22T14:38:22Z"
+      },
+      {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "Build automations on desktop or phone",
+        "desc": "Server admins can build workflows on a full-width desktop canvas with a settings drawer, or use a phone-sized step list. Test a draft, reorder actions, review versions, and save with conflict protection; simulations do not run actions in Discord.",
+        "timestamp": "2026-11-22T11:52:15Z"
+      },
+      {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Fix bot startup with snapshots enabled",
+        "desc": "The bot no longer crashes during startup when automatic snapshots are enabled, so snapshots and other server features can start normally.",
+        "timestamp": "2026-11-22T10:26:34Z"
+      },
+      {
+        "type": "feat",
+        "scope": "ai",
+        "text": "Look up public links in Chino chat",
+        "desc": "In Chat, Ask Chino and message summaries, Chino can search GitHub projects, read public repository READMEs, get YouTube video details and look through a few pages on the same website. You choose the sources in your AI settings; server admins can switch them off for their server. Chino only looks things up when you include a URL or clearly ask it to find or inspect a repository; general questions do not trigger external research. Server knowledge and Support Desk continue to use only approved server sources.",
+        "timestamp": "2026-11-22T09:29:43Z"
+      },
+      {
+        "type": "feat",
+        "scope": "ai",
+        "text": "Chino understands Discord replies",
+        "desc": "When you message Chino in reply to another Discord message, it can use the replied-to message and supported images to understand what you mean. It only reads a reply in the same channel, respects the original author's AI opt-out and existing image limits, and does not save the quoted message as chat history.",
+        "timestamp": "2026-11-22T10:14:36Z"
+      },
+      {
+        "type": "feat",
+        "scope": "bot",
         "text": "Chino says hello and shares tips",
         "desc": "When Chino joins a server it posts one short message on how to start, with a link to that server’s dashboard. After /play, /ban, /warn or /ask it may add a one-line tip about a related feature, at most once a day per tip.",
         "timestamp": "2026-11-22T04:00:00Z"
