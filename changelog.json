@@ -9,6 +9,13 @@
     "summary": "Voice recordings, auto-renewing premium with fair upgrades and downgrades, your plan on the home page, and many reliability fixes.",
     "changes": [
       {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "A welcome page after you add Chino to a server",
+        "desc": "After you add Chino, Discord now brings you back to the site with a short welcome: a link straight to that server’s dashboard and the first three things to try. If you cancel the invite, the page says nothing was added.",
+        "timestamp": "2026-11-21T12:00:00Z"
+      },
+      {
         "type": "change",
         "scope": "dashboard",
         "text": "A new default look for the workspace",
