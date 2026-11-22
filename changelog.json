@@ -350,6 +350,13 @@
         "text": "Automation delays now wait",
         "desc": "A wait on an action now really happens, up to 30 days, and survives a restart; turning a rule off cancels what it was waiting to do. One failed action no longer stops the rest of the rule.",
         "timestamp": "2026-11-22T03:33:42Z"
+      },
+      {
+        "type": "feat",
+        "scope": "bot",
+        "text": "Shop items members can use",
+        "desc": "Admins can sell temporary roles, coin and XP boosts, loot boxes, rob shields and redeemable rewards. Members keep them in their inventory and run /use when they want; /inventory shows what each item does and what is running.",
+        "timestamp": "2026-11-22T03:54:14Z"
       }
     ]
   },
