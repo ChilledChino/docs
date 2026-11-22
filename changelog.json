@@ -9,6 +9,13 @@
     "summary": "Voice recordings, auto-renewing premium with fair upgrades and downgrades, your plan on the home page, and many reliability fixes.",
     "changes": [
       {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Improve repeated spam detection under load",
+        "desc": "AutoMod handles simultaneous cross-channel messages and active incidents more reliably.",
+        "timestamp": "2026-11-22T17:57:52Z"
+      },
+      {
         "type": "feat",
         "scope": "bot",
         "text": "Detect repeated cross-channel spam",
