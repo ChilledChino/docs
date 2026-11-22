@@ -371,6 +371,20 @@
         "text": "Level-up channel setting said the wrong thing",
         "desc": "The settings said an empty level-up channel meant the current channel, but nothing was sent. It now says so, and announcing where the member leveled up is its own choice.",
         "timestamp": "2026-11-22T04:05:50Z"
+      },
+      {
+        "type": "feat",
+        "scope": "bot",
+        "text": "Rewards everywhere",
+        "desc": "Quests, level-ups, giveaway wins, birthdays, accepted applications and starboard posts can now pay any mix of ChinoCoins, XP, shop items and a role, each paid once. Staff can give or take shop items with /item.",
+        "timestamp": "2026-11-22T04:27:14Z"
+      },
+      {
+        "type": "feat",
+        "scope": "automations",
+        "text": "Automations react to rewards",
+        "desc": "New triggers for a completed quest, a giveaway win, an accepted form and a birthday, and a Give a reward action that pays coins, XP, a shop item or a role.",
+        "timestamp": "2026-11-22T04:27:14Z"
       }
     ]
   },
