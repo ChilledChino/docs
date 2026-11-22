@@ -357,6 +357,20 @@
         "text": "Shop items members can use",
         "desc": "Admins can sell temporary roles, coin and XP boosts, loot boxes, rob shields and redeemable rewards. Members keep them in their inventory and run /use when they want; /inventory shows what each item does and what is running.",
         "timestamp": "2026-11-22T03:54:14Z"
+      },
+      {
+        "type": "feat",
+        "scope": "bot",
+        "text": "More leveling options and staff XP tools",
+        "desc": "Staff can correct XP with /xp give, take, set-level and reset. Servers choose where level-ups are announced (a channel, where the member leveled up, a DM or nowhere), whether reward roles stack or keep only the highest, and an optional ChinoCoin reward per level-up. XP boost items now count for voice XP too.",
+        "timestamp": "2026-11-22T04:05:50Z"
+      },
+      {
+        "type": "fix",
+        "scope": "dashboard",
+        "text": "Level-up channel setting said the wrong thing",
+        "desc": "The settings said an empty level-up channel meant the current channel, but nothing was sent. It now says so, and announcing where the member leveled up is its own choice.",
+        "timestamp": "2026-11-22T04:05:50Z"
       }
     ]
   },
