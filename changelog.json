@@ -19,7 +19,7 @@
         "type": "feat",
         "scope": "dashboard",
         "text": "A setup checklist for your server",
-        "desc": "Each server’s dashboard now shows how many features are set up and links to the ones that are not, such as modlogs, greetings, roles, leveling, auto responses and giveaways.",
+        "desc": "Each server’s dashboard now shows how many features are set up and links to the ones that are not, from the support desk, server knowledge and the music player to greetings, leveling and giveaways.",
         "timestamp": "2026-11-22T04:00:00Z"
       },
       {
