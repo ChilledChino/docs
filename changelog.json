@@ -31,7 +31,7 @@
       },
       {
         "type": "feat",
-        "scope": "docs",
+        "scope": "dashboard",
         "text": "An “I want to…” page in the docs",
         "desc": "Short recipes for common goals, such as stopping raids, welcoming members or running a support desk, each pointing to the right command or dashboard page.",
         "timestamp": "2026-11-22T04:00:00Z"
