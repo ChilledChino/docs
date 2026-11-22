@@ -301,6 +301,20 @@
         "text": "Keyword alerts",
         "desc": "Members can save up to 10 words with /keywords and get a DM when someone says one in a channel they can see. Admins turn it on, choose the channels, block words and see who watches what on the Keyword alerts page. Off by default, limited to 5 alerts an hour.",
         "timestamp": "2026-11-22T03:15:13Z"
+      },
+      {
+        "type": "feat",
+        "scope": "automations",
+        "text": "Automations can do much more",
+        "desc": "Rules can now run when a member leaves, boosts, joins or leaves voice, or levels up; check the member's roles, account age, days in the server, level and the time; and reply in the same channel, DM the member, remove a role, time someone out, delete the message or react. Messages can use {username}, {server}, {memberCount}, {channel} and {level}.",
+        "timestamp": "2026-11-22T03:33:42Z"
+      },
+      {
+        "type": "fix",
+        "scope": "automations",
+        "text": "Automation delays now wait",
+        "desc": "A wait on an action now really happens, up to 30 days, and survives a restart; turning a rule off cancels what it was waiting to do. One failed action no longer stops the rest of the rule.",
+        "timestamp": "2026-11-22T03:33:42Z"
       }
     ]
   },
