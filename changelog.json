@@ -12,7 +12,7 @@
         "type": "feat",
         "scope": "bot",
         "text": "Social Alerts 2.0 with instant notifications and event filters",
-        "desc": "YouTube channels now receive near-instant updates via WebSub, shared feeds across servers are polled efficiently in a single check, and server admins can filter specific events like releases or streams.",
+        "desc": "YouTube channels now receive near-instant updates via WebSub, shared feeds across servers are polled efficiently in a single check, and server admins can filter specific events like GitHub releases, PRs, or Twitch streams.",
         "timestamp": "2026-11-23T09:30:00Z"
       },
       {
