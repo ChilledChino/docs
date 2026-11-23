@@ -9,6 +9,41 @@
     "summary": "Voice recordings, auto-renewing premium with fair upgrades and downgrades, your plan on the home page, and many reliability fixes.",
     "changes": [
       {
+        "type": "feat",
+        "scope": "bot",
+        "text": "Social Alerts 2.0 with instant notifications and event filters",
+        "desc": "YouTube channels now receive near-instant updates via WebSub, shared feeds across servers are polled efficiently in a single check, and server admins can filter specific events like releases or streams.",
+        "timestamp": "2026-11-23T09:30:00Z"
+      },
+      {
+        "type": "change",
+        "scope": "dashboard",
+        "text": "Refresh the ban appeal form",
+        "desc": "The public appeal form now follows Chino's dashboard theme and works with the same color choices.",
+        "timestamp": "2026-11-22T18:30:00Z"
+      },
+      {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Fix bot build after AutoMod changes",
+        "desc": "An AutoMod timestamp issue no longer prevents the bot from building.",
+        "timestamp": "2026-11-22T18:18:35Z"
+      },
+      {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Fix snapshots for announcement channels",
+        "desc": "Snapshots can be created when a server has announcement channels.",
+        "timestamp": "2026-11-22T18:18:35Z"
+      },
+      {
+        "type": "fix",
+        "scope": "dashboard",
+        "text": "Find your ban appeal link",
+        "desc": "The ban appeals settings show a link you can copy and share with banned members.",
+        "timestamp": "2026-11-22T18:18:35Z"
+      },
+      {
         "type": "fix",
         "scope": "bot",
         "text": "Improve repeated spam detection under load",
