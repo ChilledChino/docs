@@ -9,6 +9,13 @@
     "summary": "Voice recordings, auto-renewing premium with fair upgrades and downgrades, your plan on the home page, and many reliability fixes.",
     "changes": [
       {
+        "type": "change",
+        "scope": "bot",
+        "text": "Give Aserith a distinct Chino character identity",
+        "desc": "The Discord bot now presents as Aserith across its commands, economy and feature copy. Chino remains the named AI character, and the About screen explains how the two names fit together.",
+        "timestamp": "2026-11-24T12:55:44Z"
+      },
+      {
         "type": "fix",
         "scope": "bot",
         "text": "Keep social alert requests on the configured HTTP client",
