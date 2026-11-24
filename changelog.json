@@ -11,6 +11,27 @@
       {
         "type": "fix",
         "scope": "ai",
+        "text": "Preserve omitted AI history preferences",
+        "desc": "Changing only a server AI channel list or saving an unchanged personal preference no longer disables saved history or clears active conversations.",
+        "timestamp": "2026-11-24T04:30:23Z"
+      },
+      {
+        "type": "fix",
+        "scope": "dashboard",
+        "text": "Protect server sponsorship limits and account privacy",
+        "desc": "Concurrent sponsorship requests now respect the subscriber's server limit, and guild members no longer receive the sponsoring account's Discord ID.",
+        "timestamp": "2026-11-24T04:30:23Z"
+      },
+      {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Keep Twitch subscription health accurate",
+        "desc": "A fast Twitch EventSub confirmation can no longer be overwritten by an older in-progress status update.",
+        "timestamp": "2026-11-24T04:30:23Z"
+      },
+      {
+        "type": "fix",
+        "scope": "ai",
         "text": "Keep server AI channel settings when saving other options",
         "desc": "Updating a server AI preference no longer clears its searchable channel list when that field is omitted from the request.",
         "timestamp": "2026-11-24T04:05:38Z"
