@@ -9,6 +9,83 @@
     "summary": "Voice recordings, auto-renewing premium with fair upgrades and downgrades, your plan on the home page, and many reliability fixes.",
     "changes": [
       {
+        "type": "fix",
+        "scope": "ai",
+        "text": "Keep server AI channel settings when saving other options",
+        "desc": "Updating a server AI preference no longer clears its searchable channel list when that field is omitted from the request.",
+        "timestamp": "2026-11-24T04:05:38Z"
+      },
+      {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Enforce permissions on digest settings",
+        "desc": "Digest settings now apply the dashboard access policy before accepting a request.",
+        "timestamp": "2026-11-24T04:05:38Z"
+      },
+      {
+        "type": "fix",
+        "scope": "dashboard",
+        "text": "Complete Twitch cheer approval and alert recovery",
+        "desc": "The dashboard now reads Twitch cheer approval status correctly and sends the Discord channel with each request. Streamers can open the approval link, connect the matching Twitch account, and approve, decline, or revoke access; Social Alerts also recovers when a Bluesky post cursor disappears and loads delivery health with fewer database reads.",
+        "timestamp": "2026-11-23T22:07:06Z"
+      },
+      {
+        "type": "feat",
+        "scope": "bot",
+        "text": "Manage social alerts in Discord",
+        "desc": "Admins can list, create, edit, pause, resume, test, and delete social alerts in /configure, with delivery health and explicit event choices. Twitch cheers stay off until selected and show their OAuth and server approval requirements.",
+        "timestamp": "2026-11-23T21:24:36Z"
+      },
+      {
+        "type": "fix",
+        "scope": "dashboard",
+        "text": "Show exact social alert events and delivery health",
+        "desc": "New alerts now list the events they will post, and Twitch cheers stay off until selected with a clear authorization warning. Videos published before an alert is enabled are ignored even if RSS indexes them later. Delivery details show polling and subscription health, while YouTube continues checking its feed if a WebSub notification is missed.",
+        "timestamp": "2026-11-23T20:06:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "Server sponsorships and premium subsidies",
+        "desc": "Subscribers can now sponsor Discord servers directly from their subscription page, server settings, or via a share link using their plan's guild share perk.",
+        "timestamp": "2026-11-24T01:30:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "Social alerts overhaul, unified Voice & Music navigation, and header standardization",
+        "desc": "Social alerts features platform category filters, quick templates, delete confirmations, and sample notification tests. Voice channels and music settings are unified under a single navigation group, AutoMod exposes cross-channel spam thresholds, and page headers are standardized across manage pages.",
+        "timestamp": "2026-11-23T16:20:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "Workflow builder node palette, connection wires, and inspector",
+        "desc": "Admins can browse and drag components from a new node library, drag connector ports to create and link steps with interactive bezier wires, insert steps between nodes, and configure rules in a spacious inspector panel.",
+        "timestamp": "2026-11-23T15:55:00Z"
+      },
+      {
+        "type": "fix",
+        "scope": "dashboard",
+        "text": "Detailed validation messages on alert forms",
+        "desc": "Validation errors now surface specific field guidance such as channel ID or URL formatting directly on form inputs and error notifications.",
+        "timestamp": "2026-11-23T14:50:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "Twitch event triggers and streamer cheer authorization",
+        "desc": "Social alerts now expose all Twitch event types including live streams, stream offline, channel updates, and cheers/bits with an integrated streamer approval flow.",
+        "timestamp": "2026-11-23T14:45:00Z"
+      },
+      {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Fix Twitch stream notification delivery for default feeds",
+        "desc": "Twitch stream online events now correctly deliver to channels configured with default event settings, and EventSub webhook subscriptions renew automatically.",
+        "timestamp": "2026-11-23T14:45:00Z"
+      },
+      {
         "type": "feat",
         "scope": "bot",
         "text": "Social Alerts 2.0 with instant notifications and event filters",
