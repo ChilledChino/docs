@@ -10,6 +10,34 @@
     "changes": [
       {
         "type": "fix",
+        "scope": "bot",
+        "text": "Keep social alert requests on the configured HTTP client",
+        "desc": "Social Alert requests now use the registered HTTP client when one is configured, preserving its runtime and test settings instead of silently switching to a separate global client.",
+        "timestamp": "2026-11-24T11:26:49Z"
+      },
+      {
+        "type": "fix",
+        "scope": "together",
+        "text": "Close expired existing-channel handoffs",
+        "desc": "Expired voice handoffs now close even when they reuse an existing channel. Chino only deletes an empty channel when it created that channel.",
+        "timestamp": "2026-11-24T10:12:42Z"
+      },
+      {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Cancel giveaways when Chino leaves a server",
+        "desc": "Active giveaways are now cancelled and recorded when Chino leaves a server, so they no longer remain in a pending state. Their history is kept.",
+        "timestamp": "2026-11-24T10:12:42Z"
+      },
+      {
+        "type": "change",
+        "scope": "dashboard",
+        "text": "Make server sponsorships easy to find and manage",
+        "desc": "Your subscription page lists servers Chino is installed in and shows who sponsors each one. Every sponsorship action opens one server page where you can enable or remove your plan’s sponsorship and copy a share link; dashboard actions return you to where you started.",
+        "timestamp": "2026-11-24T09:19:57Z"
+      },
+      {
+        "type": "fix",
         "scope": "ai",
         "text": "Preserve omitted AI history preferences",
         "desc": "Changing only a server AI channel list or saving an unchanged personal preference no longer disables saved history or clears active conversations.",
