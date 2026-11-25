@@ -9,6 +9,55 @@
     "summary": "Voice recordings, auto-renewing premium with fair upgrades and downgrades, your plan on the home page, and many reliability fixes.",
     "changes": [
       {
+        "type": "feat",
+        "scope": "support",
+        "text": "Upgrade Support Desk Memories with AI ticket drafting, wiki-links, and graph view",
+        "desc": "Closed support tickets can now be drafted from the full thread with AI (with persistent draft caching, an automatic fallback timeout, and a Discord close-card shortcut), auto-linked using [[Title]] references, indexed by tags, enriched by linked memories in search, and explored in an interactive force-directed graph.",
+        "timestamp": "2026-11-25T17:35:00Z"
+      },
+      {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Harden security, concurrency, and reliability across bot, gateway, recorder, and dashboard",
+        "desc": "Closed 60 audit findings across AI, billing, music, voice recording, moderation, automation, social alerts, tickets, and dashboard routes to improve access checks, race-condition safety, and error handling.",
+        "timestamp": "2026-11-25T11:20:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "Refresh workspace with Server Control Center, Discord-native pickers, and Aserith branding",
+        "desc": "Updated the dashboard and public docs for the Aserith brand with an access-aware Server Control Center, collapsible channel/role/user pickers, an interactive template editor with variable autocomplete, and smoother server switching.",
+        "timestamp": "2026-11-25T08:15:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "support",
+        "text": "Add reviewed Memories to Support Desk knowledge",
+        "desc": "Server admins can turn resolved support answers into reviewed memories, organize and link them, and compact older entries while keeping their history. Archived entries can be restored. Chino uses active memories only when their server and audience settings allow it.",
+        "timestamp": "2026-11-24T19:43:43Z"
+      },
+      {
+        "type": "fix",
+        "scope": "dashboard",
+        "text": "Disable actions on read-only pages",
+        "desc": "Read-only pages show inputs and action buttons as inactive and suppress hover. Tabs, giveaway cards, and navigation remain usable.",
+        "timestamp": "2026-11-24T16:06:10Z"
+      },
+      {
+        "type": "fix",
+        "scope": "dashboard",
+        "text": "Show the Chino premium plan name on server overview",
+        "desc": "The server overview now displays the subscriber’s actual plan name instead of a Discord boost tier label such as Tier3.",
+        "timestamp": "2026-11-24T15:13:07Z"
+      },
+      {
+        "type": "change",
+        "scope": "bot",
+        "text": "Drain Social Alert backlogs at a steady pace",
+        "desc": "When Chino reconnects, queued alerts are delivered at no more than one message per Discord channel every two seconds. Posts from the offline period remain queued instead of being discarded.",
+        "timestamp": "2026-11-24T14:02:05Z"
+      },
+      {
         "type": "change",
         "scope": "bot",
         "text": "Give Aserith a distinct Chino character identity",
