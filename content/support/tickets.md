@@ -1,8 +1,7 @@
 # Bug Reports, Feedback & Tickets
 
-Submit bug reports, feedback, or feature requests to the Chino team and track staff replies in Discord or on the web.
+Submit bug reports, feedback, or feature requests to the Aserith team and track staff replies in Discord or on the web.
 
-<!-- TODO: Put screenshot of [`/report`](/docs/reference/commands) / `/tickets` web portal here. -->
 ## Submitting a Ticket
 
 - **In Discord:** Run [`/report`](/docs/reference/commands) `<type>` (`report`, `feedback`, or `feature`) anywhere (works in servers and DMs) and fill in the modal (Title `8–120` chars, Description `20–2,000` chars).

@@ -2,10 +2,9 @@
 
 Let members create their own temporary voice rooms on demand by joining a "Join to Create" generator channel.
 
-<!-- TODO: Put screenshot of [`/voice`](/docs/reference/commands) panel + `/dashboard/<id>/voice-channels` here. -->
 ## Setup (Admins)
 
-Configure in [`/configure`](/docs/reference/commands) (`voice`) or **Dashboard → Voice Channels** (`/dashboard/<id>/voice-channels`):
+Configure in [`/configure`](/docs/reference/commands) (`voice`) or **Dashboard → Voice & Music → Voice Channels** (`/dashboard/<id>/voice-channels`):
 
 - Pick one or more **Join-to-Create** voice channels and their parent category.
 - Set default bitrates, user limits, permissions, and plan caps (for up to date data, see [Pricing and Limits](/docs/reference/pricing)).

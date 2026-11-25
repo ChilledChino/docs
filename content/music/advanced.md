@@ -4,12 +4,12 @@
 
 Blend transitions smoothly between queued tracks with [`/crossfade`](/docs/reference/commands) or from the [`/music` Web DJ](/docs/music/web-dj):
 
-- **Duration:** `1` to `12` seconds.
+- **Duration:** `1` to `12` seconds (adjustable via slash command or the Web DJ crossfade toggle and duration slider).
 - **Automix:** Smoothly transitions compatible tracks when crossfade is active.
 
 ## Autoplay
 
-Keep the music going after the queue ends with [`/autoplay`](/docs/reference/commands):
+Keep the music going after the queue ends with [`/autoplay`](/docs/reference/commands) or the Web DJ autoplay toggle:
 
 | Mode | How it picks tracks |
 |---|---|

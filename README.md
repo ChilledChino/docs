@@ -1,6 +1,6 @@
-# ChilledChino public docs
+# Aserith public docs
 
-Source for ChilledChino's public documentation.
+Source for Aserith's public documentation.
 
 ```
 public-docs/

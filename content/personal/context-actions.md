@@ -1,8 +1,7 @@
 # Right-Click AI Actions
 
-With **User Install** authorized on your Discord account, you can run AI actions on any message in any server, DM, or group DM.
+With **User Install** authorized on your Discord account, you can run AI actions with Chino on any message in any server, DM, or group DM.
 
-<!-- TODO: Put screenshot of Discord Right-Click → Apps menu (Ask Chino / Explain / Summarize / Translate) here. -->
 ## Available Message Actions
 
 Right-click any message → **Apps**:

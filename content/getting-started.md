@@ -1,13 +1,12 @@
 # Getting Started
 
-## 1. Choose How to Add Chino
+## 1. Choose How to Add Aserith
 
 | Install type | Where it works | How to add |
 |---|---|---|
-| **Server Install** | Inside a Discord server | Invite Chino from the dashboard and grant the requested permissions. Missing permissions disable only the features that need them. |
-| **User Install (Personal)** | Any server, DMs, and group DMs | Authorize Chino on your Discord account to use [`/account`](/docs/reference/commands), [`/remind`](/docs/reference/commands), [`/ask`](/docs/reference/commands), [`/together`](/docs/reference/commands), and right-click message actions anywhere. |
+| **Server Install** | Inside a Discord server | Invite Aserith from the dashboard and grant the requested permissions. Missing permissions disable only the features that need them. |
+| **User Install (Personal)** | Any server, DMs, and group DMs | Authorize Aserith on your Discord account to use [`/account`](/docs/reference/commands), [`/remind`](/docs/reference/commands), [`/ask`](/docs/reference/commands), [`/together`](/docs/reference/commands), and right-click message actions anywhere. |
 
-<!-- TODO: Put screenshot of Discord invite / User Install prompt here. -->
 ## 2. Configure a Server
 
 Everything can be managed from **Discord panels** or the **web dashboard** (`/dashboard`):

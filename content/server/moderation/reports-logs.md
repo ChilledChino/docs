@@ -9,7 +9,7 @@ Members can report rule-breaking messages or users directly to staff without pin
 
 ## Mod Logs & Event Logs
 
-Configure log channels and toggle individual event types in [`/mod`](/docs/reference/commands) (`adminlogs`, `eventlogs`) or **Dashboard → Modlogs** (`/dashboard/<id>/modlogs`):
+Configure log channels and toggle individual event types in [`/mod`](/docs/reference/commands) (`adminlogs`, `eventlogs`) or **Dashboard → Mod Logs** (`/dashboard/<id>/modlogs`):
 
 - **Moderator Actions:** Bans, unbans, kicks, purges, slowmodes, timeouts, warnings, and [AutoMod](/docs/server/moderation/automod) triggers.
 - **Server Events:** Message edits/deletes, member joins/leaves, role/channel updates, and voice state changes.

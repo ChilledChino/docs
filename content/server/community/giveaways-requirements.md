@@ -2,7 +2,6 @@
 
 Gate giveaway entries so only eligible members can join. Configure requirements when creating or editing a giveaway in [`/giveaway`](/docs/reference/commands) or `/dashboard/<id>/giveaway`.
 
-<!-- TODO: Put screenshot of giveaway entry requirements setup + Discord entry check here. -->
 ## Supported Requirements
 
 | Requirement | How it works |

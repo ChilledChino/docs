@@ -13,4 +13,4 @@ Manage join roles and self-assignable role menus in [`/configure`](/docs/referen
 
 - **Reaction & Button Menus:** Build role menus and publish them to any text channel, or edit/repair existing menu messages.
 - **Allow / Block Lists:** Restrict which roles can use a menu ([plan limits](/docs/reference/pricing) apply).
-- **Hierarchy Safety Checks:** Chino validates role assignability upfront and flags roles that are `@everyone`, bot-managed, above Chino's highest role, or blocked by missing `Manage Roles`.
+- **Hierarchy Safety Checks:** Aserith validates role assignability upfront and flags roles that are `@everyone`, bot-managed, above Aserith's highest role, or blocked by missing `Manage Roles`.

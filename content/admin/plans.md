@@ -1,10 +1,9 @@
 # Plans & Limits
 
-Chino uses a **user-owned premium model**: your subscription belongs to your Discord account and can be shared to servers you choose via [`/account`](/docs/reference/commands) (`premium`) or `/me/subscription`.
+Aserith uses a **user-owned premium model**: your subscription belongs to your Discord account and can be shared to servers you choose via [`/account`](/docs/reference/commands) (`premium`) or `/me/subscription`.
 
 For up to date data, see [Pricing and Limits](/docs/reference/pricing).
 
-<!-- TODO: Put screenshot of `/premium` comparison table here. -->
 ## Subscribing
 
 Premium is a monthly PayPal subscription that renews by itself. Subscribe from `/premium`, the home page pricing, or `/me/subscription`.
@@ -17,7 +16,7 @@ Premium is a monthly PayPal subscription that renews by itself. Subscribe from `
 | **Cancel** | **Cancel auto-renew** on `/me/subscription`. PayPal stops charging; you keep premium until the paid month ends. |
 | **Keep a month-by-month plan** | **Turn on auto-renew**. The first charge is when your current premium ends. |
 
-- **Failed payment:** premium stays on for a few days while PayPal retries, and Chino sends you a DM.
+- **Failed payment:** premium stays on for a few days while PayPal retries, and Aserith sends you a DM.
 - **Refund:** premium ends when the payment is refunded.
 - **Price changes:** your price stays the same until you change plan.
 
@@ -27,10 +26,14 @@ Premium is a monthly PayPal subscription that renews by itself. Subscribe from `
 - **Gift:** premium given to you for a set time, with no payment.
 - Subscribing during a trial or gift costs nothing until it ends.
 
-## Sharing Your Plan
+## Server Sponsorship & Share Links
 
-- Share your plan to the servers you choose; how many servers you can share to depends on your tier.
-- A server's limits (counters, voice rooms, role menus, shop items and more) follow the plan shared to it.
-- Your AI allowance follows your own plan; background AI features (like music autoplay) use the server's allowance. See [AI Usage Limits](/docs/ai/limits).
+Subscribers can sponsor servers using their plan's server share slots:
+
+- **Manage Sponsorships (`/me/subscription`):** Lists servers where Aserith is installed and shows each server's current sponsorship state.
+- **Per-Server Sponsorship Page (`/me/subscription/server/<id>`):** Enable or revoke your plan's sponsorship for a server from one page, and return straight to the dashboard page you came from.
+- **Shareable Invitation Links:** Copy a direct share link for any server so another subscriber can open `/me/subscription/server/<id>` and sponsor that server with their own plan.
+- **Server Overview Status:** The server overview displays the active Aserith plan name provided by sponsorship without exposing the sponsoring account's Discord ID.
+- **What Follows the Plan:** A server's limits (counters, voice rooms, role menus, shop items, and more) follow the plan shared to it. Your personal AI allowance follows your own plan; background AI features (like music autoplay or scheduled report summaries) use the server's allowance. See [AI Usage Limits](/docs/ai/limits).
 
 Prices, tiers and every limit are listed in [Pricing and Limits](/docs/reference/pricing).

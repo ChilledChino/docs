@@ -2,7 +2,6 @@
 
 Admins control who can use each AI feature in **Dashboard → Permissions & Links** (`/dashboard/<id>/ai-access`).
 
-<!-- TODO: Put screenshot of `/dashboard/<id>/ai-access` + public guest chat link here. -->
 ## Per-Feature Access Levels
 
 | Feature | Default (new servers) | Allowed levels |
@@ -20,8 +19,8 @@ Admins control who can use each AI feature in **Dashboard → Permissions & Link
 ## Public Share Links & Guests
 
 - **Share Link (`/chat/<slug>`):** Opening [Server Knowledge](/docs/ai/knowledge) to *Public* generates a random, unguessable slug that does not expose your server ID. Admins can rotate or revoke it at any time.
-- **Plain Guest Chat (`/chat`):** Guests not in a server can chat without server tools or server data.
+- **Plain Guest Chat (`/chat`):** Guests not in a server can chat with Chino without server tools or server data.
 - **Verification:** Guests pass a **Cloudflare Turnstile** check and receive a 24-hour signed session scoped to one server (or none).
 - **Guest Restrictions:**
   - Shorter messages than signed-in members ([Messages and pictures](/docs/reference/pricing#messages-and-pictures)).
-  - No images, no personal tools, no server channel tools, and no chat history saving.
+  - No images, no personal tools, no public research tools, no server channel tools, and no chat history saving.

@@ -1,8 +1,7 @@
 # Dashboard Permissions (RBAC)
 
-Control exactly who can view or change each part of Chino in **Dashboard → Permissions** (`/dashboard/<id>/permissions`).
+Control exactly who can view or change each part of Aserith in **Dashboard → Permissions** (`/dashboard/<id>/permissions`).
 
-<!-- TODO: Put screenshot of `/dashboard/<id>/permissions` Role Grants & Why can't I? tabs here. -->
 ## 3-Level Access
 
 | Level | What it allows |
@@ -13,7 +12,7 @@ Control exactly who can view or change each part of Chino in **Dashboard → Per
 
 - **Server Owner, `Administrator`, and `Manage Server`:** Always have full `Write` access to everything.
 - **Delegable Modules:** Most [modules](/docs/reference/permissions) can be granted to specific **roles** or **individual members**.
-- **Manage Server Only:** Sensitive [modules](/docs/reference/permissions) (such as Permissions, Audit log, and Plan) can never be delegated.
+- **Manage Server Only:** Sensitive [modules](/docs/reference/permissions) (**Permissions**, **Audit log**, **Plan**, and **[Snapshots](/docs/server/moderation/snapshots)**) can never be delegated.
 - **Discord Panel Parity:** Discord panels (`/configure`, `/mod`, etc.) enforce the exact same `Read` / `Write` grants.
 
 See [Permissions Reference](/docs/reference/permissions) for the live list of modules, dashboard pages, and commands.

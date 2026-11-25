@@ -14,9 +14,9 @@ Greet new members and log departures in [`/configure`](/docs/reference/commands)
 
 | Placeholder | Inserts |
 |---|---|
-| `` `{username}` ``, `` `{user}` ``, `` `{mention}` `` | Member name / display / `@mention` |
-| `` `{userId}` ``, `` `{discriminator}` `` | Discord user ID / discriminator |
-| `` `{server}` `` | Server name |
-| `` `{memberCount}` ``, `` `{memberCountOrdinal}` `` | Member count (`142` / `142nd`) |
-| `` `{joinDate}` ``, `` `{creationDate}` `` | Join date / account creation date |
-| `` `{highestRole}` `` | Member's highest role |
+| `{username}`, `{user}`, `{mention}` | Member name / display / `@mention` |
+| `{userId}`, `{discriminator}` | Discord user ID / discriminator |
+| `{server}` | Server name |
+| `{memberCount}`, `{memberCountOrdinal}` | Member count (`142` / `142nd`) |
+| `{joinDate}`, `{creationDate}` | Join date / account creation date |
+| `{highestRole}` | Member's highest role |

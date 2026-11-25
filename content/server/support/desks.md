@@ -1,6 +1,6 @@
 # Support Desks & Ticket Types
 
-Support Desk lets members open private support threads from a Discord panel, with optional AI triage before handing off to staff.
+Support Desk lets members open private support threads from a Discord panel, with optional AI triage from Chino before handing off to staff.
 
 ![Support Desk panel in Discord](/images/feature_supportdesk_desk.png)
 
@@ -18,4 +18,4 @@ Configure desks in [`/configure`](/docs/reference/commands) (`support`) or **Das
 
 ## Private Threads
 
-When a member opens a ticket, Chino creates a private Discord thread named `` `{type} · {username} ({last4digits})` `` and displays a privacy notice: only the member, Chino, and moderators who can manage threads can view it.
+When a member opens a ticket, Aserith creates a private Discord thread named `{type} · {username} ({last4digits})` and displays a privacy notice: only the member, Chino, and moderators who can manage threads can view it.

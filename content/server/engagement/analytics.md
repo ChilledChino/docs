@@ -1,11 +1,11 @@
 # Analytics & Scheduled Reports
 
-Track server activity and post scheduled digests in [`/configure`](/docs/reference/commands) (`analytics`), [`/analytics`](/docs/reference/commands), or **Dashboard → Analytics** (`/dashboard/<id>/analytics` & `/analytics-settings`).
+Track server activity and post scheduled digests in [`/configure`](/docs/reference/commands) (`analytics`), [`/analytics`](/docs/reference/commands), or **Dashboard → Analytics** (`/dashboard/<id>/analytics` & `/dashboard/<id>/analytics-settings`).
 
-<!-- TODO: Put screenshot of `/dashboard/<id>/analytics` charts here. -->
-## Activity Charts
+## Activity Charts & Retention
 
 - View time-series charts for members, messages, reactions, attachments, links, peak online, voice activity, boosts, and busiest day.
+- Track member retention: daily joins and leaves, 7-day and 30-day cohort retention, quiet members, and which channels new members post in first.
 - Retention window depends on your server's plan (for up to date data, see [Pricing and Limits](/docs/reference/pricing)).
 
 ## Scheduled Reports & AI Summary

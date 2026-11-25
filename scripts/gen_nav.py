@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 NAV = ROOT / "navigation.json"
-SITE_NAME = "ChilledChino Documentation"
+SITE_NAME = "Aserith Documentation"
 
 
 def url_for(md: Path) -> str:

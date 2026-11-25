@@ -1,6 +1,6 @@
 # AutoMod
 
-Chino's AutoMod filters messages and nicknames in real time. Configure it in [`/mod`](/docs/reference/commands) (`automod`) or **Dashboard → Auto Mod** (`/dashboard/<id>/automod`).
+Aserith's AutoMod filters messages and nicknames in real time. Configure it in [`/mod`](/docs/reference/commands) (`automod`) or **Dashboard → AutoMod** (`/dashboard/<id>/automod`).
 
 ![AutoMod rule graph and editor](/images/feature_automod.webm)
 
@@ -16,7 +16,7 @@ Chino's AutoMod filters messages and nicknames in real time. Configure it in [`/
 |---|---|---|
 | **Caps Lock Spam** | Excessive uppercase messages | Min `%` uppercase (`5–100`), min length (`5–1000`) |
 | **Message Flood** | Rapid message bursts | `3–10` messages within `1–10s` |
-| **Duplicate Message** | Repeated identical/similar messages | `3–10` messages within `1–60s`, min length (`5–50`) |
+| **Duplicate Message** | Repeated identical/similar messages (including cross-channel spam) | `3–10` messages within `1–60s`, min length (`5–50`) |
 | **Excessive Mentions** | Mass-ping spam | Max mentions (`2–50`) |
 | **Excessive Links** | Link spam | Max links (`2–20`), whitelisted URLs |
 | **Bad Words** | Exact or fuzzy banned words | Custom word list |
@@ -32,4 +32,4 @@ Chino's AutoMod filters messages and nicknames in real time. Configure it in [`/
 ## Actions & Custom Notices
 
 - **7 Actions:** `delete`, `warn`, `timeout` (`1m`–`28d`), `kick`, `ban`, `resetnick`, `notify`.
-- **Notice Placeholders:** `` `{user}` ``, `` `{mention}` ``, `` `{username}` ``, `` `{channel}` ``, `` `{server}` ``.
+- **Notice Placeholders:** `{user}`, `{mention}`, `{username}`, `{channel}`, `{server}`.

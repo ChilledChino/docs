@@ -1,5 +1,5 @@
 {
-  "name": "ChilledChino Documentation",
+  "name": "Aserith Documentation",
   "children": [
     {
       "type": "page",
@@ -94,6 +94,16 @@
           "type": "page",
           "name": "Member Reports & Mod Logs",
           "url": "/docs/server/moderation/reports-logs"
+        },
+        {
+          "type": "page",
+          "name": "Ban Appeals",
+          "url": "/docs/server/moderation/ban-appeals"
+        },
+        {
+          "type": "page",
+          "name": "Snapshots & Anti-Nuke",
+          "url": "/docs/server/moderation/snapshots"
         }
       ]
     },
@@ -192,8 +202,23 @@
         },
         {
           "type": "page",
-          "name": "Auto-Response, Starboard & Counters",
+          "name": "Auto Response, Starboard & Counters",
           "url": "/docs/server/engagement/tools"
+        },
+        {
+          "type": "page",
+          "name": "Social Alerts",
+          "url": "/docs/server/engagement/social-alerts"
+        },
+        {
+          "type": "page",
+          "name": "Forms & Staff Applications",
+          "url": "/docs/server/engagement/forms"
+        },
+        {
+          "type": "page",
+          "name": "Keyword Alerts",
+          "url": "/docs/server/engagement/keyword-alerts"
         },
         {
           "type": "page",
@@ -213,7 +238,7 @@
     },
     {
       "type": "folder",
-      "name": "Personal Chino",
+      "name": "Personal Aserith",
       "children": [
         {
           "type": "page",
@@ -270,11 +295,11 @@
     },
     {
       "type": "separator",
-      "name": "Chino Together"
+      "name": "Aserith Together"
     },
     {
       "type": "folder",
-      "name": "Chino Together",
+      "name": "Aserith Together",
       "children": [
         {
           "type": "page",

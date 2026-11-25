@@ -2,10 +2,9 @@
 
 Back up, transfer, and roll back server configurations from **Dashboard → Plan & Backup** (`/dashboard/<id>/insights`).
 
-<!-- TODO: Put screenshot of `/dashboard/<id>/insights` Share Settings export/import here. -->
 ## Export & Import (Share Settings)
 
-- **Export:** Downloads your server's configuration as `chino-settings-<guildId>.json`.
+- **Export:** Downloads your server's configuration as `chino-settings-<id>.json`.
 - **Import:** Paste exported JSON to run a **dry-run verification** first, then apply valid sections. Each [module](/docs/reference/permissions)'s section is permission-checked against your RBAC grants.
 
 ## Revision History, Drafts & Rollback

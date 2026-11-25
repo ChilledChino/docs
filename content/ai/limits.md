@@ -20,6 +20,6 @@ Guests (not signed in) have strict caps per session, per visitor address, and ac
 
 Signed-in users have a separate Docs Assistant allowance that does not consume their normal AI chat quota.
 
-## AI Activity Log (`/me/studio`)
+## AI Studio (`/me/studio`)
 
-Signed-in users can view paginated audit metadata of their own AI requests (timestamp, feature, model alias, tokens, duration, status) at `/me/studio`. Prompts and answers are never stored there.
+Signed-in users can view paginated audit metadata of their own AI requests (timestamp, feature, model alias, tokens, duration, status) in **AI Studio** (`/me/studio`). Prompts and answers are never stored there.
