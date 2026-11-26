@@ -10,6 +10,13 @@
     "changes": [
       {
         "type": "feat",
+        "scope": "bot",
+        "text": "Move languages and character modes to live remote packs and unify user preferences",
+        "desc": "Languages and character tones such as Normal and Maid now load dynamically from external locale packs with offline caching and English fallback, so new languages or personas appear automatically in Discord and the dashboard without a restart. Personal language and character mode preferences are now stored together in one account record and can be edited in both /account and /me/settings.",
+        "timestamp": "2026-11-26T07:30:00Z"
+      },
+      {
+        "type": "feat",
         "scope": "support",
         "text": "Upgrade Support Desk Memories with AI ticket drafting, wiki-links, and graph view",
         "desc": "Closed support tickets can now be drafted from the full thread with AI (with persistent draft caching, an automatic fallback timeout, and a Discord close-card shortcut), auto-linked using [[Title]] references, indexed by tags, enriched by linked memories in search, and explored in an interactive force-directed graph.",
