@@ -1,6 +1,6 @@
 # Aserith
 
-Aserith is a Discord bot and web workspace with **Chino** as its AI character, covering AI chat, music, moderation, support desks, onboarding, leveling, economy, giveaways, voice rooms, alerts, forms, and personal tools.
+Aserith (formerly ChilledChino) is a Discord bot and web workspace with **Chino** as its AI character, covering AI chat, music, moderation, support desks, onboarding, leveling, economy, giveaways, voice rooms, alerts, forms, and personal tools.
 
 ## Product Surfaces
 

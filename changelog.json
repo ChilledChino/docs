@@ -9,6 +9,20 @@
     "summary": "Voice recordings, auto-renewing premium with fair upgrades and downgrades, your plan on the home page, and many reliability fixes.",
     "changes": [
       {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Fix server permissions, startup reliability, and 180+ issues across Discord and the dashboard",
+        "desc": "Fixed server owner permission lookups, bot startup wiring, voice channel ID handling, live music and AI streaming, moderation and giveaway edge cases, delayed workflow durability, GitHub and social alert delivery, and dashboard settings across all modules.",
+        "timestamp": "2026-11-26T13:45:00Z"
+      },
+      {
+        "type": "fix",
+        "scope": "dashboard",
+        "text": "Harden gateway and dashboard security, rate limiting, and session refresh reliability",
+        "desc": "Added global per-IP rate limiting, per-user live stream caps, strict URL and payload limits, safer billing proration math, and single-pass Discord session refreshes so active users are no longer logged out after token rotation.",
+        "timestamp": "2026-11-26T07:35:00Z"
+      },
+      {
         "type": "feat",
         "scope": "bot",
         "text": "Move languages and character modes to live remote packs and unify user preferences",

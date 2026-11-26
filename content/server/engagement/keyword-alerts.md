@@ -8,6 +8,7 @@ Let members watch specific words in your server and receive a Discord DM wheneve
 - **DM Alerts:** When a watched word is posted in an allowed channel you can view, Aserith sends a DM with a centered snippet and a jump link to the message.
 - **Noise Reduction:** Limited to **5 alerts per hour** per member per server. Alerts are skipped if you posted in that channel within the last **5 minutes**, or if the message is from a bot or contains Discord invite/gift links.
 - **Opt-Out:** Members can pause or opt out of keyword alerts for themselves at any time via [`/keywords`](/docs/reference/commands).
+- **Visibility:** Server admins and moderators with Keyword Alerts access can view and remove your watched words in this server's dashboard.
 
 ## For Admins (`/dashboard/<id>/keyword-alerts`)
 
