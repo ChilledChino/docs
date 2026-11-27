@@ -4,13 +4,16 @@ What Aserith and its AI character, Chino, process, what is stored, for how long,
 
 ## What Reaches the AI Provider
 
-Prompts go to Aserith's AI provider. Sent: system rules, your message and recent chat turns, tool results Chino requested (such as allowed channel messages, knowledge passages, or public web and GitHub excerpts), and pictures if allowed. **Never sent:** tokens, passwords, or other servers' data. The provider's own terms apply to what it receives.
+Prompts go to Aserith's AI provider. The provider's own terms apply to what it receives.
+
+- **What is sent:** System rules, your message and recent chat turns, tool results Chino requested (e.g. allowed channel messages, knowledge passages, or public web and GitHub excerpts), and pictures if allowed.
+- **What is never sent:** tokens, passwords, or other server data.
 
 ## Public Research Tools
 
 When you use interactive **Chat**, **Ask Chino**, or message summaries and both your personal setting and (in a server) the server's setting allow a provider, Chino can look up public GitHub repositories, YouTube public metadata, or bounded public web pages (up to 4 pages and 20,000 characters on the same site):
 
-- **Minimal Outbound Data:** External providers receive only the search term or public URL—never your Discord identity, server ID, or conversation text.
+- **Minimal Outbound Data:** External providers receive only the search term or public URL, never your Discord identity, server ID, or conversation text.
 - **Untrusted & Ephemeral:** Fetched text is treated as untrusted evidence, is never saved to storage or logged, and only returned source URLs may be cited. Private-network targets are refused before connecting.
 - **Strict Scope:** Public research tools are never offered to guests, Server Knowledge, scheduled runs, or Support Desk.
 
@@ -26,7 +29,7 @@ When you use interactive **Chat**, **Ask Chino**, or message summaries and both 
 | **Guest Counters** | Session ID + short hash of visitor address (never raw IP) | **40 days** |
 | **[Support Desk](/docs/server/support/desks) Transcripts** | Stored for closed tickets | Default period in [Support desks](/docs/reference/pricing#support-desks) (configurable per server) |
 | **Analytics Digest Messages** | Read in memory, summarized without authors/links, and dropped | Never stored |
-| **Voice Recordings** | The audio of each person who was recorded, in private storage. Only the host, server managers and the people who took part (and did not opt out) can play it | **7 days** after the meeting, then deleted |
+| **Voice Recordings** | The audio of each person who was recorded, in private storage. Only the host, server managers, and the people who took part (and did not opt out) can play it | **7 days** after the meeting, then deleted |
 | **Meeting Transcripts** | Not made: no meeting audio is sent to an AI provider | - |
 | **Premium Billing** | PayPal handles the payment; we never see card or bank details. We keep your PayPal subscription ID, your plan and its dates, and a log of premium changes (purchases, renewals, gifts, trials, cancellations, refunds) | For as long as billing records must be kept |
 
@@ -55,5 +58,5 @@ Admins can disable AI, restrict features, disable image inputs, disable public r
 ## Known Limitations
 
 - **Delete lag:** A deleted or edited message can still be quoted from a knowledge source until the next re-read (up to 1 hour for public sources, 24 hours otherwise).
-- **Opt-out and past calls:** Opting out stops future reads; it cannot remove text already sent to Aserith's AI provider.
+- **Opt-out and past calls:** Opting out stops future reads. However, it cannot remove text already sent to Aserith's AI provider.
 - **Provider retention:** Aserith's AI provider keeps data under its own policy.
