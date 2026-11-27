@@ -1,19 +1,19 @@
 # Right-Click AI Actions
 
-With **User Install** authorized on your Discord account, you can run AI actions with Chino on any message in any server, DM, or group DM.
+With **User Install** authorized on your Discord account, you can run Chino AI actions on any message in any server, DM, or group DM.
 
 ## Available Message Actions
 
 Right-click any message → **Apps**:
 
-- **Ask Chino** - Ask a custom question about the message.
-- **Explain** - Explain what the message means.
-- **Summarize** - Summarize a long message.
-- **Translate** - Translate the message.
+- **Ask Chino:** Ask a custom question about the message.
+- **Explain:** Get a plain explanation of what the message says.
+- **Summarize:** Condense a long message into key points.
+- **Translate:** Translate the message into your Discord language.
 
-## Behavior & Privacy
+## How It Works & Privacy
 
-- **Ephemeral Replies:** Only you see the response.
-- **Follow-Up Questions:** Click the follow-up button to ask more (1–500 chars) in a modal, or click **Source** to jump back to the original message.
-- **Images:** Attached images are included up to your plan's image limit if both your personal switch and plan allow it (for up to date data, see [Pricing and Limits](/docs/reference/pricing)).
-- **Opt-Out Respect:** Only the selected message is sent, and if the message's author opted out of Chino AI, the action refuses to read it.
+- **Ephemeral Replies:** Only you see the answer.
+- **Follow-Up Questions:** Click the **Follow-up** button on the reply to ask another question (**1 to 500 characters**) in a modal, or click **Source** (in servers) to jump back to the original message.
+- **Images:** Supported attached images on that message are analyzed if both your personal image switch and your plan allow it (see [Pricing and Limits](/docs/reference/pricing)).
+- **Strict Scope & Opt-Out:** Only the single message you selected is sent. If that message's author opted out of Chino AI, the action refuses to read it.

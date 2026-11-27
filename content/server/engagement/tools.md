@@ -2,24 +2,25 @@
 
 ## Auto Response
 
-Automatically reply when messages match a trigger string, which can be configured in [`/configure`](/docs/reference/commands) (`autoresponse`) or **Dashboard → Auto Response** (`/dashboard/<id>/auto-response`):
+Automatically send replies when messages match a trigger phrase, which can be configured in [`/configure`](/docs/reference/commands) (`autoresponse`) or **Dashboard → Auto Response** (`/dashboard/<id>/auto-response`):
 
-- Set trigger text, case sensitivity, plain text or embed reply, and channel/role blacklists.
+- Configure trigger text, case sensitivity, plain text or embed responses, and channel or role blacklists.
 
 ## Starboard
 
 Highlight popular messages in a dedicated channel. Configure in [`/configure`](/docs/reference/commands) (`starboard`) or **Dashboard → Starboard** (`/dashboard/<id>/engagement`):
 
-- Tracks reaction counts in real time, updates the starboard embed as stars change, forwards attachments, can grant optional rewards (coins, XP, shop item, or role), respects channel visibility so private messages stay private, and cleans up if the original message is deleted.
+- Tracks reaction thresholds in real time and updates star counts on the starboard embed automatically.
+- Forwards attachments, respects channel visibility so private channel messages stay private, can attach optional [rewards](/docs/server/community/economy) (coins, XP, shop item, or role), and cleans up the board entry if the original message is deleted.
 
-## Announcements
+## Scheduled Announcements
 
-Schedule future messages to any server channel in [`/configure`](/docs/reference/commands) (`announcements`) or **Dashboard → Announcements** (`/dashboard/<id>/announcements`).
+Schedule future messages to post to any server channel in [`/configure`](/docs/reference/commands) (`announcements`) or **Dashboard → Announcements** (`/dashboard/<id>/announcements`).
 
 ## Live Channel Counters
 
-Display live server stats as voice channel names. Configure in [`/configure`](/docs/reference/commands) (`channelstats`) or **Dashboard → Counters** (`/dashboard/<id>/counters`):
+Display live server statistics as voice channel names. Configure in [`/configure`](/docs/reference/commands) (`channelstats`) or **Dashboard → Counters** (`/dashboard/<id>/counters`):
 
-- **14 Built-in Kinds:** Members, Humans, Bots, Boosts, Channels, Roles, Online, Idle, Do Not Disturb, Offline, Text channels, Voice channels, Members in voice, Listening to music, plus per-role counters.
-- **Template:** Use `{count}` and optional `{kind}` (max 100 chars, e.g. `Members: {count}`).
-- Update frequency and channel caps follow your server's plan (for up to date data, see [Pricing and Limits](/docs/reference/pricing)).
+- **14 Built-In Kinds:** Members, Humans, Bots, Boosts, Channels, Roles, Online, Idle, Do Not Disturb, Offline, Text channels, Voice channels, Members in voice, and Listening to music, plus per-role counters.
+- **Template:** Use `{count}` and optional `{kind}` (up to 100 characters, e.g. `Members: {count}`, with `{` autocomplete in the dashboard).
+- Refresh interval and maximum counters follow your server's plan (see [Pricing and Limits](/docs/reference/pricing)).

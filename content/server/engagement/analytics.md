@@ -1,17 +1,17 @@
 # Analytics & Scheduled Reports
 
-Track server activity and post scheduled digests in [`/configure`](/docs/reference/commands) (`analytics`), [`/analytics`](/docs/reference/commands), or **Dashboard → Analytics** (`/dashboard/<id>/analytics` & `/dashboard/<id>/analytics-settings`).
+Track server activity, member retention, and scheduled digests in [`/configure`](/docs/reference/commands) (`analytics`), [`/analytics`](/docs/reference/commands), or **Dashboard → Analytics** (`/dashboard/<id>/analytics` and `/dashboard/<id>/analytics-settings`).
 
-## Activity Charts & Retention
+## Activity Charts & Cohort Retention
 
-- View time-series charts for members, messages, reactions, attachments, links, peak online, voice activity, boosts, and busiest day.
-- Track member retention: daily joins and leaves, 7-day and 30-day cohort retention, quiet members, and which channels new members post in first.
-- Retention window depends on your server's plan (for up to date data, see [Pricing and Limits](/docs/reference/pricing)).
+- **Time-Series Activity:** Explore activity charts over custom windows (from 5 minutes up to 400 days with automatic step sizing) covering members, messages, reactions, attachments, links, peak online count, voice activity, boosts, and busiest day.
+- **Member Retention:** Track daily joins and leaves, **7-day** and **30-day** weekly join cohorts, quiet members, and which channels new members post in first.
+- **History Window:** Data retention length follows your server's plan (see [Pricing and Limits](/docs/reference/pricing)).
 
-## Scheduled Reports & AI Summary
+## Scheduled Reports & Anonymized AI Summary
 
-Configure delivery channel, frequency (daily or weekly), day/time, and IANA timezone in **Analytics → Settings** (`/dashboard/<id>/analytics-settings`), or run [`/analytics`](/docs/reference/commands) on demand.
+Configure delivery channel, cadence (daily or weekly), schedule, and IANA timezone in **Analytics → Settings** (`/dashboard/<id>/analytics-settings`), or generate a report on demand with [`/analytics`](/docs/reference/commands).
 
-- **AI Conversation Summary (Off by Default):** Optionally summarizes recent messages from chosen channels into one short line per channel (plus up to 2 top-reacted message links).
-- **Strict Privacy:** Messages are sent without authors, links, or mentions as untrusted data and are never stored or logged (see [Privacy](/docs/privacy/overview)). Channels whose audience differs from the report channel are skipped before reading.
-- **Allowance:** Charged to the server's background AI allowance, not to any member. Plan limits control how many channels and messages are read (for up to date data, see [Pricing and Limits](/docs/reference/pricing)).
+- **AI Conversation Summary (Off by Default):** Optionally summarizes recent activity in your chosen channels into one short line per channel (plus up to 2 links to the most-reacted messages). This channel list is separate from the channels Chino reads in AI chat.
+- **Strict Privacy:** Messages are read in memory without author names, links, or mentions (skipping bots, webhooks, and private threads), summarized as untrusted data, and immediately discarded. Channels whose audience differs from the report channel are skipped before reading.
+- **Server Background Allowance:** Summarization uses the server's background AI allowance, never a member's quota, and failed calls are refunded. Plan limits set how many channels and messages per channel are summarized (from 3 channels / 100 messages on Free up to 12 channels / 300 messages on Luminary). Scheduled runs include a small fixed per-server offset so reports deliver reliably without spikes.

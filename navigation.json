@@ -13,6 +13,11 @@
     },
     {
       "type": "page",
+      "name": "Top Features",
+      "url": "/docs/top-features"
+    },
+    {
+      "type": "page",
       "name": "I want to...",
       "url": "/docs/goals"
     },
@@ -242,7 +247,7 @@
       "children": [
         {
           "type": "page",
-          "name": "Account & Profile",
+          "name": "Account, Workspace & Profile",
           "url": "/docs/personal/account"
         },
         {

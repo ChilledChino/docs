@@ -7,9 +7,9 @@ Gate giveaway entries so only eligible members can join. Configure requirements 
 | Requirement | How it works |
 |---|---|
 | **Required Role(s)** | Entrant must hold the configured role(s) |
-| **Message in Channel** | Entrant must send at least one message in a chosen channel |
-| **Keyword in Message** | Entrant's message must contain a specific keyword |
-| **Thread Join** | Entrant must join a specific thread |
+| **Message in Channel** | Entrant must send at least one message in the chosen channel |
+| **Keyword in Message** | Entrant's message must include the configured keyword |
+| **Thread Join** | Entrant must join the specified thread |
 | **Voice Channel Join** | Entrant must be connected to a voice channel |
 
-Members who do not meet all active requirements are shown what is missing when they attempt to enter.
+If a member does not meet every active requirement, Aserith tells them exactly which requirement is missing when they attempt to enter.

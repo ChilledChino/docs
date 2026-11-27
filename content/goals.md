@@ -1,39 +1,59 @@
 # I want to...
 
-Pick what you want to do. Each recipe points to the right command or dashboard page, plus the full guide.
+Pick what you want to do. Each recipe points to the command or dashboard page and its full guide.
 
-## Stop spam and raids
+## Record a voice meeting with consent
 
-Turn on AutoMod in [`/mod`](/docs/reference/commands) (`automod`) or **Dashboard → AutoMod**. Aserith filters bad messages as they arrive. Send alerts and actions to a log channel, and back up your server layout with snapshots. See [AutoMod](/docs/server/moderation/automod), [Member Reports & Mod Logs](/docs/server/moderation/reports-logs), and [Snapshots & Anti-Nuke](/docs/server/moderation/snapshots).
+Run [`/record`](/docs/reference/commands) or open **Dashboard → Recordings** (`/dashboard/<id>/recordings`). Aserith posts a visible opt-out notice in the voice channel, records per-speaker tracks, and deletes everything after 7 days. See [Voice Recordings](/docs/server/engagement/recordings).
 
-## Welcome new members
+## Build a server knowledge base & memory graph
 
-Set a greeting and a welcome card under **Dashboard → Greetings**, and let people pick roles themselves. See [Greetings](/docs/server/onboarding/greetings), [Welcome Canvas](/docs/server/onboarding/canvas) and [Roles](/docs/server/onboarding/roles).
+Add web docs, channels, forums, or pasted FAQs under **Dashboard → Knowledge Base** (`/dashboard/<id>/knowledge`), or promote resolved support tickets into reviewed Memories with `[[WikiLink]]` connections. See [Server Knowledge & /ask-server](/docs/ai/knowledge) and [Access Levels & Guest Chat](/docs/ai/access-guests).
 
-## Run a support desk
+## Run an AI-assisted support desk
 
-Open a desk in the dashboard so members can start private tickets with your staff. Chino can also triage incoming requests and learn from resolved answers. See [Support Desks](/docs/server/support/desks) and [Triage](/docs/server/support/triage).
-
-## Play music together
-
-Join a voice channel and use [`/play`](/docs/reference/commands) with a song name. Everyone can queue songs, and the Web DJ lets you run it from the browser. See [Playback](/docs/music/playback) and [Web DJ](/docs/music/web-dj).
-
-## Reward active members
-
-Turn on levels and XP, then add an economy, quests, and giveaways if you like. See [Leveling](/docs/server/community/leveling), [Economy](/docs/server/community/economy) and [Giveaways](/docs/server/community/giveaways).
-
-## Get AI answers from our rules
-
-Add your rules and guides as approved sources under **Dashboard → Knowledge Base**. Members then ask Chino and get answers with citations. See [Server Knowledge](/docs/ai/knowledge) and [Access Levels & Guest Chat](/docs/ai/access-guests).
+Create a desk and ticket types under **Dashboard → Support Desk** (`/dashboard/<id>/support/desks`). Members open private threads where Chino triages from your knowledge base and hands off to staff automatically when needed. See [Support Desks](/docs/server/support/desks) and [AI Triage & Queue](/docs/server/support/triage).
 
 ## Plan an event with friends
 
-Start a plan with [`/together`](/docs/reference/commands). Friends add their availability, vote, and RSVP, then Aserith moves everyone to voice. See [Plans](/docs/together/plans) and [Sessions](/docs/together/sessions).
+Start a plan with [`/together`](/docs/reference/commands) or `/together`. Everyone fills out a 30-minute availability grid, ranks options with Instant-Runoff voting, and RSVPs, then Aserith launches a Discord voice room with optional music. See [Plans & Scheduling](/docs/together/plans) and [Voting & Voice Handoff](/docs/together/sessions).
 
-## Automate the boring stuff
+## Play music together or run a Web DJ
 
-Describe what should happen, like a weekly reminder or a role after 7 days, and review the draft before it goes live. See [Automation](/docs/server/engagement/automation).
+Join a voice channel and run [`/play`](/docs/reference/commands), or control playback, crossfade, synced lyrics, autoplay, and personal playlists from `/music`. See [Playing Music](/docs/music/playback), [Crossfade, Autoplay & Lyrics](/docs/music/advanced), and [Web DJ](/docs/music/web-dj).
 
-## Give staff the right dashboard access
+## Stop spam, raids, and nukes
 
-Choose which roles can open which dashboard pages, so staff only see what they need. See [Permissions](/docs/admin/permissions).
+Turn on AutoMod in [`/mod`](/docs/reference/commands) (`automod`) or **Dashboard → AutoMod** (`/dashboard/<id>/automod`), route events to a log channel, and enable snapshots and Anti-Nuke under **Dashboard → Snapshots** (`/dashboard/<id>/snapshots`). See [AutoMod](/docs/server/moderation/automod), [Reports & Mod Logs](/docs/server/moderation/reports-logs), and [Snapshots & Anti-Nuke](/docs/server/moderation/snapshots).
+
+## Handle ban appeals on the web
+
+Enable your public appeal form at `/appeal/<id>` in **Dashboard → Ban Appeals** (`/dashboard/<id>/appeals`). Accepting an appeal unbans the member in Discord automatically. See [Ban Appeals](/docs/server/moderation/ban-appeals).
+
+## Welcome members with custom cards and roles
+
+Design 1000x300 cards with custom fonts in **Dashboard → Canvas Templates** (`/dashboard/<id>/canvas`), wire them into **Greetings** (`/dashboard/<id>/onboarding`), and publish self-role menus in **Roles** (`/dashboard/<id>/roles`). See [Greetings](/docs/server/onboarding/greetings), [Custom Canvas Cards](/docs/server/onboarding/canvas), and [Autoroles & Role Menus](/docs/server/onboarding/roles).
+
+## Automate repetitive server tasks
+
+Describe a rule in plain English with [`/automate`](/docs/reference/commands) (`draft`) or build it visually in **Dashboard → Workflows** (`/dashboard/<id>/automation`), simulate it against test events, and turn it on. See [Server Automation](/docs/server/engagement/automation).
+
+## Post YouTube, Twitch, Bluesky, or GitHub alerts
+
+Add creator feeds with exact event toggles in [`/configure`](/docs/reference/commands) (`socialalerts`) or **Dashboard → Social Alerts** (`/dashboard/<id>/socialalerts`). Streamers approve Twitch cheer access at `/me/twitch`. See [Social Alerts](/docs/server/engagement/social-alerts).
+
+## Collect staff applications
+
+Build a modal form with up to 5 questions and an Apply button in **Dashboard → Forms** (`/dashboard/<id>/forms`), review submissions in Discord or on the web, and grant roles or rewards on accept. See [Forms & Staff Applications](/docs/server/engagement/forms).
+
+## Reward active members
+
+Enable message and voice XP, add a server shop and daily quests, and run requirement-gated or Lucky Draw giveaways. See [Leveling & XP](/docs/server/community/leveling), [Economy, Shop & Quests](/docs/server/community/economy), and [Giveaways](/docs/server/community/giveaways).
+
+## Customize language, character mode, or AI persona
+
+Pick your language and bot voice (`Normal`, `Maid`) or write a custom AI character in [`/account`](/docs/reference/commands) or `/me/settings`. Server admins can also set a server language and server AI character. See [Account & Profile](/docs/personal/account) and [AI Chat & Modes](/docs/ai/overview).
+
+## Delegate dashboard permissions safely
+
+Grant roles or members `Read` or `Write` access to individual modules in **Dashboard → Permissions** (`/dashboard/<id>/permissions`), and preview what they see with **View As**. See [Dashboard Permissions](/docs/admin/permissions).

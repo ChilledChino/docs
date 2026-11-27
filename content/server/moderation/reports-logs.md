@@ -2,17 +2,17 @@
 
 ## Member Reports
 
-Members can report rule-breaking messages or users directly to staff without pinging moderators in public:
+Members can flag rule-breaking messages or users privately to staff without pinging moderators in public channels:
 
-- **In Discord:** Right-click a message → **Apps → Report message**, or right-click a member → **Apps → Report member**, and enter a reason. (Users cannot report themselves, bots, or webhooks.)
-- **Reviewing Reports:** Staff triage open reports, add resolution notes, and mark them as resolved or dismissed in [`/mod`](/docs/reference/commands) (`reports`) or **Dashboard → Reports** (`/dashboard/<id>/reports`).
+- **Submitting a Report:** Right-click a message → **Apps → Report message**, or right-click a member → **Apps → Report member**, and enter a reason. Members cannot report themselves, bots, or webhooks.
+- **Staff Triage:** Review open reports, inspect context, add resolution notes, and mark them as resolved or dismissed in [`/mod`](/docs/reference/commands) (`reports`) or **Dashboard → Reports** (`/dashboard/<id>/reports`).
 
 ## Mod Logs & Event Logs
 
-Configure log channels and toggle individual event types in [`/mod`](/docs/reference/commands) (`adminlogs`, `eventlogs`) or **Dashboard → Mod Logs** (`/dashboard/<id>/modlogs`):
+Choose target log channels and toggle individual event types in [`/mod`](/docs/reference/commands) (`adminlogs`, `eventlogs`) or **Dashboard → Mod Logs** (`/dashboard/<id>/modlogs`):
 
-- **Moderator Actions:** Bans, unbans, kicks, purges, slowmodes, timeouts, warnings, and [AutoMod](/docs/server/moderation/automod) triggers.
-- **Server Events:** Message edits/deletes, member joins/leaves, role/channel updates, and voice state changes.
-- **Dashboard Audit Log:** Configuration changes made on the dashboard are recorded separately (viewable by `Manage Server` and above).
+- **Moderator Actions:** Bans, unbans, kicks, purges, slowmodes, timeouts, warnings, and [AutoMod](/docs/server/moderation/automod) actions.
+- **Server Events:** Message edits and deletes, member joins and leaves, role and channel updates, and voice state changes.
+- **Dashboard Audit Log:** Configuration changes made through the dashboard or panels are logged separately and viewable by `Manage Server` and above.
 
 ![Reports and moderation logs](/images/feature_report_modlog.webm)

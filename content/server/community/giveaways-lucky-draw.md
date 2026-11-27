@@ -1,31 +1,31 @@
 # Winner Modes & Lucky Draw
 
-Choose how winners are picked when creating a giveaway in [`/giveaway`](/docs/reference/commands) or `/dashboard/<id>/giveaway`.
+Choose how winners are selected when creating a giveaway in [`/giveaway`](/docs/reference/commands) or `/dashboard/<id>/giveaway`.
 
 ## Winner Modes
 
 | Mode | How winners are chosen |
 |---|---|
-| **Random** | Aserith automatically draws random winner(s) when the giveaway ends |
-| **Manual** | Staff manually picks the winner(s) from the list of entrants |
-| **Lucky Draw** | Entrants play an interactive number-board game on the web to claim spots |
+| **Random** | Aserith draws random winner(s) automatically when the giveaway ends |
+| **Manual** | Staff selects the winner(s) manually from the list of eligible entrants |
+| **Lucky Draw** | Entrants claim numbers on an interactive web board, and the host draws the winning numbers |
 
-## Lucky Draw
+## How Lucky Draw Works
 
-Lucky Draw happens **after** the giveaway ends, in three steps.
+Lucky Draw runs **after** the giveaway closes, in three steps:
 
-1. **Entrants pick a number.** A **Lucky Draw** button appears on the giveaway card, linking to `/giveaway/<id>/<giveawayId>/games/lucky-draw`. You must have entered the giveaway. Pick **one** number from **1 to (entries + 10)**. Numbers are first come, first served, and you cannot change yours. This step runs for **6 hours**.
-2. **The host picks the winning numbers.** When the 6 hours are up, Aserith posts that entries are closed. On the same page, the **giveaway host or an Administrator** chooses as many different numbers as there are winners. Only numbers someone picked can be chosen. The people who picked them win, and Aserith announces them in Discord.
-3. **Done.** Winners are shown on `/giveaway/<id>/<giveawayId>`.
+1. **Entrants pick a number (6 hours):** A **Lucky Draw** button appears on the giveaway card linking to `/giveaway/<id>/<giveawayId>/games/lucky-draw`. Each entrant picks **one** available number from **1 to (entries + 10)**. Numbers are first come, first served and locked once chosen.
+2. **Host picks winning numbers:** Once step 1 closes, Aserith announces that picking has ended. On the same page, the **giveaway host or an Administrator** picks as many distinct numbers as there are winners (only claimed numbers can be picked). The holders win, and Aserith posts the announcement in Discord.
+3. **Done:** Final winners appear on `/giveaway/<id>/<giveawayId>` and receive any configured automatic rewards.
 
-### For Hosts
+### Host Controls & Fallbacks
 
-- **End picking early:** close step 1 before the 6 hours are up.
-- **Extend:** add between **5 minutes** and **6 hours**.
-- **If you do nothing:** 12 hours after step 1 closes, Aserith picks the winners at random.
-- **Reroll:** the host or an admin can reroll at any time ([`/giveaway`](/docs/reference/commands)).
+- **End Picking Early:** Close step 1 before the 6-hour timer finishes.
+- **Extend Window:** Add between **5 minutes** and **6 hours** to step 1.
+- **Host Timeout Fallback:** If the host does not pick within **12 hours** after step 1 closes, Aserith selects winners at random automatically.
+- **Reroll:** The host or an admin can reroll winners anytime via [`/giveaway`](/docs/reference/commands).
 
-### When There Are Not Enough Players
+### Not Enough Players
 
-- **Fewer entries than winners** when the giveaway ends: it ends without winners. Reroll once enough people have entered.
-- **Fewer picked numbers than winners** when step 1 closes: it ends without winners. Extend step 1 to give people more time.
+- **Fewer entries than winners** when the giveaway ends: ends without winners (reroll once enough entries exist).
+- **Fewer claimed numbers than winners** when step 1 closes: ends without winners (extend step 1 to give entrants more time).

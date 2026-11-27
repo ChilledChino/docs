@@ -1,16 +1,16 @@
 # Autoroles & Role Menus
 
-Manage join roles and self-assignable role menus in [`/configure`](/docs/reference/commands) (`roles`, `joinroles`) or **Dashboard → Onboarding & XP → Roles & Menus** (`/dashboard/<id>/roles`).
+Manage automatic join roles and self-assignable role menus in [`/configure`](/docs/reference/commands) (`roles`, `joinroles`) or **Dashboard → Onboarding & XP → Roles & Menus** (`/dashboard/<id>/roles`).
 
 ![Role menus and auto-roles](/images/feature_roles_and_menu.webm)
 
 ## Autoroles (Roles on Join)
 
-- Automatically assign one or more roles as soon as a member joins.
-- Plan limits apply (for up to date data, see [Pricing and Limits](/docs/reference/pricing)).
+- Automatically assign one or more roles as soon as a new member joins the server.
+- Role count caps follow your server's plan (see [Pricing and Limits](/docs/reference/pricing)).
 
 ## Self-Role Menus
 
-- **Reaction & Button Menus:** Build role menus and publish them to any text channel, or edit/repair existing menu messages.
-- **Allow / Block Lists:** Restrict which roles can use a menu ([plan limits](/docs/reference/pricing) apply).
-- **Hierarchy Safety Checks:** Aserith validates role assignability upfront and flags roles that are `@everyone`, bot-managed, above Aserith's highest role, or blocked by missing `Manage Roles`.
+- **Reaction & Button Menus:** Build reaction or interactive button role menus, publish them to any text channel, edit live menus in place, or repair missing messages.
+- **Allow / Block Lists:** Restrict which roles are permitted to pick roles from a menu (subject to [plan limits](/docs/reference/pricing)).
+- **Hierarchy Safety Checks:** Aserith validates every role upfront and flags any role that is `@everyone`, bot-managed, positioned above Aserith's highest role, or blocked by a missing `Manage Roles` permission.

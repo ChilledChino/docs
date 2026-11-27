@@ -8,14 +8,14 @@ Support Desk lets members open private support threads from a Discord panel, wit
 
 Configure desks in [`/configure`](/docs/reference/commands) (`support`) or **Dashboard → Support Desk → Desks & Types** (`/dashboard/<id>/support/desks`):
 
-1. **Create a Desk:** Pick the host channel and default staff notification channel.
-2. **Add Ticket Types:** Up to 5 buttons per row or 25 select menu options. Each type can set:
-   - **Name & Description** (up to 50 / 200 chars) and **Emoji / Button Style**.
-   - **Greeting Message** shown inside the new private thread.
-   - **AI Triage Toggle & Instructions** (optional per-type AI behavior).
-   - **Notification Override:** `inherit` from desk/server, `custom` channel/roles, or `off`.
-3. **Publish Panel:** Post the interactive panel to the host channel from [`/configure`](/docs/reference/commands) or the dashboard.
+1. **Create a Desk:** Pick the host text channel and a default staff notification channel.
+2. **Add Ticket Types:** Configure up to **5 buttons per row** or **25 select menu options**. Each type supports:
+   - **Name & Description** (up to 50 / 200 characters) plus **Emoji / Button Style**.
+   - **Greeting Message** posted inside the new private thread.
+   - **AI Triage Toggle & Instructions:** Enable Chino triage for that type and optionally supply type-specific support guidelines (fenced safely so they cannot override core rules).
+   - **Notification Override:** `inherit` from the desk/server, route to a `custom` channel and role pings, or turn pings `off`.
+3. **Publish Panel:** Post or refresh the interactive ticket panel in the host channel from [`/configure`](/docs/reference/commands) or the dashboard.
 
-## Private Threads
+## Private Threads & Privacy Notice
 
-When a member opens a ticket, Aserith creates a private Discord thread named `{type} · {username} ({last4digits})` and displays a privacy notice: only the member, Chino, and moderators who can manage threads can view it.
+When a member clicks a ticket type, Aserith creates a private Discord thread named `{type} · {username} ({last4digits})` and posts a clear privacy notice stating that only the member, Chino, and moderators who can manage threads can view the conversation.

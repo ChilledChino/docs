@@ -1,16 +1,16 @@
 # Reminders
 
-Create one-off or recurring reminders that deliver via Discord DM, from any server, DM, or `/me/reminders`.
+Create one-off or recurring reminders delivered by Discord DM, from any server, DM, group DM, or `/me/reminders`.
 
 ## Creating Reminders
 
-- **In Discord ([`/remind`](/docs/reference/commands)):** Use the `create` tab with natural language (`when` + `what` up to 1,500 chars), timezone, and optional repeat rule.
-- **Right-Click Context Menu:** Right-click any message → **Apps → Remind me about this**, enter when and optional timezone. **Link-only:** Aserith saves only the message link, never the message text.
-- **On the Web (`/me/reminders`):** Natural language input with live time preview and recurrence presets (`1d`, `1w`, or custom `h`/`d`/`w`).
-- **Via AI Chat:** Ask Chino in personal or server chat to list, create, snooze, or cancel your reminders.
+- **In Discord ([`/remind`](/docs/reference/commands)):** Open the `create` tab with natural-language timing (`when` + `what` up to **1,500 characters**), your timezone, and an optional repeat rule.
+- **Right-Click Message Action:** Right-click any message → **Apps → Remind me about this**, then enter when and an optional timezone. **Link-only:** Aserith stores only the message jump link, never the message text.
+- **On the Web (`/me/reminders`):** Natural-language time input with a live parsed-time preview and recurrence presets (`1d`, `1w`, or custom `h`/`d`/`w` intervals).
+- **Through Chino Chat:** Ask Chino in personal or server chat to list, create, snooze, or cancel your reminders directly.
 
-## Managing & Snoozing
+## Managing, Snoozing & DST
 
-- **DM Buttons:** When a reminder fires in DMs, click to snooze (`10m` or `1h`) or mark as done.
-- **Panel & Web:** Browse **Upcoming** (snooze `10m`, `1h`, `1d`, or cancel) and **History** (completed, cancelled, failed).
-- **DST Anchor:** Day-step recurrences preserve your local clock time across Daylight Saving Time transitions.
+- **DM Buttons:** When a reminder arrives in DMs, click to snooze (`10m` or `1h`) or mark it as done.
+- **Panel & Web Lists:** Browse **Upcoming** (snooze `10m`, `1h`, `1d`, or cancel) and **History** (completed, cancelled, or failed deliveries).
+- **DST Anchoring:** Day-based recurrences keep your local wall-clock time across Daylight Saving Time changes.

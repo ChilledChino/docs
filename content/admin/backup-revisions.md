@@ -4,13 +4,13 @@ Back up, transfer, and roll back server configurations from **Dashboard → Plan
 
 ## Export & Import (Share Settings)
 
-- **Export:** Downloads your server's configuration as `chino-settings-<id>.json`.
-- **Import:** Paste exported JSON to run a **dry-run verification** first, then apply valid sections. Each [module](/docs/reference/permissions)'s section is permission-checked against your RBAC grants.
+- **Export:** Downloads your server's settings as `chino-settings-<id>.json`. Only modules you have at least `Read` access to are included, and every export is written to the audit log.
+- **Import:** Paste exported JSON to run a **dry-run verification** first (no changes are written during dry run), inspect what will change, then apply valid sections. Every module section is checked against your `Write` RBAC grants before applying.
 
 ## Revision History, Drafts & Rollback
 
-Supported [modules](/docs/reference/permissions) maintain a revision history:
+Supported [modules](/docs/reference/permissions) keep a revision history:
 
-- **Drafts:** Save work-in-progress changes without affecting the live server, or discard drafts anytime.
-- **Publish:** Publish a draft with an optional audit note.
-- **Diff & Rollback:** Inspect diffs between any two past revisions (up to 50 recent entries) and roll back to a previous revision in one click.
+- **Drafts:** Save work-in-progress changes without affecting your live server, or discard drafts anytime.
+- **Publish:** Promote a draft live with an optional audit note.
+- **Diff & Rollback:** Compare diffs between any two past revisions (up to **50** recent entries) and roll back to an earlier revision in one click.

@@ -1,105 +1,105 @@
 # Master Feature List
 
-Every live feature in Aserith, ranked from most important to least important. Click any feature for its guide, or check [Commands](/docs/reference/commands), [Permissions](/docs/reference/permissions), and [Pricing](/docs/reference/pricing).
+Every live feature in Aserith in one index. Looking for the highlights first? See [Top Features](/docs/top-features), or check [Commands](/docs/reference/commands), [Permissions](/docs/reference/permissions), and [Pricing](/docs/reference/pricing).
 
-## 1. AI (Chino)
+## 1. AI & Knowledge Base
 
-| Feature | What it does | Discord | Web |
-|---|---|---|---|
-| [**AI Chat**](/docs/ai/overview) | Conversational assistant with server tools, public research tools, and optional image input | [`/ask`](/docs/reference/commands) | `/chat`, `/dashboard/<id>/chat` |
-| [**Server Knowledge & Memories**](/docs/ai/knowledge) | Grounded Q&A from approved text, URLs, channels, pins, forums, and Support Desk Memories | [`/ask-server`](/docs/reference/commands) | `/dashboard/<id>/knowledge`, `/chat/<slug>` |
-| [**Channel Catch Up**](/docs/ai/overview) | Ephemeral summary of missed channel messages with citations | [`/catchup`](/docs/reference/commands) | `/dashboard/<id>/chat` |
-| [**AI Server Setup**](/docs/ai/overview) | Proposes channel and role plans for admin approval | [`/setup`](/docs/reference/commands) | `/dashboard/<id>/chat` |
-| [**AI Automation Draft**](/docs/server/engagement/automation) | Drafts event-condition-action rules from plain English | [`/automate`](/docs/reference/commands) (`draft`) | `/dashboard/<id>/automation` |
-| [**Guest & Public Links**](/docs/ai/access-guests) | Unguessable public Q&A links protected by Turnstile | - | `/chat`, `/chat/<slug>` |
-| [**Docs Assistant**](/docs/ai/overview) | Built-in `/docs` helper (Ask Chino) that reads docs and guides you to settings | - | `/docs` |
+| Feature | What it does | How to access |
+|---|---|---|
+| [**AI Chat, Custom Characters & Public Research**](/docs/ai/overview) | Conversational assistant with server read tools, personal/server custom AI characters, GitHub/YouTube/same-site web research, personal reminder/plan tools, and optional image analysis | [`/ask`](/docs/reference/commands), `/chat`, `/dashboard/<id>/chat` |
+| [**Server Knowledge & Memory Graph**](/docs/ai/knowledge) | Grounded Q&A from web docs (up to 50 pages), channels, pins, forums (1-minute live post sync), and reviewed Memories with `[[WikiLink]]` 1-hop retrieval, AI compaction, and an interactive force-directed graph | [`/ask-server`](/docs/reference/commands), `/dashboard/<id>/knowledge`, `/chat/<slug>` |
+| [**Channel Catch Up**](/docs/ai/overview) | Ephemeral summary of missed messages in a channel with up to 15 citations | [`/catchup`](/docs/reference/commands), `/dashboard/<id>/chat` |
+| [**AI Server Setup**](/docs/ai/overview) | Inspects your server and proposes channel and role change plans for admin approval | [`/setup`](/docs/reference/commands), `/dashboard/<id>/chat` |
+| [**AI Automation Drafting**](/docs/server/engagement/automation) | Drafts event-condition-action workflow rules from plain English | [`/automate`](/docs/reference/commands) (`draft`), `/dashboard/<id>/automation` |
+| [**Guest Chat & Public Knowledge Links**](/docs/ai/access-guests) | Random, rotatable `/chat/<slug>` links protected by Turnstile for public Server Knowledge Q&A | `/chat`, `/chat/<slug>`, `/dashboard/<id>/ai-access` |
+| [**Interactive Docs Assistant**](/docs/ai/overview) | Built-in `/docs` helper (Ask Chino) that reads documentation, navigates to settings you can access, and highlights controls on screen | `/docs` |
 
-## 2. Music (Aserith Player)
+## 2. Music & Web DJ
 
-| Feature | What it does | Discord | Web | Preview |
-|---|---|---|---|---|
-| [**Music & Web DJ**](/docs/music/web-dj) | Play, queue, seek, jump, loop, shuffle, volume, DJ role, live web player with search and artwork | [`/play`](/docs/reference/commands), [`/music`](/docs/reference/commands) | `/music`, `/dashboard/<id>/music/settings` | ![Web DJ](/images/feature_music_web_standalone.webm) |
-| [**Dedicated Player Channel**](/docs/music/playback) | Always-on player card; typed requests auto-queue and auto-clean | [`/music`](/docs/reference/commands) (`player`) | `/dashboard/<id>/music/settings` | ![Player & playlists](/images/feature_playlist.png) |
-| [**Synced Lyrics**](/docs/music/advanced) | Live syllable/line-synced lyrics | [`/lyrics`](/docs/reference/commands) | `/music` | ![Synced lyrics](/images/feature_lyrics_music.webm) |
-| [**Autoplay & Crossfade**](/docs/music/advanced) | AI-curated or Spotify Radio queue refills + 1–12s transitions | [`/autoplay`](/docs/reference/commands), [`/crossfade`](/docs/reference/commands) | `/music` | - |
-| [**Personal Playlists**](/docs/music/web-dj) | Save queues, create/edit playlists, play to any active server | [`/music`](/docs/reference/commands) (`playlists`) | `/music/playlists` | - |
-| [**Audio Effects**](/docs/music/advanced) | Tone, Spatial/8D, Nightcore/Pitch, Modulation, Distortion filters | [`/music`](/docs/reference/commands) (`effects`) | - | - |
+| Feature | What it does | How to access |
+|---|---|---|
+| [**Standalone Web DJ**](/docs/music/web-dj) | Browser music player with live catalog search, official charts, Spotify Canvas visuals, idle auto-join, drag-and-drop queue, cross-server listening history, and real-time sync | `/music` |
+| [**Discord Playback & Dedicated Player Channel**](/docs/music/playback) | Instant JIT 1,000-track Spotify playlist loading, SoundCloud fallback, always-on player channel with auto-cleanup and one-click repair, DJ role, and safeguards | [`/play`](/docs/reference/commands), [`/music`](/docs/reference/commands), `/dashboard/<id>/music/settings` |
+| [**Crossfade, Automix & Autoplay**](/docs/music/advanced) | 1-12s server-synced crossfade transitions, automix, and AI-curated (30-track history) or Spotify Radio autoplay | [`/crossfade`](/docs/reference/commands), [`/autoplay`](/docs/reference/commands), `/music` |
+| [**Syllable-Synced Lyrics**](/docs/music/advanced) | Live-updating public lyrics card with a 3,800-character sliding window and word/syllable timing | [`/lyrics`](/docs/reference/commands), `/music` |
+| [**Audio Effects**](/docs/music/advanced) | Tone, Spatial/8D, Time & Pitch (Nightcore/Vaporwave), Modulation, and Distortion DSP filters | [`/music`](/docs/reference/commands) (`effects`) |
+| [**Personal Playlists**](/docs/music/web-dj) | Save, edit, and launch your own playlists across any server | [`/music`](/docs/reference/commands) (`playlists`), `/music/playlists` |
 
-## 3. Moderation
+## 3. Moderation, AutoMod & Server Safety
 
-| Feature | What it does | Discord | Web | Preview |
-|---|---|---|---|---|
-| [**AutoMod Engine**](/docs/server/moderation/automod) | 14 rule types, 4 presets, 7 actions, 41 ad types, dry-run tester | [`/mod`](/docs/reference/commands) (`automod`) | `/dashboard/<id>/automod` | ![AutoMod graph](/images/feature_automod.webm) |
-| [**Mod Commands & Hub**](/docs/server/moderation/commands) | Ban, unban, kick, purge (up to 1000), slowmode, warn, timeout, AFKs | [`/mod`](/docs/reference/commands), [`/ban`](/docs/reference/commands), [`/kick`](/docs/reference/commands), [`/purge`](/docs/reference/commands), [`/warn`](/docs/reference/commands) | `/dashboard/<id>/moderation`, `/dashboard/<id>/warnings` | ![Moderation panel](/images/feature_mod.webm) |
-| [**Member Reports**](/docs/server/moderation/reports-logs) | Right-click message/user reporting into a staff review queue | Right-click *Report* | `/dashboard/<id>/reports` | ![Reports & logs](/images/feature_report_modlog.webm) |
-| [**Mod & Admin Logs**](/docs/server/moderation/reports-logs) | Event audit logs and moderator action logs | [`/mod`](/docs/reference/commands) (`adminlogs`, `eventlogs`) | `/dashboard/<id>/modlogs` | - |
-| [**Ban Appeals**](/docs/server/moderation/ban-appeals) | Public ban appeal form with custom questions, staff review queue, and auto-unban on accept | - | `/dashboard/<id>/appeals`, `/appeal/<id>` | - |
-| [**Snapshots & Anti-Nuke**](/docs/server/moderation/snapshots) | Manual and daily server structure backups, diff & restore, opt-in anti-nuke protection | - | `/dashboard/<id>/snapshots` | - |
+| Feature | What it does | How to access |
+|---|---|---|
+| [**AutoMod Engine & Visual Rule Graph**](/docs/server/moderation/automod) | 14 real-time rules (including 41 ad types, anti-ghost-ping, and honeypot), 4 presets, 7 actions, and a dry-run tester | [`/mod`](/docs/reference/commands) (`automod`), `/dashboard/<id>/automod` |
+| [**Moderation Commands, Warnings & Timeouts**](/docs/server/moderation/commands) | Permanent or timed auto-unban, kick, purge (up to 1,000), slowmode, warning cases, timeouts (up to 28d), and AFK clearing | [`/mod`](/docs/reference/commands), [`/ban`](/docs/reference/commands), [`/kick`](/docs/reference/commands), [`/purge`](/docs/reference/commands), [`/warn`](/docs/reference/commands), `/dashboard/<id>/moderation`, `warnings` |
+| [**Member Reports & Audit Logs**](/docs/server/moderation/reports-logs) | Right-click message/member reporting into a staff queue, plus configurable moderator logs, server event logs, and dashboard audit history | Right-click *Report*, [`/mod`](/docs/reference/commands) (`reports`, `adminlogs`, `eventlogs`), `/dashboard/<id>/reports`, `modlogs` |
+| [**Public Ban Appeal Portal**](/docs/server/moderation/ban-appeals) | Public web appeal form with custom questions, anti-enumeration protection, 7-day denial cooldown, staff queue, and atomic unban-before-accept | `/dashboard/<id>/appeals`, `/appeal/<id>` |
+| [**Snapshots & Opt-In Anti-Nuke**](/docs/server/moderation/snapshots) | Manual and daily role/channel backups, live diff, dependency-ordered selective restore, and 60-second sliding-window anti-nuke protection | `/dashboard/<id>/snapshots` |
 
-## 4. Support AI & Desks
+## 4. Support Desk
 
-| Feature | What it does | Discord | Web | Preview |
-|---|---|---|---|---|
-| [**Multi-Desk Support Panels**](/docs/server/support/desks) | Publish button/select ticket panels with custom types in private threads | [`/configure`](/docs/reference/commands) (`support`) | `/dashboard/<id>/support/desks` | ![Support Desk](/images/feature_supportdesk_desk.png) |
-| [**AI Triage, Memories & Handoff**](/docs/server/support/triage) | Answers from server knowledge and reviewed memories, escalates to staff on request or failure | Private ticket threads | `/dashboard/<id>/support/queue` | ![AI triage](/images/feature_supportdesk_ai_escalation.png) |
-| [**Ticket Timeouts & Retention**](/docs/server/support/triage) | Auto-close inactive tickets and purge transcripts after N days | - | `/dashboard/<id>/support/settings` | - |
+| Feature | What it does | How to access |
+|---|---|---|
+| [**Multi-Desk Ticket Panels**](/docs/server/support/desks) | Publish button or select-menu panels that open private support threads with custom types, greetings, and per-type notification overrides | [`/configure`](/docs/reference/commands) (`support`), `/dashboard/<id>/support/desks` |
+| [**AI Triage, Escalation & Live Web Queue**](/docs/server/support/triage) | Chino triages tickets from Server Knowledge and Memories, hands off to staff automatically on request or failure, streams live transcripts, and auto-closes/purges on schedule | Private ticket threads, `/dashboard/<id>/support/queue`, `settings` |
+| [**Ticket-to-Memory Promotion**](/docs/server/support/triage) | One-click Discord and dashboard promotion of resolved tickets into anonymized, reviewed Memories | Closed tickets, `/dashboard/<id>/support/queue`, `/dashboard/<id>/knowledge` |
 
-## 5. Onboarding & Roles
+## 5. Voice Rooms & Voice Recording
 
-| Feature | What it does | Discord | Web | Preview |
-|---|---|---|---|---|
-| [**Welcome & Farewell**](/docs/server/onboarding/greetings) | Join/leave messages with placeholders and custom images | [`/configure`](/docs/reference/commands) (`welcome`, `farewell`) | `/dashboard/<id>/onboarding` | ![Welcome card](/images/feature_greet_farewell.png) |
-| [**Canvas Card Studio**](/docs/server/onboarding/canvas) | 1000×300 custom cards (avatars, fonts, gradients, progress bars) | - | `/dashboard/<id>/canvas` | ![Canvas Studio](/images/feature_custom_canvas.webm) |
-| [**Autoroles & Role Menus**](/docs/server/onboarding/roles) | Join roles + reaction/button self-role menus with hierarchy checks | [`/configure`](/docs/reference/commands) (`roles`, `joinroles`) | `/dashboard/<id>/roles` | ![Role menus](/images/feature_roles_and_menu.webm) |
+| Feature | What it does | How to access |
+|---|---|---|
+| [**Per-Speaker Voice Recording**](/docs/server/engagement/recordings) | Records voice meetings with a visible opt-out notice, per-speaker audio tracks, talk-time timelines, skip-silence, audio merge, live speaker view, and 7-day auto-deletion | [`/record`](/docs/reference/commands), `/dashboard/<id>/recordings` |
+| [**Managed Voice Rooms (Join-to-Create)**](/docs/server/engagement/voice) | Auto-created temporary voice channels with room owner controls, lock/hide/bitrate, blacklists, and auto-cleanup when empty | [`/voice`](/docs/reference/commands), [`/configure`](/docs/reference/commands) (`voice`), `/dashboard/<id>/voice-channels` |
 
-## 6. Community
+## 6. Onboarding, Roles & Canvas Studio
 
-| Feature | What it does | Discord | Web | Preview |
-|---|---|---|---|---|
-| [**Leveling & XP**](/docs/server/community/leveling) | XP tracking, multipliers, ignored roles/channels, level role rewards | [`/rank`](/docs/reference/commands), [`/leaderboard`](/docs/reference/commands) | `/dashboard/<id>/leveling` | ![Rank card](/images/feature_level_rank.webm) |
-| [**Economy & Shop**](/docs/server/community/economy) | Aserith Coins, daily/work/pay/rob, usable shop items, rewards everywhere, inventories | [`/economy`](/docs/reference/commands), [`/daily`](/docs/reference/commands), [`/work`](/docs/reference/commands), [`/item`](/docs/reference/commands) | `/dashboard/<id>/economy`, `/dashboard/<id>/shop` | ![Economy shop](/images/feature_economy_shop_quest.webm) |
-| [**Aserith Quests**](/docs/server/community/economy) | Rotating daily server quests with automatic coin, XP, item, or role rewards | [`/quests`](/docs/reference/commands) | `/dashboard/<id>/quests` | - |
-| [**Giveaways & Lucky Draw**](/docs/server/community/giveaways) | [Requirement-gated](/docs/server/community/giveaways-requirements) giveaways with Random, Manual, or [Lucky Draw](/docs/server/community/giveaways-lucky-draw) | [`/giveaway`](/docs/reference/commands) | `/dashboard/<id>/giveaway`, `/giveaway/<id>/<giveawayId>` | - |
-| [**Birthdays**](/docs/server/community/birthdays-games) | Member birthday tracking, upcoming list, channel/role announcements | [`/birthday`](/docs/reference/commands) | `/dashboard/<id>/birthdays` | - |
-| [**Mini-Games & AFK**](/docs/server/community/birthdays-games) | Multiplayer Quiz, TypeRacer (WPM), AFK status | [`/quiz`](/docs/reference/commands), [`/typeracer`](/docs/reference/commands), [`/afk`](/docs/reference/commands) | `/dashboard/<id>/community` | - |
+| Feature | What it does | How to access |
+|---|---|---|
+| [**Custom Canvas Card Studio**](/docs/server/onboarding/canvas) | Native 1000x300 PNG designer with up to 50 templates, 20 uploaded custom fonts, gradients, avatar decorations, progress bars, and live preview for Welcome, Farewell, Rank, and Profile | `/dashboard/<id>/canvas`, `/dashboard/<id>/canvas/studio` |
+| [**Welcome & Farewell Greetings**](/docs/server/onboarding/greetings) | Join and leave messages with `{` placeholder autocomplete, live preview, image URLs, or Canvas cards | [`/configure`](/docs/reference/commands) (`welcome`, `farewell`), `/dashboard/<id>/onboarding` |
+| [**Autoroles & Role Menus**](/docs/server/onboarding/roles) | Join roles plus reaction and button self-role menus with allow/block lists and role-hierarchy checks | [`/configure`](/docs/reference/commands) (`roles`, `joinroles`), `/dashboard/<id>/roles` |
 
-## 7. Engagement & Voice
+## 7. Leveling, Economy, Quests & Giveaways
 
-| Feature | What it does | Discord | Web |
-|---|---|---|---|
-| [**Managed Voice Rooms**](/docs/server/engagement/voice) | Join-to-Create temp voice channels with owner controls & blacklists | [`/voice`](/docs/reference/commands), [`/configure`](/docs/reference/commands) (`voice`) | `/dashboard/<id>/voice-channels` |
-| [**Voice Recordings**](/docs/server/engagement/recordings) | Record a voice meeting with a visible notice and opt-out, play it back per speaker for 7 days (pilot servers) | [`/record`](/docs/reference/commands) | `/dashboard/<id>/recordings` |
-| [**Social Alerts**](/docs/server/engagement/social-alerts) | YouTube, Twitch (including EventSub & cheers), Bluesky, and GitHub alerts with delivery health | [`/configure`](/docs/reference/commands) (`socialalerts`) | `/dashboard/<id>/socialalerts` |
-| [**Forms & Staff Applications**](/docs/server/engagement/forms) | Custom modal forms (up to 5 questions) with Apply buttons, staff review, and optional role/reward | Apply panels & review cards | `/dashboard/<id>/forms` |
-| [**Keyword Alerts**](/docs/server/engagement/keyword-alerts) | Member-configured DM alerts when watched words appear in visible channels | [`/keywords`](/docs/reference/commands) | `/dashboard/<id>/keyword-alerts` |
-| [**Automation Workflows**](/docs/server/engagement/automation) | Event-condition-action rules with visual builder, test simulator & revision diffs | [`/automate`](/docs/reference/commands) | `/dashboard/<id>/automation` |
-| [**Analytics & Digests**](/docs/server/engagement/analytics) | Activity charts, retention metrics, and scheduled reports with optional AI channel summaries | [`/analytics`](/docs/reference/commands) | `/dashboard/<id>/analytics` |
-| [**Auto Response**](/docs/server/engagement/tools) | Keyword triggers with channel/role blacklists | [`/configure`](/docs/reference/commands) (`autoresponse`) | `/dashboard/<id>/auto-response` |
-| [**Channel Counters**](/docs/server/engagement/tools) | 14 live stat counter types + per-role counters | [`/configure`](/docs/reference/commands) (`channelstats`) | `/dashboard/<id>/counters` |
-| [**Starboard**](/docs/server/engagement/tools) | Highlight popular messages into a starboard channel | [`/configure`](/docs/reference/commands) (`starboard`) | `/dashboard/<id>/engagement` |
-| [**Announcements**](/docs/server/engagement/tools) | Schedule future messages to server channels | [`/configure`](/docs/reference/commands) (`announcements`) | `/dashboard/<id>/announcements` |
+| Feature | What it does | How to access |
+|---|---|---|
+| [**Leveling & XP**](/docs/server/community/leveling) | Message and voice XP, role/channel multipliers, ignored lists, stacking or highest-only role rewards, level-up coins, Canvas rank cards, and web leaderboards | [`/rank`](/docs/reference/commands), [`/leaderboard`](/docs/reference/commands), [`/xp`](/docs/reference/commands), `/dashboard/<id>/leveling` |
+| [**Economy, Usable Shop & Rewards Everywhere**](/docs/server/community/economy) | Aserith Coins, daily/work/pay/rob, 9 shop item types (boosts, shields, loot boxes, temporary roles, redeemables), and unified rewards across 7 features | [`/economy`](/docs/reference/commands), [`/daily`](/docs/reference/commands), [`/work`](/docs/reference/commands), [`/use`](/docs/reference/commands), `/dashboard/<id>/economy`, `shop` |
+| [**Aserith Quests**](/docs/server/community/economy) | Rotating daily server quests with automatic coin, XP, item, or role rewards | [`/quests`](/docs/reference/commands), `/dashboard/<id>/quests` |
+| [**Giveaways & Lucky Draw**](/docs/server/community/giveaways) | [Requirement-gated](/docs/server/community/giveaways-requirements) giveaways with Random, Manual, or interactive web number-board [Lucky Draw](/docs/server/community/giveaways-lucky-draw) and public pages | [`/giveaway`](/docs/reference/commands), `/dashboard/<id>/giveaway`, `/giveaway/<id>/<giveawayId>` |
+| [**Birthdays, Mini-Games & AFK**](/docs/server/community/birthdays-games) | Automated birthday announcements and gifts, trivia Quiz, multiplayer TypeRacer (WPM), and AFK notices | [`/birthday`](/docs/reference/commands), [`/quiz`](/docs/reference/commands), [`/typeracer`](/docs/reference/commands), [`/afk`](/docs/reference/commands), `/dashboard/<id>/birthdays`, `community` |
 
-## 8. Personal Aserith
+## 8. Automation, Analytics, Alerts & Engagement
 
-| Feature | What it does | Discord | Web |
-|---|---|---|---|
-| [**Right-Click AI**](/docs/personal/context-actions) | Ask Chino, Explain, Summarize, Translate on any message | Right-click *Apps* | - |
-| [**Reminders**](/docs/personal/reminders) | Natural-language reminders, recurrences, snooze, link-only context menu | [`/remind`](/docs/reference/commands), Right-click *Remind me* | `/me/reminders` |
-| [**Account & Sessions**](/docs/personal/account) | Language, timezone, About Me, AI opt-out, active web sessions, AI Studio | [`/account`](/docs/reference/commands) | `/me`, `/me/settings`, `/me/security`, `/me/studio` |
-| [**Utilities & Fun**](/docs/personal/utilities) | Anime/animal images, Urban Dictionary, IP, movies, translate, server info | [`/anime`](/docs/reference/commands), [`/movie`](/docs/reference/commands), [`/server`](/docs/reference/commands) | - |
+| Feature | What it does | How to access |
+|---|---|---|
+| [**Visual Workflows (Server Automation)**](/docs/server/engagement/automation) | Node canvas and mobile step editor with 14 triggers, 12 condition fields, 10 actions, persistent delays up to 30 days, event simulator, version diffs, and AI drafting | [`/automate`](/docs/reference/commands), `/dashboard/<id>/automation` |
+| [**Analytics, Cohort Retention & AI Digests**](/docs/server/engagement/analytics) | Time-series activity charts, 7-day and 30-day join cohorts, quiet-member tracking, and scheduled reports with anonymized AI conversation summaries | [`/analytics`](/docs/reference/commands), `/dashboard/<id>/analytics`, `analytics-settings` |
+| [**Multi-Platform Social Alerts & Twitch Creator Hub**](/docs/server/engagement/social-alerts) | YouTube (WebSub + RSS), Twitch (EventSub + broadcaster-approved cheers), Bluesky, and GitHub (releases, issues, PRs, pushes) with explicit event toggles, delivery health, and paced backlog draining | [`/configure`](/docs/reference/commands) (`socialalerts`), `/dashboard/<id>/socialalerts`, `/me/twitch` |
+| [**Forms & Staff Applications**](/docs/server/engagement/forms) | Modal forms (1-5 questions) with Apply buttons, Discord and web review, applicant DMs, automatic role/reward grants, and automation hook | `/dashboard/<id>/forms` |
+| [**Keyword Alerts**](/docs/server/engagement/keyword-alerts) | Member-configured DM alerts with snippet and jump link when watched words appear in visible channels, with anti-spam caps and admin channel scopes | [`/keywords`](/docs/reference/commands), `/dashboard/<id>/keyword-alerts` |
+| [**Auto Response, Starboard, Counters & Announcements**](/docs/server/engagement/tools) | Keyword auto-replies, live starboard with optional rewards, 14+ live stat voice counters, and scheduled channel announcements | [`/configure`](/docs/reference/commands), `/dashboard/<id>/auto-response`, `engagement`, `counters`, `announcements` |
 
-## 9. Permissions, Plans & Support
+## 9. Aserith Together
 
-| Feature | What it does | Discord | Web |
-|---|---|---|---|
-| [**3-Level RBAC**](/docs/admin/permissions) | `None` / `Read` / `Write` per role or member across [delegable modules](/docs/reference/permissions) | Enforced in panels | `/dashboard/<id>/permissions` |
-| [**User-Owned Premium & Sponsorships**](/docs/admin/plans) | 5 tiers (Free to Luminary), monthly auto-renew, server sponsorships & share links ([up to date data](/docs/reference/pricing)) | [`/account`](/docs/reference/commands) (`premium`) | `/premium`, `/me/subscription` |
-| [**Backup & Revisions**](/docs/admin/backup-revisions) | Export/import server settings JSON + draft/publish/rollback history | - | `/dashboard/<id>/insights` |
-| [**Tickets & Feedback**](/docs/support/tickets) | Submit bugs/feedback and reply via web or Discord DMs | [`/report`](/docs/reference/commands), [`/tickets`](/docs/reference/commands) | `/feedback`, `/tickets` |
+| Feature | What it does | How to access |
+|---|---|---|
+| [**Group Plans & Availability Grids**](/docs/together/plans) | Coordinate game, study, and watch plans with reusable templates, invite codes, 7-day 30-minute availability grids, and overlap ranking | [`/together`](/docs/reference/commands), `/together` |
+| [**Ranked Voting, Sessions & Voice Handoff**](/docs/together/sessions) | Instant-Runoff ranked-choice voting, RSVPs, member-only SVG share cards, and one-click Discord voice room + music launch | [`/together`](/docs/reference/commands), `/together/<id>` |
 
-## 10. Aserith Together
+## 10. Personal Tools & Workspace
 
-| Feature | What it does | Discord | Web |
-|---|---|---|---|
-| [**Plans & Scheduling**](/docs/together/plans) | Game/study/watch plans, invites, 30-min availability grid, overlap finder | [`/together`](/docs/reference/commands) | `/together` |
-| [**Voting & Voice Handoff**](/docs/together/sessions) | Instant-Runoff ranked voting, RSVPs, launch voice room in a server | [`/together`](/docs/reference/commands) | `/together/<id>` |
+| Feature | What it does | How to access |
+|---|---|---|
+| [**Right-Click AI Actions**](/docs/personal/context-actions) | Ephemeral Ask Chino, Explain, Summarize, and Translate on any message in any server, DM, or group DM with follow-up modals | Right-click *Apps* |
+| [**Natural-Language & Link-Only Reminders**](/docs/personal/reminders) | One-off and DST-aware recurring DM reminders from Discord, web, AI chat, or right-click link-only message capture | [`/remind`](/docs/reference/commands), Right-click *Remind me*, `/me/reminders` |
+| [**Account, Languages, Character Modes & Workspace**](/docs/personal/account) | Dynamic languages (`en-US`, `ja-JP`, `id-ID`, or follow Discord), bot character modes (`Normal`, `Maid`), Server Control Center, `/explore` directory, starry theme, session manager, and AI Studio metadata logs | [`/account`](/docs/reference/commands), `/me`, `/me/settings`, `/me/security`, `/me/studio`, `/explore` |
+| [**Utilities, Lookups & Fun**](/docs/personal/utilities) | Urban Dictionary, IP lookup, movie search, translation, anime/animal/booru images, `/server` inspector, `/user info`, and `/info` | [`/define`](/docs/reference/commands), [`/ip`](/docs/reference/commands), [`/movie`](/docs/reference/commands), [`/translate`](/docs/reference/commands), [`/anime`](/docs/reference/commands), [`/animal`](/docs/reference/commands), [`/booru`](/docs/reference/commands), [`/server`](/docs/reference/commands), [`/user info`](/docs/reference/commands) |
+
+## 11. Permissions, Backups, Plans & Support
+
+| Feature | What it does | How to access |
+|---|---|---|
+| [**3-Level Dashboard RBAC & Diagnostics**](/docs/admin/permissions) | `None`, `Read`, or `Write` grants per role or member across web and Discord panels, read-only browsing, View As, and Why Can't I? traces | `/dashboard/<id>/permissions` |
+| [**Settings Backup & Revision Rollback**](/docs/admin/backup-revisions) | Permission-checked JSON export/import with dry-run validation, plus draft/publish/diff/rollback history (up to 50 revisions) | `/dashboard/<id>/insights` |
+| [**User-Owned Premium & Server Sponsorships**](/docs/admin/plans) | Account-owned subscriptions with prorated upgrades, server share slots, shareable sponsorship links, free trials, and gifts | [`/account`](/docs/reference/commands) (`premium`), `/premium`, `/me/subscription` |
+| [**Bug Reports & Feedback Tickets**](/docs/support/tickets) | Submit bug reports, feedback, or feature requests with optional Discord DM reply notifications | [`/report`](/docs/reference/commands), [`/tickets`](/docs/reference/commands), `/feedback`, `/tickets` |

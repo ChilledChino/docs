@@ -2,38 +2,38 @@
 
 Aserith uses a **user-owned premium model**: your subscription belongs to your Discord account and can be shared to servers you choose via [`/account`](/docs/reference/commands) (`premium`) or `/me/subscription`.
 
-For up to date data, see [Pricing and Limits](/docs/reference/pricing).
+See [Pricing and Limits](/docs/reference/pricing) for live tiers, prices, and exact caps.
 
 ## Subscribing
 
-Premium is a monthly PayPal subscription that renews by itself. Subscribe from `/premium`, the home page pricing, or `/me/subscription`.
+Premium is a monthly PayPal subscription that renews automatically. Subscribe from `/premium`, the home page pricing, or `/me/subscription`.
 
-| You want to                    | What happens                                                                                                                                                    |
-| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Upgrade**                    | You only need to pay the price difference for the remainder of the month. The new tier starts immediately and the new price applies from the following renewal. |
-| **Downgrade**                  | Nothing is charged and you get to keep your tier until the month ends. Afterwards, you switch.                                                                  |
-| **Undo a downgrade**           | Revert back to your tier again. This is only possible before its month ends.                                                                                    |
-| **Cancel**                     | **Cancel auto-renew** on `/me/subscription`. This stops PayPal from charging you again and you get to keep your premium until the month ends.                   |
-| **Keep a month-by-month plan** | **Turn on auto-renew**. The first charge is when your current premium ends.                                                                                     |
+| You want to            | What happens                                                                                                                                      |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Upgrade**            | Pay only the prorated price difference for the remainder of the month. Your new tier starts immediately, and the new full price applies on your next renewal. |
+| **Downgrade**          | Nothing is charged now. You keep your current tier until the paid month ends, then switch automatically.                                          |
+| **Undo a downgrade**   | Select your current tier again before the billing month ends.                                                                                     |
+| **Cancel**             | Click **Cancel auto-renew** on `/me/subscription`. PayPal stops billing you, and you keep premium until the paid month ends.                      |
+| **Turn on auto-renew** | Enable auto-renew on a month-by-month plan; the first renewal charge happens when your current period ends.                                       |
 
-- **Failed payment:** premium stays on for a few days while PayPal retries, and Aserith sends you a DM.
-- **Refund:** premium immediately ends when the payment is refunded.
-- **Price changes:** your price stays the same until you change plans.
+- **Failed payment:** Premium stays active for a short grace window while PayPal retries, and Aserith sends you a Discord DM.
+- **Refund:** Premium immediately ends when a payment is refunded.
+- **Price lock:** Your subscription price stays locked until you change plans.
 
-## Free Trials and Gifts
+## Free Trials & Gifts
 
-- **Free trial:** when trials are offered, start one from the plan window. No PayPal and no card. Only one trial period is possible per Discord account. To prevent abuse, brand new accounts are not allowed to start a free trial period.
-- **Gift:** A free premium given to you for a set time.
-- Subscribing during a free trial or gift costs nothing until it ends.
+- **Free trial:** When trials are available, start one directly from the plan dialog without PayPal or a card. Only one trial period is possible per Discord account, and to prevent abuse, brand-new accounts cannot start a free trial.
+- **Gift:** Free premium granted for a set duration with no payment required.
+- Subscribing during an active free trial or gift charges nothing until that period ends.
 
-## Server Sponsorship & Share Links
+## Server Sponsorships & Share Links
 
 Subscribers can sponsor servers using their plan's server share slots:
 
-- **Manage Sponsorships (`/me/subscription`):** Lists servers where Aserith is installed and shows each server's current sponsorship state.
-- **Per-Server Sponsorship Page (`/me/subscription/server/<id>`):** Enable or revoke your plan's sponsorship for a server from one page, and return straight to the dashboard page you came from.
-- **Shareable Invitation Links:** Copy a direct share link for any server so another subscriber can open `/me/subscription/server/<id>` and sponsor that server with their own plan.
-- **Server Overview Status:** The server overview displays the active Aserith plan name provided by sponsorship without exposing the sponsoring account's Discord ID.
-- **What Follows the Plan:** A server's limits (e.g. counters, voice rooms, role menus, shop items, and more) follow the plan shared to it. Your personal AI allowance follows your own plan; background AI features (e.g. music autoplay or scheduled report summaries) use the server's allowance. See [AI Usage Limits](/docs/ai/limits).
+- **Manage Sponsorships (`/me/subscription`):** Lists your servers where Aserith is installed along with each server's sponsorship and active tier status.
+- **Per-Server Sponsorship Page (`/me/subscription/server/<id>`):** Enable or revoke your sponsorship for a server from one page, and return straight to the dashboard page you came from. Claims are serialized per subscriber so simultaneous clicks never exceed your slot cap.
+- **Shareable Invitation Links:** Copy a share link for any server so another subscriber can open `/me/subscription/server/<id>` and sponsor that server using their own plan.
+- **Private Sponsor Identity:** The server overview displays the active Aserith plan name (`Free`, `Basic`, `Master`, `Aristocrat`, `Luminary`) without exposing the sponsoring user's Discord ID to server members.
+- **What Follows Which Plan:** Server limits (e.g. counters, voice rooms, role menus, shop items, analytics retention, and more) follow the plan shared to the server. Your personal AI allowance follows your own plan, while background server AI features (e.g. AI music autoplay and scheduled digest summaries) use the server's allowance (see [Usage Limits & Fair Use](/docs/ai/limits)).
 
 Prices, tiers, and every limit are listed in [Pricing and Limits](/docs/reference/pricing).

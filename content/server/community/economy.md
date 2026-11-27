@@ -1,6 +1,6 @@
 # Economy, Shop & Quests
 
-Run a server currency (**Aserith Coins**) with a role-integrated shop, rotating **Aserith Quests**, and unified rewards across server features.
+Run a server currency (**Aserith Coins**) with a usable item shop, rotating **Aserith Quests**, and unified rewards across your server.
 
 ![Economy shop and daily quests](/images/feature_economy_shop_quest.webm)
 
@@ -9,16 +9,16 @@ Run a server currency (**Aserith Coins**) with a role-integrated shop, rotating 
 | Command | What it does |
 |---|---|
 | [`/daily`](/docs/reference/commands) | Claim your daily Aserith Coins reward |
-| [`/work`](/docs/reference/commands) | Work a shift to earn Aserith Coins (on cooldown) |
-| [`/pay`](/docs/reference/commands) `<user> <amount>` | Transfer Aserith Coins to another member |
-| [`/rob`](/docs/reference/commands) `<user>` | Attempt to steal Aserith Coins (risks a penalty on failure) |
-| [`/profile`](/docs/reference/commands) `[user]` | View balance, quest progress, and badges |
-| [`/inventory`](/docs/reference/commands) `[user]` | View owned shop items, what each one does, and your running boosts |
-| [`/use`](/docs/reference/commands) `<item>` | Use an item from your inventory (boosts, loot boxes, shields, temporary roles, rewards) |
-| [`/quests`](/docs/reference/commands) | View today's active server quests and progress |
+| [`/work`](/docs/reference/commands) | Work a shift to earn Aserith Coins (cooldown applies) |
+| [`/pay`](/docs/reference/commands) `<user> <amount>` | Send Aserith Coins to another member |
+| [`/rob`](/docs/reference/commands) `<user>` | Attempt to steal Aserith Coins (risks a penalty if caught; blocked by Rob Shield) |
+| [`/profile`](/docs/reference/commands) `[user]` | Renders a complete profile image card combining economy and leveling stats (balance, level, XP, quest progress, and badges), customizable per server in [Canvas Templates](/docs/server/onboarding/canvas) and per user via `/me/canvas` |
+| [`/inventory`](/docs/reference/commands) `[user]` | Inspect owned shop items, their effects, and currently running boosts |
+| [`/use`](/docs/reference/commands) `<item>` | Activate an inventory item (boosts, loot boxes, shields, temporary roles, redeemables) |
+| [`/quests`](/docs/reference/commands) | View today's active server quests and your progress |
 | [`/economy`](/docs/reference/commands) | All-in-one panel (`wallet`, `inventory`, `shop`, `settings`) |
 
-## Staff Item & Inventory Commands
+## Staff Item Commands
 
 | Command | What it does |
 |---|---|
@@ -30,38 +30,42 @@ Run a server currency (**Aserith Coins**) with a role-integrated shop, rotating 
 Configure in [`/economy`](/docs/reference/commands) (`settings`) or **Dashboard → Economy / Shop / Quests** (`/dashboard/<id>/economy`, `/dashboard/<id>/shop`, `/dashboard/<id>/quests`):
 
 - **Rates:** Starting balance, per-message coin rate, daily reward amount, and quest reward amount.
-- **Shop Items:** Create items with prices, stock/inventory caps and a type (for up to date limits, see [Pricing and Limits](/docs/reference/pricing)). See the item types below.
-- **Daily Quests (Aserith Quests):** Rotating daily pool for activities like winning quizzes, running commands, and spending coins (for up to date limits, see [Pricing and Limits](/docs/reference/pricing)).
-- **Inventory Admin:** Inspect or adjust member balances and items from the dashboard or with `/item give` and `/item take`.
+- **Shop Items:** Define items with prices, stock limits, per-user inventory caps, and an item type (see [Pricing and Limits](/docs/reference/pricing) for caps).
+- **Daily Quests (Aserith Quests):** Rotating daily tasks from the built-in pool and custom server quests. Custom quests can be created, edited in place, paused, or deleted from `/dashboard/<id>/quests`, and triggers can stack multiple AND-combined conditions (up to 5 per quest, such as sending a message in a specific channel that contains a word and meets a minimum length, reacting in a channel with a standard or custom server emote, or joining a specific voice channel while streaming with a minimum member count).
+- **Member Admin (`/dashboard/<id>/economy-admin`):** Inspect or adjust member balances and inventories from the dashboard, or use `/item give` and `/item take`.
 
 ## Rewards Everywhere
 
-Aserith uses one unified reward format across your server—combining **Aserith Coins**, **XP**, **shop items**, and **roles**—so you can attach rewards to:
+Aserith uses one unified multi-reward bundle (up to 5 entries) across the server, combining any mix of **Aserith Coins**, **XP**, **shop items** (multiple distinct items supported), **permanent roles**, **temporary roles** (`1` to `720` hours), **coin boosts** (`10` to `300%`, `1` to `168` hours), **XP boosts** (`10` to `300%`, `1` to `168` hours), and **rob shields** (`1` to `168` hours). You can attach rewards to:
 
 - **Quests** (completion rewards)
-- **Leveling** (level-up rewards)
-- **Giveaways** (winner prizes)
+- **Leveling** (milestone rewards)
+- **Giveaways** (automatic winner prizes)
 - **Birthdays** (annual birthday gifts)
-- **Forms & Staff Applications** (reward granted on accept)
-- **Starboard** (reward when a message hits the board)
-- **Automation Workflows** (via the `give_reward` action—see [Server Automation](/docs/server/engagement/automation))
+- **Forms & Staff Applications** (granted when accepted)
+- **Starboard** (granted when a message makes the board)
+- **Automation Workflows** (via the `give_reward` action; see [Server Automation](/docs/server/engagement/automation))
+
+Timed reward effects follow safe stacking rules:
+- If a member already holds an active boost, shield, or temporary role of the same kind, earning another reward extends the remaining duration (up to `720` hours for temporary roles, `168` hours for boosts and shields) and keeps the higher boost percentage.
+- If a member already holds a role permanently, earning that role as a temporary reward skips attaching an expiry timer so the bot never strips a permanent role.
 
 ## Item Types
 
-Roles and XP apply the moment an item is bought. Every other type goes to the member's inventory and works when they run `/use`.
+**Role** and **XP** items apply immediately upon purchase. All other types go to the member's inventory and activate when they run [`/use`](/docs/reference/commands).
 
 | Type | What `/use` does | Settings |
 |---|---|---|
-| **Ordinary** | Nothing, it is a collectible | None |
-| **Role** | Gives the role on purchase, for good | Role |
-| **XP** | Gives XP on purchase | 1 to 500 XP |
-| **Temporary role** | Gives the role, Aserith takes it back when the time is up | Role, 1 to 720 hours |
-| **Coin boost** | More Aserith Coins from messages, `/daily` and `/work` | 10 to 300%, 1 to 168 hours |
-| **XP boost** | More XP from both messages and voice activity | 10 to 300%, 1 to 168 hours |
-| **Loot box** | A random amount of Aserith Coins | Minimum and maximum, up to 100,000 |
-| **Rob shield** | Nobody can `/rob` the member | 1 to 168 hours |
-| **Redeemable** | Posts in a staff channel so a moderator hands out the reward (a custom emoji, a shout-out, anything) | Staff channel |
+| **Ordinary** | Collectible item with no active effect | None |
+| **Role** | Grants a permanent role on purchase | Role |
+| **XP** | Grants XP on purchase | `1` to `500` XP |
+| **Temporary role** | Grants a role and removes it automatically when time expires | Role, `1` to `720` hours |
+| **Coin boost** | Increases Aserith Coins earned from messages, `/daily`, and `/work` | `10` to `300%`, `1` to `168` hours |
+| **XP boost** | Increases XP earned from both messages and voice | `10` to `300%`, `1` to `168` hours |
+| **Loot box** | Pays a random amount of Aserith Coins | Min and max, up to `100,000` |
+| **Rob shield** | Blocks other members from using `/rob` on you | `1` to `168` hours |
+| **Redeemable** | Posts a fulfillment card in a staff channel for manual rewards (custom emojis, shout-outs, etc.) | Staff channel |
 
-- One boost, shield or temporary role of each kind runs at a time. Using a second one while the first is active is refused and keeps the item.
-- A temporary role the member already has is refused, so its end never removes a role they own.
-- If Discord refuses a temporary role or the staff post, the item is given back.
+- Only one boost, shield, or temporary role of the same type can run at once; trying to activate a second one is refused and keeps the item in inventory.
+- Using a temporary role item for a role the member already holds is refused so expiry never strips an existing permanent role.
+- If Discord rejects the role grant or staff channel post, the item is refunded to the member's inventory automatically.

@@ -1,6 +1,6 @@
 # Leveling & XP
 
-Reward active members with XP, ranks, and automatic role rewards.
+Reward active members with message and voice XP, ranks, Canvas rank cards, and automatic role rewards.
 
 ![Leveling and rank card](/images/feature_level_rank.webm)
 
@@ -8,28 +8,27 @@ Reward active members with XP, ranks, and automatic role rewards.
 
 | Command | What it does |
 |---|---|
-| [`/rank`](/docs/reference/commands) `[user]` | Shows your (or another member's) XP, current level, server rank, and Canvas rank card |
+| [`/rank`](/docs/reference/commands) `[user]` | Renders an image rank card with your (or another member's) XP, level, and server rank using the user's personal card (from `/me/canvas` when allowed by the server), the server's default [Canvas rank card](/docs/server/onboarding/canvas), or the built-in rank card |
 | [`/leaderboard`](/docs/reference/commands) | Paginated server XP leaderboard |
 
 ## Staff Commands
 
 | Command | What it does |
 |---|---|
-| [`/xp give`](/docs/reference/commands) `<member> <amount>` | Give a member XP |
-| [`/xp take`](/docs/reference/commands) `<member> <amount>` | Take XP away |
-| [`/xp set-level`](/docs/reference/commands) `<member> <level>` | Put a member at the start of a level |
-| [`/xp reset`](/docs/reference/commands) `<member>` | Set a member's XP and level back to zero |
+| [`/xp give`](/docs/reference/commands) `<member> <amount>` | Add XP to a member |
+| [`/xp take`](/docs/reference/commands) `<member> <amount>` | Subtract XP from a member |
+| [`/xp set-level`](/docs/reference/commands) `<member> <level>` | Place a member at the start of a target level |
+| [`/xp reset`](/docs/reference/commands) `<member>` | Reset a member's XP and level to zero |
 
-These need `Manage Server` by default and write access to leveling in [Aserith's permissions](/docs/admin/permissions). Every change is in the audit log and moves reward roles to the new level; it does not announce a level-up or pay level-up coins.
+Staff commands require `Manage Server` by default or `Write` access to the **Leveling** [module](/docs/admin/permissions). Every adjustment is logged in the audit log and updates role rewards to match the new level without sending level-up announcements or paying level-up coins.
 
 ## Configuration
 
-Set up in [`/configure`](/docs/reference/commands) (`leveling`, `rewards`) or **Dashboard → Leveling** (`/dashboard/<id>/leveling` or `/dashboard/<id>/xp`):
+Configure in [`/configure`](/docs/reference/commands) (`leveling`, `rewards`) or **Dashboard → Leveling** (`/dashboard/<id>/leveling` or `/dashboard/<id>/xp`):
 
-- **General:** Enable/disable leveling, set XP gain rates, the custom level-up message, and where level-ups are announced: the level-up channel (nothing is sent until one is picked), where the member leveled up (a voice channel's chat for voice XP), a DM, or not at all.
-- **Level-up coins:** Pay a set number of Aserith Coins on every level-up (0 to 10,000).
-- **Multipliers:** Boost XP for specific roles or channels.
-- **Ignored Lists:** Exclude specific roles or channels (e.g. bot-spam) from earning XP.
-- **Role Rewards:** Automatically grant roles (and optional coins, XP, or shop items) when a member reaches a target level (for up to date limits, see [Pricing and Limits](/docs/reference/pricing)). Choose whether members keep every reward up to their level, or only the highest one reached (the old one is swapped for the new).
-- **XP boosts:** XP boost items from the shop raise both message and voice XP while they run.
-- **Web Leaderboard:** Browse and search the full server leaderboard in the dashboard.
+- **General & Announcements:** Enable/disable leveling, tune XP rates, edit the level-up message template (with `{` placeholder autocomplete), and choose where level-ups post: a dedicated channel (nothing posts until a channel is picked), the channel where the member leveled up (voice channel chat for voice XP), a DM, or silent.
+- **Level-Up Coins:** Automatically award a configured amount of Aserith Coins (`0` to `10,000`) on each level-up.
+- **Multipliers & Ignored Lists:** Boost XP in specific channels or for specific roles, and exclude channels or roles (e.g. bot-spam) from earning XP.
+- **Role Rewards:** Automatically grant roles (plus optional coins, XP, or shop items) at milestone levels (see [Pricing and Limits](/docs/reference/pricing) for caps). Choose whether members stack every unlocked role or keep only the highest earned reward role (replacing the previous one).
+- **XP Boost Items:** Active XP boost items from the [server shop](/docs/server/community/economy) boost both message and voice XP while active.
+- **Web Leaderboard:** Search and browse the full server leaderboard in the dashboard.
