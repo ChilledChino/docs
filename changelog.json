@@ -9,6 +9,62 @@
     "summary": "Voice recordings, auto-renewing premium with fair upgrades and downgrades, your plan on the home page, and many reliability fixes.",
     "changes": [
       {
+        "type": "audit",
+        "scope": "bot",
+        "text": "Harden gateway caching, rate limiting, public form security, and recorder exports",
+        "desc": "Improved Discord member lookup resilience and clean shutdowns, added rate limits on picker and anonymous AI endpoints, bounded voice recorder exports with disconnect cancellation, and tightened public form authentication and preview concurrency.",
+        "timestamp": "2026-11-27T19:15:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "ai",
+        "text": "Add smart multi-source web search powered by SearXNG",
+        "desc": "Chino can now search the live web across multiple queries in parallel, read multiple pages concurrently, and synthesize up-to-date answers with cited source links for current events, vulnerabilities, and external fact questions.",
+        "timestamp": "2026-11-27T19:00:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "ai",
+        "text": "Add per-feature AI Tools controls for servers and personal chats",
+        "desc": "Server admins can toggle external AI tool categories (Web search, URL reader, GitHub, YouTube, and server activity stats) per feature from the new AI Tools dashboard page and /configure, while users can set personal defaults in /me/settings and /account with stricter disabled settings always taking precedence.",
+        "timestamp": "2026-11-27T17:30:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "Upgrade Canvas Studio with shapes, frosted glass, UI blocks, multi-select, and redesigned Aserith cards",
+        "desc": "Canvas Studio now supports up to 60 layers per template, geometric shapes with frosted glass backdrop blur, solid and dashed dividers, circular progress rings, universal layer rotation, opacity, renaming, and hide toggles. You can also drag 8 resize handles and a rotation knob, marquee or Shift+click multi-select layers to align or distribute them, insert 1-click UI blocks such as a Sidebar Panel, and start from redesigned frosted-glass Aserith Rank and Profile cards.",
+        "timestamp": "2026-11-27T16:00:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "Add custom Rank and Profile image cards with personal overrides",
+        "desc": "Slash commands /rank and /profile now render PNG image cards using personal member cards from /me/canvas, server defaults, or built-in cards. Server admins can toggle \"Allow personal member overrides\" in Canvas settings, and templates now support sizes up to 2000x2000 with up to 30 layers.",
+        "timestamp": "2026-11-27T15:21:18Z"
+      },
+      {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "Upgrade Forms with multi-page branching, Decor Studio, in-place canvas builder, and AI Form Helper",
+        "desc": "Forms now support collect and review workflows, server-anonymous and public Turnstile links, 20 field types including Discord pickers, visual multi-page branching rules, light/dark contrast-aware Decor theming, an in-place Google-Forms-style builder with floating quick-add tools and live test preview, local draft recovery, starter templates, summary analytics, exports, and an interactive AI Form Helper.",
+        "timestamp": "2026-11-27T14:43:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "bot",
+        "text": "Add per-event Social Alert messages, role-ping toggles, and YouTube event separation",
+        "desc": "Configure custom templates, placeholders, and role pings per event type across Discord and the dashboard, and filter YouTube uploads, Shorts, live streams, and upcoming premieres separately.",
+        "timestamp": "2026-11-26T17:04:03Z"
+      },
+      {
+        "type": "feat",
+        "scope": "bot",
+        "text": "Unify /game commands and connect mini-games to quests",
+        "desc": "Moved /quiz and /typeracer under /game quiz and /game typeracer and wired mini-game matches and wins directly into server quest progress.",
+        "timestamp": "2026-11-26T15:40:00Z"
+      },
+      {
         "type": "fix",
         "scope": "bot",
         "text": "Fix server permissions, startup reliability, and 180+ issues across Discord and the dashboard",
