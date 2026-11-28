@@ -9,6 +9,20 @@
     "summary": "Voice recordings, auto-renewing premium with fair upgrades and downgrades, your plan on the home page, and many reliability fixes.",
     "changes": [
       {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Fix single-worker startup",
+        "desc": "Workers accept Discord identify requests without shard metadata. The bot API no longer requires a web assets folder to start.",
+        "timestamp": "2026-11-28T17:10:00Z"
+      },
+      {
+        "type": "change",
+        "scope": "ai",
+        "text": "Improve web search retries",
+        "desc": "Chino can try broader queries and filters when a web search returns nothing, with up to 40 searches per answer by default. The dashboard shows live search queries, website counts, and expandable source links alongside answer references.",
+        "timestamp": "2026-11-28T17:05:07Z"
+      },
+      {
         "type": "audit",
         "scope": "bot",
         "text": "Harden gateway caching, rate limiting, public form security, and recorder exports",
