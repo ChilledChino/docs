@@ -5,9 +5,16 @@
     "minor": 2,
     "patch": 0,
     "prerelease": null,
-    "released_at": "2026-11-20",
+    "released_at": "2026-12-01",
     "summary": "Voice recordings, Game Server Monitor, auto-renewing Premium with sponsorships, multi-page Forms, upgraded Canvas Studio, Visual AutoMod, Ban Appeals, Snapshots & Anti-Nuke, Social Alerts, AI web search, and visual workflows.",
     "changes": [
+      {
+        "type": "fix",
+        "scope": "bot",
+        "text": "Fix YouTube Social Alerts subscription renewals",
+        "desc": "YouTube subscription confirmations now save the lease and its expiration so upload alerts can stay subscribed.",
+        "timestamp": "2026-12-01T12:44:00Z"
+      },
       {
         "type": "fix",
         "scope": "moderation",
