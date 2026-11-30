@@ -9,6 +9,48 @@
     "summary": "Voice recordings, auto-renewing premium with fair upgrades and downgrades, your plan on the home page, and many reliability fixes.",
     "changes": [
       {
+        "type": "change",
+        "scope": "dashboard",
+        "text": "Add real monitor icons, API key modal, retention display, and faster permissions loading",
+        "desc": "Built-in Game Server Monitor icons now render real game PNG icons on the dashboard and Discord embeds, metric API keys open in a modal with clear plan retention and query range limits, and server permissions and session lookups are cached to speed up page loads.",
+        "timestamp": "2026-11-30T09:38:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "bot",
+        "text": "Add Aserith plugin mode and automatic metrics for Game Server Monitor",
+        "desc": "Create Aserith plugin keys on a monitored server without declaring fields manually, and let the Minecraft telemetry plugin auto-register up to 50 metrics with tier-aware rate limits, sample downsampling, and metric alert cooldowns.",
+        "timestamp": "2026-11-30T09:18:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "Explore Aserith infrastructure on the public status page",
+        "desc": "Explore a live service tree with round-trip timings, worker coverage, and Discord heartbeat latency for every shard. The tree shows standalone and clustered deployments, including gaps in shard coverage.",
+        "timestamp": "2026-11-29T17:23:58Z"
+      },
+      {
+        "type": "fix",
+        "scope": "ai",
+        "text": "Recognize more pages in Ask Chino",
+        "desc": "Ask Chino can explain the Game Server Monitor list and detail pages, and recognize pages such as Card Studio, Keyword Alerts, Recordings, and Server Sponsorship.",
+        "timestamp": "2026-11-29T17:11:42Z"
+      },
+      {
+        "type": "change",
+        "scope": "dashboard",
+        "text": "Simplify the Game Server Monitor dashboard",
+        "desc": "Game Server Monitor now uses the same setup guides, searchable Discord channel pickers, and add and edit dialogs as Social Alerts. View each server's status, history, and metric keys from its monitor card.",
+        "timestamp": "2026-11-29T13:44:25Z"
+      },
+      {
+        "type": "feat",
+        "scope": "bot",
+        "text": "Expand game server monitoring with custom metrics",
+        "desc": "Monitor supported games with protocol checks or create a push-only monitor for an unsupported game. Add metrics from your own plugins, set offline timeouts, and customize icons, status fields, charts, alerts, and Discord messages.",
+        "timestamp": "2026-11-29T12:36:26Z"
+      },
+      {
         "type": "fix",
         "scope": "bot",
         "text": "Fix single-worker startup",
@@ -835,6 +877,13 @@
     "released_at": "2026-11-15",
     "summary": "Major release featuring the new Music Engine with Lavalink v4 crossfade, self-healing AI circuit breaker and live topology graph, native SkiaSharp Canvas Studio, unified Support Desk with YouTrack ticketing, 3-level RBAC, and the root workspace dashboard.",
     "changes": [
+      {
+        "type": "change",
+        "scope": "dashboard",
+        "text": "Add real monitor icons, API key modal, retention display, and faster permissions loading",
+        "desc": "Built-in Game Server Monitor icons now render real game PNG icons on the dashboard and Discord embeds, metric API keys open in a modal with clear plan retention and query range limits, and server permissions and session lookups are cached to speed up page loads.",
+        "timestamp": "2026-11-30T09:38:00Z"
+      },
       {
         "type": "feat",
         "scope": "music",
