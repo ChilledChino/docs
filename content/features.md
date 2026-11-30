@@ -15,16 +15,13 @@ Every live feature in Aserith. Highlights: [Top Features](/docs/top-features) ·
 | [**Guest Chat & Public Knowledge Links**](/docs/ai/access-guests) | Random, rotatable `/chat/<slug>` links protected by Turnstile for public Server Knowledge Q&A | `/chat`, `/chat/<slug>`, `/dashboard/<id>/ai-access` |
 | [**Interactive Docs Assistant**](/docs/ai/overview) | Built-in `/docs` helper (Ask Chino) that reads docs, navigates to accessible settings, and highlights UI controls | `/docs` |
 
-## 2. Music & Web DJ
+## 2. Support Desk
 
 | Feature | What it does | How to access |
 |---|---|---|
-| [**Standalone Web DJ**](/docs/music/web-dj) | Browser player with live catalog search, official charts, Spotify Canvas visuals, idle auto-join, drag-and-drop queue, cross-server history, and real-time sync | `/music` |
-| [**Discord Playback & Player Channel**](/docs/music/playback) | Instant JIT 1,000-track Spotify loading, SoundCloud fallback, always-on player channel with auto-cleanup and repair, DJ role, and safeguards | [`/play`](/docs/reference/commands), [`/music`](/docs/reference/commands), `/dashboard/<id>/music/settings` |
-| [**Crossfade, Automix & Autoplay**](/docs/music/advanced) | 1-12s crossfade transitions, automix, and AI-curated or Spotify Radio autoplay | [`/crossfade`](/docs/reference/commands), [`/autoplay`](/docs/reference/commands), `/music` |
-| [**Syllable-Synced Lyrics**](/docs/music/advanced) | Live public lyrics card with a 3,800-char sliding window and word/syllable timing | [`/lyrics`](/docs/reference/commands), `/music` |
-| [**Audio Effects**](/docs/music/advanced) | Tone, Spatial/8D, Time & Pitch (Nightcore/Vaporwave), Modulation, and Distortion DSP filters | [`/music`](/docs/reference/commands) (`effects`) |
-| [**Personal Playlists**](/docs/music/web-dj) | Save, edit, and play up to 50 personal playlists (500 tracks each) across any server | [`/music`](/docs/reference/commands) (`playlists`), `/music/playlists` |
+| [**Multi-Desk Ticket Panels**](/docs/server/support/desks) | Publish button or select-menu panels that open private support threads with custom types, greetings, and notification overrides | [`/configure`](/docs/reference/commands) (`support`), `/dashboard/<id>/support/desks` |
+| [**AI Triage, Escalation & Live Queue**](/docs/server/support/triage) | Chino triages from Server Knowledge and Memories, escalates automatically when needed, streams live transcripts, and auto-closes/purges on schedule | Private ticket threads, `/dashboard/<id>/support/queue`, `settings` |
+| [**Ticket-to-Memory Promotion**](/docs/server/support/triage) | One-click Discord and web promotion of resolved tickets into anonymized, reviewed Memories | Closed tickets, `/dashboard/<id>/support/queue`, `/dashboard/<id>/knowledge` |
 
 ## 3. Moderation, AutoMod & Server Safety
 
@@ -36,13 +33,17 @@ Every live feature in Aserith. Highlights: [Top Features](/docs/top-features) ·
 | [**Public Ban Appeal Portal**](/docs/server/moderation/ban-appeals) | Public appeal form with custom questions, anti-enumeration protection, 7-day denial cooldown, and atomic unban-before-accept | `/dashboard/<id>/appeals`, `/appeal/<id>` |
 | [**Snapshots & Opt-In Anti-Nuke**](/docs/server/moderation/snapshots) | 10 manual + 7 daily role/channel backups, live diff, selective restore, and 60s sliding-window anti-nuke protection | `/dashboard/<id>/snapshots` |
 
-## 4. Support Desk
+## 4. Automation, Monitoring, Alerts & Forms
 
 | Feature | What it does | How to access |
 |---|---|---|
-| [**Multi-Desk Ticket Panels**](/docs/server/support/desks) | Publish button or select-menu panels that open private support threads with custom types, greetings, and notification overrides | [`/configure`](/docs/reference/commands) (`support`), `/dashboard/<id>/support/desks` |
-| [**AI Triage, Escalation & Live Queue**](/docs/server/support/triage) | Chino triages from Server Knowledge and Memories, escalates automatically when needed, streams live transcripts, and auto-closes/purges on schedule | Private ticket threads, `/dashboard/<id>/support/queue`, `settings` |
-| [**Ticket-to-Memory Promotion**](/docs/server/support/triage) | One-click Discord and web promotion of resolved tickets into anonymized, reviewed Memories | Closed tickets, `/dashboard/<id>/support/queue`, `/dashboard/<id>/knowledge` |
+| [**Forms & Surveys**](/docs/server/engagement/forms) | Multi-page forms (up to 30 questions, 10 pages, 20 field types), `showIf` branching, Decor themes, anonymous/public `/f/<id>` delivery, review cards, and AI Form Helper | `/dashboard/<id>/forms`, `/f/<id>` |
+| [**Multi-Platform Social Alerts & Twitch Hub**](/docs/server/engagement/social-alerts) | YouTube (`video`, `short`, `live`, `upcoming`), Twitch EventSub (+ `/me/twitch` cheer approval), Bluesky, and GitHub with per-event templates and role-ping toggles | [`/configure`](/docs/reference/commands) (`socialalerts`), `/dashboard/<id>/socialalerts`, `/me/twitch` |
+| [**Game Server Monitor**](/docs/server/engagement/game-server-monitor) | Polls Minecraft Java/Bedrock (with MOTD banners), Source, and FiveM, plus custom push API keys (`mtr_...`), threshold alerts, and live metric charts | `/dashboard/<id>/game-server-monitor` |
+| [**Visual Workflows (Server Automation)**](/docs/server/engagement/automation) | Node canvas & mobile step editor with 16 triggers, 13 condition fields, 10 actions, 30-day persistent delays, simulator, diffs, and AI drafting | [`/automate`](/docs/reference/commands), `/dashboard/<id>/automation` |
+| [**Analytics, Cohort Retention & AI Digests**](/docs/server/engagement/analytics) | Time-series charts, 7-day/30-day join cohorts, quiet-member tracking, and scheduled reports with anonymized AI summaries | [`/analytics`](/docs/reference/commands), `/dashboard/<id>/analytics`, `analytics-settings` |
+| [**Keyword Alerts**](/docs/server/engagement/keyword-alerts) | Member DM alerts with snippet and jump link when watched words appear in visible channels, with rate caps and admin scopes | [`/keywords`](/docs/reference/commands), `/dashboard/<id>/keyword-alerts` |
+| [**Auto Response, Starboard, Counters & Announcements**](/docs/server/engagement/tools) | Keyword auto-replies, live starboard with rewards, 14+ live stat voice counters, and scheduled announcements | [`/configure`](/docs/reference/commands), `/dashboard/<id>/auto-response`, `engagement`, `counters`, `announcements` |
 
 ## 5. Voice Rooms & Voice Recording
 
@@ -69,26 +70,14 @@ Every live feature in Aserith. Highlights: [Top Features](/docs/top-features) ·
 | [**Giveaways & Lucky Draw**](/docs/server/community/giveaways) | [Requirement-gated](/docs/server/community/giveaways-requirements) giveaways with Random, Manual, or interactive web [Lucky Draw](/docs/server/community/giveaways-lucky-draw) and public pages | [`/giveaway`](/docs/reference/commands), `/dashboard/<id>/giveaway`, `/giveaway/<id>/<giveawayId>` |
 | [**Birthdays, Mini-Games & AFK**](/docs/server/community/birthdays-games) | Automated birthday announcements/gifts, trivia Quiz, multiplayer TypeRacer (WPM), and AFK notices | [`/birthday`](/docs/reference/commands), [`/game`](/docs/reference/commands) (`quiz`, `typeracer`), [`/afk`](/docs/reference/commands), `/dashboard/<id>/birthdays`, `community` |
 
-## 8. Automation, Monitoring, Alerts & Forms
-
-| Feature | What it does | How to access |
-|---|---|---|
-| [**Visual Workflows (Server Automation)**](/docs/server/engagement/automation) | Node canvas & mobile step editor with 16 triggers, 13 condition fields, 10 actions, 30-day persistent delays, simulator, diffs, and AI drafting | [`/automate`](/docs/reference/commands), `/dashboard/<id>/automation` |
-| [**Game Server Monitor**](/docs/server/engagement/game-server-monitor) | Polls Minecraft Java/Bedrock (with MOTD banners), Source, and FiveM, plus custom push API keys (`mtr_...`), threshold alerts, and live metric charts | `/dashboard/<id>/game-server-monitor` |
-| [**Multi-Platform Social Alerts & Twitch Hub**](/docs/server/engagement/social-alerts) | YouTube (`video`, `short`, `live`, `upcoming`), Twitch EventSub (+ `/me/twitch` cheer approval), Bluesky, and GitHub with per-event templates and role-ping toggles | [`/configure`](/docs/reference/commands) (`socialalerts`), `/dashboard/<id>/socialalerts`, `/me/twitch` |
-| [**Forms & Surveys**](/docs/server/engagement/forms) | Multi-page forms (up to 30 questions, 10 pages, 20 field types), `showIf` branching, Decor themes, anonymous/public `/f/<id>` delivery, review cards, and AI Form Helper | `/dashboard/<id>/forms`, `/f/<id>` |
-| [**Analytics, Cohort Retention & AI Digests**](/docs/server/engagement/analytics) | Time-series charts, 7-day/30-day join cohorts, quiet-member tracking, and scheduled reports with anonymized AI summaries | [`/analytics`](/docs/reference/commands), `/dashboard/<id>/analytics`, `analytics-settings` |
-| [**Keyword Alerts**](/docs/server/engagement/keyword-alerts) | Member DM alerts with snippet and jump link when watched words appear in visible channels, with rate caps and admin scopes | [`/keywords`](/docs/reference/commands), `/dashboard/<id>/keyword-alerts` |
-| [**Auto Response, Starboard, Counters & Announcements**](/docs/server/engagement/tools) | Keyword auto-replies, live starboard with rewards, 14+ live stat voice counters, and scheduled announcements | [`/configure`](/docs/reference/commands), `/dashboard/<id>/auto-response`, `engagement`, `counters`, `announcements` |
-
-## 9. Aserith Together
+## 8. Aserith Together
 
 | Feature | What it does | How to access |
 |---|---|---|
 | [**Group Plans & Availability Grids**](/docs/together/plans) | Game, study, and watch plans with templates, invite codes, 7-day 30-min availability grids, and overlap ranking | [`/together`](/docs/reference/commands), `/together` |
-| [**Ranked Voting, Sessions & Voice Handoff**](/docs/together/sessions) | Instant-Runoff ranked-choice voting, RSVPs, SVG share cards, and one-click Discord voice room + music launch | [`/together`](/docs/reference/commands), `/together/<id>` |
+| [**Ranked Voting, Sessions & Voice Handoff**](/docs/together/sessions) | Instant-Runoff ranked-choice voting, RSVPs, SVG share cards, and one-click Discord voice room handoff | [`/together`](/docs/reference/commands), `/together/<id>` |
 
-## 10. Personal Tools & Workspace
+## 9. Personal Tools & Workspace
 
 | Feature | What it does | How to access |
 |---|---|---|
@@ -97,7 +86,7 @@ Every live feature in Aserith. Highlights: [Top Features](/docs/top-features) ·
 | [**Account, Languages, Character Modes & Workspace**](/docs/personal/account) | Dynamic languages (`en-US`, `ja-JP`, `id-ID`, or follow Discord), bot character modes (`Normal`, `Maid`), `/me/canvas`, `/explore`, starry theme, session manager, and AI Studio logs | [`/account`](/docs/reference/commands), `/me`, `/me/settings`, `/me/security`, `/me/studio`, `/me/canvas`, `/explore` |
 | [**Utilities, Lookups & Fun**](/docs/personal/utilities) | Urban Dictionary, IP lookup, movie search, translation, anime/animal/booru images, `/server` inspector, `/user info`, and `/info` | [`/define`](/docs/reference/commands), [`/ip`](/docs/reference/commands), [`/movie`](/docs/reference/commands), [`/translate`](/docs/reference/commands), [`/anime`](/docs/reference/commands), [`/animal`](/docs/reference/commands), [`/booru`](/docs/reference/commands), [`/server`](/docs/reference/commands), [`/user info`](/docs/reference/commands) |
 
-## 11. Permissions, Backups, Plans & Support
+## 10. Permissions, Backups, Plans & Support
 
 | Feature | What it does | How to access |
 |---|---|---|
@@ -105,3 +94,14 @@ Every live feature in Aserith. Highlights: [Top Features](/docs/top-features) ·
 | [**Settings Backup & Revision Rollback**](/docs/admin/backup-revisions) | Permission-checked JSON export/import with dry-run validation, plus draft/publish/diff/rollback history (up to 50 revisions) | `/dashboard/<id>/insights` |
 | [**User-Owned Premium & Server Sponsorships**](/docs/admin/plans) | Account-owned subscriptions with prorated upgrades, server share slots, shareable sponsorship links, trials, and gifts | [`/account`](/docs/reference/commands) (`premium`), `/premium`, `/me/subscription` |
 | [**Bug Reports & Feedback Tickets**](/docs/support/tickets) | Submit bug reports, feedback, or feature requests with optional Discord DM reply notifications | [`/report`](/docs/reference/commands), [`/tickets`](/docs/reference/commands), `/feedback`, `/tickets` |
+
+## 11. Music & Web DJ
+
+| Feature | What it does | How to access |
+|---|---|---|
+| [**Standalone Web DJ**](/docs/music/web-dj) | Browser player with live catalog search, official charts, Spotify Canvas visuals, idle auto-join, drag-and-drop queue, cross-server history, and real-time sync | `/music` |
+| [**Discord Playback & Player Channel**](/docs/music/playback) | Instant JIT 1,000-track Spotify loading, SoundCloud fallback, always-on player channel with auto-cleanup and repair, DJ role, and safeguards | [`/play`](/docs/reference/commands), [`/music`](/docs/reference/commands), `/dashboard/<id>/music/settings` |
+| [**Crossfade, Automix & Autoplay**](/docs/music/advanced) | 1-12s crossfade transitions, automix, and AI-curated or Spotify Radio autoplay | [`/crossfade`](/docs/reference/commands), [`/autoplay`](/docs/reference/commands), `/music` |
+| [**Syllable-Synced Lyrics**](/docs/music/advanced) | Live public lyrics card with a 3,800-char sliding window and word/syllable timing | [`/lyrics`](/docs/reference/commands), `/music` |
+| [**Audio Effects**](/docs/music/advanced) | Tone, Spatial/8D, Time & Pitch (Nightcore/Vaporwave), Modulation, and Distortion DSP filters | [`/music`](/docs/reference/commands) (`effects`) |
+| [**Personal Playlists**](/docs/music/web-dj) | Save, edit, and play up to 50 personal playlists (500 tracks each) across any server | [`/music`](/docs/reference/commands) (`playlists`), `/music/playlists` |

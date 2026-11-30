@@ -1,57 +1,74 @@
 # Top Features
 
-The standout capabilities in Aserith. No fluff, just what matters. Full list: [Master Feature List](/docs/features) · [Commands](/docs/reference/commands) · [Pricing](/docs/reference/pricing).
+The standout capabilities in Aserith. Jump straight to a section below, or open [Master Feature List](/docs/features) · [Commands](/docs/reference/commands) · [Permissions](/docs/reference/permissions) · [Pricing](/docs/reference/pricing).
 
-## 1. 8-Mode AI (Chino), Knowledge Base & Memory Graph
+## At a Glance
+
+| # | Feature | Summary | Jump |
+|---|---|---|---|
+| 1 | **AI & Knowledge Base** | 8 scoped AI modes, Memory Graph, SearXNG web search, GitHub/YouTube lookup, AI Tools | [Read](#1-ai-and-knowledge-base) |
+| 2 | **AI Support Desk** | Private ticket threads, AI triage from Knowledge/Memories, fail-closed staff handoff | [Read](#2-ai-support-desk) |
+| 3 | **Moderation & Safety** | 14-rule visual AutoMod, Ban Appeals with auto-unban, Snapshots & Anti-Nuke | [Read](#3-moderation-and-server-safety) |
+| 4 | **Customizable Forms** | 30-question/10-page forms, `showIf` branching, Decor Studio, AI Helper, `/f/<id>` | [Read](#4-customizable-forms) |
+| 5 | **Social Alerts** | YouTube (`video`, `short`, `live`, `upcoming`), Twitch EventSub + cheers, Bluesky, GitHub | [Read](#5-social-alerts) |
+| 6 | **Game Server Monitoring** | Polls Minecraft Java/Bedrock, Source, FiveM + custom push API (`mtr_...`) & charts | [Read](#6-game-server-monitoring) |
+| 7 | **Everything Else** | Web DJ & syllable lyrics, Voice Recording, Workflows, Canvas Studio, Together, RBAC | [Read](#7-everything-else) |
+
+## 1. AI and Knowledge Base
+
 - **8 Scoped Modes:** Chat, Server Knowledge, Catch Up, Support AI, Automation Draft, Server Setup, Form Helper, and Docs Help.
-- **Knowledge & Memory Graph:** Indexes web docs (up to 50 pages), channels, pins, forums (1-min live post sync), and reviewed **Memories** with `[[WikiLink]]` 1-hop retrieval and an interactive force-directed graph.
-- **Public Research & AI Tools:** Toggleable SearXNG web search, URL reader, GitHub repo/PR inspection, YouTube metadata, and personal reminder/plan tools (`/dashboard/<id>/ai-tools`).
-- **Safe by Default:** Server Setup, Automation, and Form Helper always show preview/approval cards before saving.
+- **Knowledge Base & Memory Graph:** Indexes web docs (up to 50 pages), channels, pins, forums (1-min live post sync), and reviewed **Memories** with `[[WikiLink]]` 1-hop retrieval and an interactive force-directed graph.
+- **AI Tools & Public Research:** Per-feature toggles (`/dashboard/<id>/ai-tools`) for SearXNG web search, URL reader, GitHub repo/PR inspection, YouTube metadata, and personal reminder/plan tools.
+- **Safe by Default:** Custom personal/server characters change tone only; Server Setup, Automation, and Form Helper always show preview/approval cards first.
 
-[AI Overview](/docs/ai/overview) · [Server Knowledge](/docs/ai/knowledge)
+Guide: [AI Chat & Modes](/docs/ai/overview) · [Server Knowledge](/docs/ai/knowledge)
 
-## 2. Standalone Web DJ, Crossfade & Syllable Lyrics
-- **Web DJ (`/music`):** Live catalog search, official charts, Spotify Canvas visuals, drag-and-drop queue, idle voice auto-join, and cross-server listening history.
-- **Instant 1,000-Track Loads:** Just-In-Time (JIT) Spotify playlist/album loading with automatic SoundCloud fallback.
-- **Transitions & Lyrics:** `1-12s` crossfade, automix, AI/Spotify autoplay, word/syllable-synced lyrics, and 5 DSP effect categories.
+## 2. AI Support Desk
 
-[Web DJ](/docs/music/web-dj) · [Advanced Music](/docs/music/advanced)
+- **Private Ticket Threads:** Multi-desk button/select panels open private threads with per-type greetings, AI instructions, and notification overrides.
+- **Fail-Closed Staff Handoff:** Chino triages using Server Knowledge and Memories, and switches to **Waiting for staff** whenever human help is requested or AI is unavailable.
+- **Live Queue & Ticket Memories:** Reply to threads from `/dashboard/<id>/support/queue` and promote resolved tickets into anonymized Memories in one click.
 
-## 3. Moderation, Visual AutoMod, Ban Appeals & Anti-Nuke
+Guide: [Support Desks](/docs/server/support/desks) · [AI Triage & Queue](/docs/server/support/triage)
+
+## 3. Moderation and Server Safety
+
 - **Visual AutoMod:** 14 real-time rule types (incl. 41 ad types, anti-ghost-ping, honeypot traps), 4 presets, 7 actions, and a dry-run tester.
-- **Ban Appeal Portal (`/appeal/<id>`):** Custom questions, anti-enumeration protection, 7-day denial cooldowns, and atomic unban-before-accept.
+- **Mod Hub, Warnings & Reports:** Timed auto-bans, bulk purge (up to 1,000), 8-char warning cases, right-click message/member reporting, and event logs.
+- **Public Ban Appeals (`/appeal/<id>`):** Custom questions, anti-enumeration protection, 7-day denial cooldowns, and atomic unban-before-accept.
 - **Snapshots & Anti-Nuke:** 10 manual + 7 daily role/channel backups, live diff, selective restore, and 60s sliding-window role stripping.
 
-[AutoMod](/docs/server/moderation/automod) · [Ban Appeals](/docs/server/moderation/ban-appeals) · [Snapshots & Anti-Nuke](/docs/server/moderation/snapshots)
+Guide: [AutoMod](/docs/server/moderation/automod) · [Ban Appeals](/docs/server/moderation/ban-appeals) · [Snapshots & Anti-Nuke](/docs/server/moderation/snapshots)
 
-## 4. AI Support Desk & Ticket Memories
-- **Private Thread Triage:** Multi-desk panels open private threads where Chino answers from Server Knowledge and fails closed to **Waiting for staff** when needed.
-- **Live Queue & Memories:** Reply from the web queue and promote resolved tickets into anonymized Memories in one click.
+## 4. Customizable Forms
 
-[Support Desks](/docs/server/support/desks) · [AI Triage & Queue](/docs/server/support/triage)
+- **Up to 30 Questions & 10 Pages:** 20 field types (choices, scales, ratings, dates, Discord user/role/channel pickers) with `showIf` conditional branching.
+- **Smart Delivery & Public Links:** Simple 1-5 field forms open as native Discord modals; complex or public forms route to `/f/<id>` with Turnstile protection.
+- **3 Audience Modes:** Server members, anonymous member surveys (no Discord ID stored), or public web links.
+- **Decor Studio & AI Form Helper:** Custom colors, glass/gradient surfaces, banner presets, formula-safe CSV/JSON exports, and AI drafting/theming.
 
-## 5. Game Server Monitor
-- **Live Polling & Push API:** Probes Minecraft Java (with SRV) & Bedrock, Source Engine, and FiveM, or accepts custom telemetry via SHA-256 `mtr_...` API keys.
-- **Embeds, Charts & Alerts:** Live Discord status cards (with 24h charts or Minecraft MOTD banners), threshold/metric alerts, and zoomable metric history.
+Guide: [Forms & Staff Applications](/docs/server/engagement/forms)
 
-[Game Server Monitor](/docs/server/engagement/game-server-monitor)
+## 5. Social Alerts
 
-## 6. Per-Speaker Voice Recording
-- **Visible Consent:** Posts a persistent **Opt out** button in voice chat; opting out stops recording and deletes your audio from that meeting.
-- **Multi-Track Playback:** Solo/mute speakers, talk-time timelines, skip-silence, audio merge, 7-day auto-deletion, and zero AI transcription.
+- **4 Platforms, Per-Event Controls:** YouTube (`video`, `short`, `live`, `upcoming`), Twitch EventSub (`stream.online`, `stream.offline`, `channel.update`, `channel.cheer`), Bluesky (`post`), and GitHub (`release`, `issue_opened`, `pr_opened`, `pr_merged`, `push`).
+- **Custom Per-Event Templates:** Independent message wording and role-ping toggles per event type, plus paced offline backlog draining.
+- **Twitch Creator Hub (`/me/twitch`):** Streamers connect Twitch accounts and approve, decline, or revoke cheer access per server.
 
-[Voice Recordings](/docs/server/engagement/recordings)
+Guide: [Social Alerts](/docs/server/engagement/social-alerts)
 
-## 7. Multi-Page Forms, Visual Workflows & Canvas Studio
-- **Forms (`/f/<id>`):** Up to 30 questions, 10 pages, 20 field types, `showIf` branching, Decor themes, anonymous/public modes, and AI Form Helper.
-- **Visual Workflows:** 16 triggers, 13 condition fields, 10 actions, 30-day persistent delays, simulator, diffs, and AI rule drafting.
-- **Canvas Studio (`/dashboard/<id>/canvas` & `/me/canvas`):** 2000x2000px PNG cards, frosted glass shapes, 20 custom fonts, and personal member overrides for Welcome, Farewell, Rank, and Profile.
+## 6. Game Server Monitoring
 
-[Forms](/docs/server/engagement/forms) · [Automation](/docs/server/engagement/automation) · [Custom Canvas](/docs/server/onboarding/canvas)
+- **Built-In Probes & Push API:** Polls Minecraft Java (with SRV), Minecraft Bedrock, Source Engine, and FiveM, or ingests custom metrics via SHA-256 `mtr_...` API keys.
+- **Live Discord Status & MOTD Banners:** Auto-updating channel embeds with 24h metric charts or rendered Minecraft MOTD banners.
+- **Threshold Alerts & Analytics:** Down/recovery alerts, player bounds, up to 20 per-metric rules (`change`, `gte`, `lte`), and zoomable history charts (retention in [Pricing and Limits](/docs/reference/pricing)).
 
-## 8. Aserith Together, RBAC & Multi-Platform Alerts
-- **Aserith Together (`/together`):** 7-day 30-min availability grids, Instant-Runoff ranked voting, RSVPs, SVG cards, and one-click voice + music handoff.
-- **3-Level RBAC & Revisions:** `None`/`Read`/`Write` grants synced across web and Discord panels, View As diagnostics, and 50-revision config rollback.
-- **Social Alerts:** YouTube (`video`, `short`, `live`, `upcoming`), Twitch EventSub (+ `/me/twitch` cheer approval), Bluesky, and GitHub with per-event templates.
+Guide: [Game Server Monitor](/docs/server/engagement/game-server-monitor)
 
-[Aserith Together](/docs/together/plans) · [Permissions](/docs/admin/permissions) · [Social Alerts](/docs/server/engagement/social-alerts)
+## 7. Everything Else
+
+- **Per-Speaker Voice Recording (`/record`):** Visible opt-out notice, per-speaker timelines/solo/mute/skip-silence/merge, 7-day auto-deletion, zero AI transcription. ([Voice Recordings](/docs/server/engagement/recordings))
+- **Visual Workflows & Canvas Studio:** 16-trigger automation builder with 30-day delays and AI drafting, plus a 2000x2000px frosted-glass Canvas Studio with `/me/canvas` personal overrides. ([Automation](/docs/server/engagement/automation) · [Custom Canvas](/docs/server/onboarding/canvas))
+- **Aserith Together (`/together`):** 7-day 30-min availability grids, Instant-Runoff ranked voting, RSVPs, SVG cards, and one-click voice handoff. ([Plans](/docs/together/plans) · [Sessions](/docs/together/sessions))
+- **RBAC, Revisions & Community:** 3-level web/Discord RBAC, View As diagnostics, 50-revision config rollback, leveling, economy/shop/quests, Lucky Draw giveaways, and managed voice rooms. ([Permissions](/docs/admin/permissions) · [Master Feature List](/docs/features))
+- **Music & Web DJ (`/music`):** Browser Web DJ, 1,000-track JIT Spotify loading, SoundCloud fallback, `1-12s` crossfade, automix, AI/Spotify autoplay, word-synced lyrics, DSP effects, and 50 personal playlists. ([Web DJ](/docs/music/web-dj) · [Advanced Music](/docs/music/advanced))

@@ -26,12 +26,30 @@ Track availability, player counts, and custom server telemetry from Discord and 
 Create keys after adding a monitor, on its details page (`/dashboard/<id>/game-server-monitor/<serverId>` → **Metric keys**):
 
 1. Pick a key mode:
-   - **Aserith plugin:** Give the key a name only. When our Minecraft plugin reports metrics, Aserith automatically registers new `custom.*` fields (with friendly labels and units for known metrics, plus safe fallback labels for newer plugin versions) up to **50 custom metrics** per server. Use **Clear unused metrics** to remove stale fields not pinned to status display, charts, or alert rules.
+   - **Aserith plugin:** Give the key a name only. Download the plugin build for your Minecraft loader or proxy at [app.aserith.com](https://app.aserith.com). When it reports metrics, Aserith automatically registers new `custom.*` fields (with friendly labels and units for known metrics, plus safe fallback labels for newer plugin versions) up to **50 custom metrics** per server. Use **Clear unused metrics** to remove stale fields not pinned to status display, charts, or alert rules.
    - **Post myself:** Name the key and declare up to **20** fixed fields (`key`, display `label`, type `number` or `text`, optional `unit`, and whether numbers chart). If two manual keys define the same field key, label/type/unit/chart settings must match.
 2. Copy the generated `mtr_...` token right away (only a SHA-256 hash is stored, so it cannot be viewed again).
 3. For **Custom / unsupported** monitors, open **Edit** after creating a key to pick which `custom.*` fields show in Discord, choose a chart metric, or set alert rules.
 
 Up to **5 active keys** and **50 custom metrics** (`custom.<key>`) are allowed per monitored server. Rate limits are enforced per key and per server: **1 accepted push per 15s per key** and **5 per 15s per server** on Free plans, or **1 per 10s per key** and **5 per 10s per server** on paid plans. Raw push samples are kept for 48 hours and then thinned to 15-minute buckets for the rest of your retention window.
+
+## Aserith Minecraft Plugin Setup
+
+The official collector supports Bukkit / Spigot / Paper, Folia, Fabric / Quilt (including 26.x), Forge, NeoForge (including 26.x), Sponge, Velocity, BungeeCord, and a standalone Vanilla sidecar:
+
+1. Download the JAR for your server loader from **[app.aserith.com](https://app.aserith.com)**.
+2. Place the JAR in your server's `plugins/` or `mods/` directory (or run `java -jar aserith-minecraft-metrics-vanilla-<version>.jar <server-root> <port>` for Vanilla), then start the server once to generate `config/aserith-metrics.toml`.
+3. Paste your **Aserith plugin** `mtr_...` token into `config/aserith-metrics.toml` and restart:
+
+```toml
+enabled = true
+interval_seconds = 15
+heartbeat = true
+api_keys = ["<mtr_token>"]
+base_url = "{{API_BASE_URL}}"
+# Omit metric_allowlist to use the curated 18-metric default, or customize:
+# metric_allowlist = ["minecraft.tick.observed_tps", "minecraft.players.*", "jvm.heap.*"]
+```
 
 ## Push Ingest API
 

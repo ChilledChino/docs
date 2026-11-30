@@ -28,7 +28,7 @@
     },
     {
       "type": "separator",
-      "name": "AI & Music"
+      "name": "AI"
     },
     {
       "type": "folder",
@@ -53,27 +53,6 @@
           "type": "page",
           "name": "Usage Limits & Fair Use",
           "url": "/docs/ai/limits"
-        }
-      ]
-    },
-    {
-      "type": "folder",
-      "name": "Music & Web DJ",
-      "children": [
-        {
-          "type": "page",
-          "name": "Playing Music in Discord",
-          "url": "/docs/music/playback"
-        },
-        {
-          "type": "page",
-          "name": "Crossfade, Autoplay & Lyrics",
-          "url": "/docs/music/advanced"
-        },
-        {
-          "type": "page",
-          "name": "Web DJ & Personal Playlists",
-          "url": "/docs/music/web-dj"
         }
       ]
     },
@@ -320,6 +299,31 @@
           "type": "page",
           "name": "Voting, Sessions & Voice Handoff",
           "url": "/docs/together/sessions"
+        }
+      ]
+    },
+    {
+      "type": "separator",
+      "name": "Music"
+    },
+    {
+      "type": "folder",
+      "name": "Music & Web DJ",
+      "children": [
+        {
+          "type": "page",
+          "name": "Playing Music in Discord",
+          "url": "/docs/music/playback"
+        },
+        {
+          "type": "page",
+          "name": "Crossfade, Autoplay & Lyrics",
+          "url": "/docs/music/advanced"
+        },
+        {
+          "type": "page",
+          "name": "Web DJ & Personal Playlists",
+          "url": "/docs/music/web-dj"
         }
       ]
     }
