@@ -2,6 +2,8 @@
 
 Source for Aserith's public documentation.
 
+Docs is used at **https://aserith.com/docs**
+
 ```
 public-docs/
 ├── navigation.json   sidebar tree (page / folder nodes, each page -> a content file by url)
