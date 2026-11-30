@@ -6,819 +6,168 @@
     "patch": 0,
     "prerelease": null,
     "released_at": "2026-11-20",
-    "summary": "Voice recordings, auto-renewing premium with fair upgrades and downgrades, your plan on the home page, and many reliability fixes.",
+    "summary": "Voice recordings, Game Server Monitor, auto-renewing Premium with sponsorships, multi-page Forms, upgraded Canvas Studio, Visual AutoMod, Ban Appeals, Snapshots & Anti-Nuke, Social Alerts, AI web search, and visual workflows.",
     "changes": [
+      {
+        "type": "fix",
+        "scope": "moderation",
+        "text": "Fix overflow error when saving snapshot and anti-nuke settings",
+        "desc": "Fixed an arithmetic overflow when updating auto-snapshot and anti-nuke settings for servers with certain Discord IDs.",
+        "timestamp": "2026-11-30T11:10:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "Add live Discord member search in web forms",
+        "desc": "Member questions on /f/ web forms now load server members reliably and search Discord live as you type.",
+        "timestamp": "2026-11-30T11:05:00Z"
+      },
       {
         "type": "change",
         "scope": "dashboard",
-        "text": "Add real monitor icons, API key modal, retention display, and faster permissions loading",
-        "desc": "Built-in Game Server Monitor icons now render real game PNG icons on the dashboard and Discord embeds, metric API keys open in a modal with clear plan retention and query range limits, and server permissions and session lookups are cached to speed up page loads.",
+        "text": "Redesign /premium and refresh landing page & navigation",
+        "desc": "Updated /premium with the landing sky navigation, frosted glass tier cards, live benefits table, and checkout modal, and refreshed the landing showcase and route links.",
+        "timestamp": "2026-11-30T10:50:00Z"
+      },
+      {
+        "type": "change",
+        "scope": "dashboard",
+        "text": "Auto-scale Game Server Monitor metric units and link Aserith Apps portal",
+        "desc": "Game Server Monitor charts and stat tiles now scale bytes and duration units automatically with faster downsampled rendering, and Aserith plugin setup links to app.aserith.com by default.",
+        "timestamp": "2026-11-30T10:15:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "bot",
+        "text": "Game Server Monitor added",
+        "desc": "Monitor Minecraft Java/Bedrock, Source, FiveM, and custom servers with live status banners, metric charts, and Aserith plugin keys.",
         "timestamp": "2026-11-30T09:38:00Z"
       },
       {
         "type": "feat",
-        "scope": "bot",
-        "text": "Add Aserith plugin mode and automatic metrics for Game Server Monitor",
-        "desc": "Create Aserith plugin keys on a monitored server without declaring fields manually, and let the Minecraft telemetry plugin auto-register up to 50 metrics with tier-aware rate limits, sample downsampling, and metric alert cooldowns.",
-        "timestamp": "2026-11-30T09:18:00Z"
-      },
-      {
-        "type": "feat",
         "scope": "dashboard",
-        "text": "Explore Aserith infrastructure on the public status page",
-        "desc": "Explore a live service tree with round-trip timings, worker coverage, and Discord heartbeat latency for every shard. The tree shows standalone and clustered deployments, including gaps in shard coverage.",
+        "text": "Public infrastructure & shard status page added",
+        "desc": "View live service health, worker coverage, and Discord heartbeat latency on /status.",
         "timestamp": "2026-11-29T17:23:58Z"
       },
       {
-        "type": "fix",
-        "scope": "ai",
-        "text": "Recognize more pages in Ask Chino",
-        "desc": "Ask Chino can explain the Game Server Monitor list and detail pages, and recognize pages such as Card Studio, Keyword Alerts, Recordings, and Server Sponsorship.",
-        "timestamp": "2026-11-29T17:11:42Z"
-      },
-      {
-        "type": "change",
-        "scope": "dashboard",
-        "text": "Simplify the Game Server Monitor dashboard",
-        "desc": "Game Server Monitor now uses the same setup guides, searchable Discord channel pickers, and add and edit dialogs as Social Alerts. View each server's status, history, and metric keys from its monitor card.",
-        "timestamp": "2026-11-29T13:44:25Z"
-      },
-      {
         "type": "feat",
-        "scope": "bot",
-        "text": "Expand game server monitoring with custom metrics",
-        "desc": "Monitor supported games with protocol checks or create a push-only monitor for an unsupported game. Add metrics from your own plugins, set offline timeouts, and customize icons, status fields, charts, alerts, and Discord messages.",
-        "timestamp": "2026-11-29T12:36:26Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Fix single-worker startup",
-        "desc": "Workers accept Discord identify requests without shard metadata. The bot API no longer requires a web assets folder to start.",
-        "timestamp": "2026-11-28T17:10:00Z"
-      },
-      {
-        "type": "change",
         "scope": "ai",
-        "text": "Improve web search retries",
-        "desc": "Chino can try broader queries and filters when a web search returns nothing, with up to 40 searches per answer by default. The dashboard shows live search queries, website counts, and expandable source links alongside answer references.",
+        "text": "AI web search & research tools added",
+        "desc": "Chino can search the web, read public URLs, and inspect GitHub repos and YouTube details with per-server and personal tool toggles.",
         "timestamp": "2026-11-28T17:05:07Z"
       },
       {
-        "type": "audit",
-        "scope": "bot",
-        "text": "Harden gateway caching, rate limiting, public form security, and recorder exports",
-        "desc": "Improved Discord member lookup resilience and clean shutdowns, added rate limits on picker and anonymous AI endpoints, bounded voice recorder exports with disconnect cancellation, and tightened public form authentication and preview concurrency.",
-        "timestamp": "2026-11-27T19:15:00Z"
-      },
-      {
-        "type": "feat",
-        "scope": "ai",
-        "text": "Add smart multi-source web search powered by SearXNG",
-        "desc": "Chino can now search the live web across multiple queries in parallel, read multiple pages concurrently, and synthesize up-to-date answers with cited source links for current events, vulnerabilities, and external fact questions.",
-        "timestamp": "2026-11-27T19:00:00Z"
-      },
-      {
-        "type": "feat",
-        "scope": "ai",
-        "text": "Add per-feature AI Tools controls for servers and personal chats",
-        "desc": "Server admins can toggle external AI tool categories (Web search, URL reader, GitHub, YouTube, and server activity stats) per feature from the new AI Tools dashboard page and /configure, while users can set personal defaults in /me/settings and /account with stricter disabled settings always taking precedence.",
-        "timestamp": "2026-11-27T17:30:00Z"
-      },
-      {
         "type": "feat",
         "scope": "dashboard",
-        "text": "Upgrade Canvas Studio with shapes, frosted glass, UI blocks, multi-select, and redesigned Aserith cards",
-        "desc": "Canvas Studio now supports up to 60 layers per template, geometric shapes with frosted glass backdrop blur, solid and dashed dividers, circular progress rings, universal layer rotation, opacity, renaming, and hide toggles. You can also drag 8 resize handles and a rotation knob, marquee or Shift+click multi-select layers to align or distribute them, insert 1-click UI blocks such as a Sidebar Panel, and start from redesigned frosted-glass Aserith Rank and Profile cards.",
+        "text": "Canvas Studio Rank/Profile cards & frosted glass added",
+        "desc": "Design 2000px Welcome, Farewell, Rank, and Profile cards with up to 60 layers, frosted glass, 20 fonts, and /me/canvas personal overrides.",
         "timestamp": "2026-11-27T16:00:00Z"
       },
       {
         "type": "feat",
         "scope": "dashboard",
-        "text": "Add custom Rank and Profile image cards with personal overrides",
-        "desc": "Slash commands /rank and /profile now render PNG image cards using personal member cards from /me/canvas, server defaults, or built-in cards. Server admins can toggle \"Allow personal member overrides\" in Canvas settings, and templates now support sizes up to 2000x2000 with up to 30 layers.",
-        "timestamp": "2026-11-27T15:21:18Z"
-      },
-      {
-        "type": "feat",
-        "scope": "dashboard",
-        "text": "Upgrade Forms with multi-page branching, Decor Studio, in-place canvas builder, and AI Form Helper",
-        "desc": "Forms now support collect and review workflows, server-anonymous and public Turnstile links, 20 field types including Discord pickers, visual multi-page branching rules, light/dark contrast-aware Decor theming, an in-place Google-Forms-style builder with floating quick-add tools and live test preview, local draft recovery, starter templates, summary analytics, exports, and an interactive AI Form Helper.",
+        "text": "Multi-page Forms & Decor Studio added",
+        "desc": "Build up to 10-page forms with conditional branching, 20 field types, custom themes, public /f/<id> links, and AI drafting.",
         "timestamp": "2026-11-27T14:43:00Z"
       },
       {
         "type": "feat",
         "scope": "bot",
-        "text": "Add per-event Social Alert messages, role-ping toggles, and YouTube event separation",
-        "desc": "Configure custom templates, placeholders, and role pings per event type across Discord and the dashboard, and filter YouTube uploads, Shorts, live streams, and upcoming premieres separately.",
+        "text": "Social Alerts & Twitch event triggers added",
+        "desc": "Post YouTube, Twitch (streams and cheers), Bluesky, and GitHub updates with custom templates, event filters, and Discord setup.",
         "timestamp": "2026-11-26T17:04:03Z"
       },
       {
         "type": "feat",
         "scope": "bot",
-        "text": "Unify /game commands and connect mini-games to quests",
-        "desc": "Moved /quiz and /typeracer under /game quiz and /game typeracer and wired mini-game matches and wins directly into server quest progress.",
+        "text": "Usable shop items, rewards & /game quests added",
+        "desc": "Sell boosts, loot boxes, and roles via /use and /inventory, manage XP with /xp tools, and earn rewards across quests, giveaways, and /game matches.",
         "timestamp": "2026-11-26T15:40:00Z"
       },
       {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Fix server permissions, startup reliability, and 180+ issues across Discord and the dashboard",
-        "desc": "Fixed server owner permission lookups, bot startup wiring, voice channel ID handling, live music and AI streaming, moderation and giveaway edge cases, delayed workflow durability, GitHub and social alert delivery, and dashboard settings across all modules.",
-        "timestamp": "2026-11-26T13:45:00Z"
-      },
-      {
-        "type": "fix",
+        "type": "change",
         "scope": "dashboard",
-        "text": "Harden gateway and dashboard security, rate limiting, and session refresh reliability",
-        "desc": "Added global per-IP rate limiting, per-user live stream caps, strict URL and payload limits, safer billing proration math, and single-pass Discord session refreshes so active users are no longer logged out after token rotation.",
-        "timestamp": "2026-11-26T07:35:00Z"
-      },
-      {
-        "type": "feat",
-        "scope": "bot",
-        "text": "Move languages and character modes to live remote packs and unify user preferences",
-        "desc": "Languages and character tones such as Normal and Maid now load dynamically from external locale packs with offline caching and English fallback, so new languages or personas appear automatically in Discord and the dashboard without a restart. Personal language and character mode preferences are now stored together in one account record and can be edited in both /account and /me/settings.",
+        "text": "Aserith rebrand, workspace redesign & setup checklist added",
+        "desc": "Rebranded the bot to Aserith (with Chino as the AI character), refreshed the workspace and server checklist, and moved languages and character modes to live packs.",
         "timestamp": "2026-11-26T07:30:00Z"
       },
       {
         "type": "feat",
         "scope": "support",
-        "text": "Upgrade Support Desk Memories with AI ticket drafting, wiki-links, and graph view",
-        "desc": "Closed support tickets can now be drafted from the full thread with AI (with persistent draft caching, an automatic fallback timeout, and a Discord close-card shortcut), auto-linked using [[Title]] references, indexed by tags, enriched by linked memories in search, and explored in an interactive force-directed graph.",
+        "text": "Support Desk Memories & knowledge graph added",
+        "desc": "Turn resolved tickets into reviewed [[WikiLink]] memories with AI drafting and an interactive graph explorer.",
         "timestamp": "2026-11-25T17:35:00Z"
       },
       {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Harden security, concurrency, and reliability across bot, gateway, recorder, and dashboard",
-        "desc": "Closed 60 audit findings across AI, billing, music, voice recording, moderation, automation, social alerts, tickets, and dashboard routes to improve access checks, race-condition safety, and error handling.",
-        "timestamp": "2026-11-25T11:20:00Z"
-      },
-      {
         "type": "feat",
         "scope": "dashboard",
-        "text": "Refresh workspace with Server Control Center, Discord-native pickers, and Aserith branding",
-        "desc": "Updated the dashboard and public docs for the Aserith brand with an access-aware Server Control Center, collapsible channel/role/user pickers, an interactive template editor with variable autocomplete, and smoother server switching.",
-        "timestamp": "2026-11-25T08:15:00Z"
-      },
-      {
-        "type": "feat",
-        "scope": "support",
-        "text": "Add reviewed Memories to Support Desk knowledge",
-        "desc": "Server admins can turn resolved support answers into reviewed memories, organize and link them, and compact older entries while keeping their history. Archived entries can be restored. Chino uses active memories only when their server and audience settings allow it.",
-        "timestamp": "2026-11-24T19:43:43Z"
-      },
-      {
-        "type": "fix",
-        "scope": "dashboard",
-        "text": "Disable actions on read-only pages",
-        "desc": "Read-only pages show inputs and action buttons as inactive and suppress hover. Tabs, giveaway cards, and navigation remain usable.",
-        "timestamp": "2026-11-24T16:06:10Z"
-      },
-      {
-        "type": "fix",
-        "scope": "dashboard",
-        "text": "Show the Chino premium plan name on server overview",
-        "desc": "The server overview now displays the subscriber’s actual plan name instead of a Discord boost tier label such as Tier3.",
-        "timestamp": "2026-11-24T15:13:07Z"
-      },
-      {
-        "type": "change",
-        "scope": "bot",
-        "text": "Drain Social Alert backlogs at a steady pace",
-        "desc": "When Chino reconnects, queued alerts are delivered at no more than one message per Discord channel every two seconds. Posts from the offline period remain queued instead of being discarded.",
-        "timestamp": "2026-11-24T14:02:05Z"
-      },
-      {
-        "type": "change",
-        "scope": "bot",
-        "text": "Give Aserith a distinct Chino character identity",
-        "desc": "The Discord bot now presents as Aserith across its commands, economy and feature copy. Chino remains the named AI character, and the About screen explains how the two names fit together.",
-        "timestamp": "2026-11-24T12:55:44Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Keep social alert requests on the configured HTTP client",
-        "desc": "Social Alert requests now use the registered HTTP client when one is configured, preserving its runtime and test settings instead of silently switching to a separate global client.",
-        "timestamp": "2026-11-24T11:26:49Z"
-      },
-      {
-        "type": "fix",
-        "scope": "together",
-        "text": "Close expired existing-channel handoffs",
-        "desc": "Expired voice handoffs now close even when they reuse an existing channel. Chino only deletes an empty channel when it created that channel.",
-        "timestamp": "2026-11-24T10:12:42Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Cancel giveaways when Chino leaves a server",
-        "desc": "Active giveaways are now cancelled and recorded when Chino leaves a server, so they no longer remain in a pending state. Their history is kept.",
-        "timestamp": "2026-11-24T10:12:42Z"
-      },
-      {
-        "type": "change",
-        "scope": "dashboard",
-        "text": "Make server sponsorships easy to find and manage",
-        "desc": "Your subscription page lists servers Chino is installed in and shows who sponsors each one. Every sponsorship action opens one server page where you can enable or remove your plan’s sponsorship and copy a share link; dashboard actions return you to where you started.",
+        "text": "Auto-renewing Premium & server sponsorships added",
+        "desc": "Manage monthly PayPal subscriptions, upgrades, downgrades, and sponsor Discord servers from your plan perks or a share link.",
         "timestamp": "2026-11-24T09:19:57Z"
       },
       {
-        "type": "fix",
-        "scope": "ai",
-        "text": "Preserve omitted AI history preferences",
-        "desc": "Changing only a server AI channel list or saving an unchanged personal preference no longer disables saved history or clears active conversations.",
-        "timestamp": "2026-11-24T04:30:23Z"
-      },
-      {
-        "type": "fix",
-        "scope": "dashboard",
-        "text": "Protect server sponsorship limits and account privacy",
-        "desc": "Concurrent sponsorship requests now respect the subscriber's server limit, and guild members no longer receive the sponsoring account's Discord ID.",
-        "timestamp": "2026-11-24T04:30:23Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Keep Twitch subscription health accurate",
-        "desc": "A fast Twitch EventSub confirmation can no longer be overwritten by an older in-progress status update.",
-        "timestamp": "2026-11-24T04:30:23Z"
-      },
-      {
-        "type": "fix",
-        "scope": "ai",
-        "text": "Keep server AI channel settings when saving other options",
-        "desc": "Updating a server AI preference no longer clears its searchable channel list when that field is omitted from the request.",
-        "timestamp": "2026-11-24T04:05:38Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Enforce permissions on digest settings",
-        "desc": "Digest settings now apply the dashboard access policy before accepting a request.",
-        "timestamp": "2026-11-24T04:05:38Z"
-      },
-      {
-        "type": "fix",
-        "scope": "dashboard",
-        "text": "Complete Twitch cheer approval and alert recovery",
-        "desc": "The dashboard now reads Twitch cheer approval status correctly and sends the Discord channel with each request. Streamers can open the approval link, connect the matching Twitch account, and approve, decline, or revoke access; Social Alerts also recovers when a Bluesky post cursor disappears and loads delivery health with fewer database reads.",
-        "timestamp": "2026-11-23T22:07:06Z"
-      },
-      {
-        "type": "feat",
-        "scope": "bot",
-        "text": "Manage social alerts in Discord",
-        "desc": "Admins can list, create, edit, pause, resume, test, and delete social alerts in /configure, with delivery health and explicit event choices. Twitch cheers stay off until selected and show their OAuth and server approval requirements.",
-        "timestamp": "2026-11-23T21:24:36Z"
-      },
-      {
-        "type": "fix",
-        "scope": "dashboard",
-        "text": "Show exact social alert events and delivery health",
-        "desc": "New alerts now list the events they will post, and Twitch cheers stay off until selected with a clear authorization warning. Videos published before an alert is enabled are ignored even if RSS indexes them later. Delivery details show polling and subscription health, while YouTube continues checking its feed if a WebSub notification is missed.",
-        "timestamp": "2026-11-23T20:06:00Z"
-      },
-      {
         "type": "feat",
         "scope": "dashboard",
-        "text": "Server sponsorships and premium subsidies",
-        "desc": "Subscribers can now sponsor Discord servers directly from their subscription page, server settings, or via a share link using their plan's guild share perk.",
-        "timestamp": "2026-11-24T01:30:00Z"
-      },
-      {
-        "type": "feat",
-        "scope": "dashboard",
-        "text": "Social alerts overhaul, unified Voice & Music navigation, and header standardization",
-        "desc": "Social alerts features platform category filters, quick templates, delete confirmations, and sample notification tests. Voice channels and music settings are unified under a single navigation group, AutoMod exposes cross-channel spam thresholds, and page headers are standardized across manage pages.",
-        "timestamp": "2026-11-23T16:20:00Z"
-      },
-      {
-        "type": "feat",
-        "scope": "dashboard",
-        "text": "Workflow builder node palette, connection wires, and inspector",
-        "desc": "Admins can browse and drag components from a new node library, drag connector ports to create and link steps with interactive bezier wires, insert steps between nodes, and configure rules in a spacious inspector panel.",
+        "text": "Visual workflow builder & expanded automations added",
+        "desc": "Build workflows with drag-and-drop nodes, connection wires, mobile step editing, new triggers and actions, and persistent delays up to 30 days.",
         "timestamp": "2026-11-23T15:55:00Z"
       },
       {
-        "type": "fix",
-        "scope": "dashboard",
-        "text": "Detailed validation messages on alert forms",
-        "desc": "Validation errors now surface specific field guidance such as channel ID or URL formatting directly on form inputs and error notifications.",
-        "timestamp": "2026-11-23T14:50:00Z"
-      },
-      {
         "type": "feat",
-        "scope": "dashboard",
-        "text": "Twitch event triggers and streamer cheer authorization",
-        "desc": "Social alerts now expose all Twitch event types including live streams, stream offline, channel updates, and cheers/bits with an integrated streamer approval flow.",
-        "timestamp": "2026-11-23T14:45:00Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Fix Twitch stream notification delivery for default feeds",
-        "desc": "Twitch stream online events now correctly deliver to channels configured with default event settings, and EventSub webhook subscriptions renew automatically.",
-        "timestamp": "2026-11-23T14:45:00Z"
-      },
-      {
-        "type": "feat",
-        "scope": "bot",
-        "text": "Social Alerts 2.0 with instant notifications and event filters",
-        "desc": "YouTube channels now receive near-instant updates via WebSub, shared feeds across servers are polled efficiently in a single check, and server admins can filter specific events like GitHub releases, PRs, or Twitch streams.",
-        "timestamp": "2026-11-23T09:30:00Z"
-      },
-      {
-        "type": "change",
-        "scope": "dashboard",
-        "text": "Refresh the ban appeal form",
-        "desc": "The public appeal form now follows Chino's dashboard theme and works with the same color choices.",
-        "timestamp": "2026-11-22T18:30:00Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Fix bot build after AutoMod changes",
-        "desc": "An AutoMod timestamp issue no longer prevents the bot from building.",
-        "timestamp": "2026-11-22T18:18:35Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Fix snapshots for announcement channels",
-        "desc": "Snapshots can be created when a server has announcement channels.",
-        "timestamp": "2026-11-22T18:18:35Z"
-      },
-      {
-        "type": "fix",
-        "scope": "dashboard",
-        "text": "Find your ban appeal link",
-        "desc": "The ban appeals settings show a link you can copy and share with banned members.",
-        "timestamp": "2026-11-22T18:18:35Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Improve repeated spam detection under load",
-        "desc": "AutoMod handles simultaneous cross-channel messages and active incidents more reliably.",
-        "timestamp": "2026-11-22T17:57:52Z"
-      },
-      {
-        "type": "feat",
-        "scope": "bot",
-        "text": "Detect repeated cross-channel spam",
-        "desc": "Admins can configure AutoMod to flag repeated messages or images posted across channels and choose a moderation response.",
+        "scope": "moderation",
+        "text": "Visual AutoMod & cross-channel spam protection added",
+        "desc": "Map 14 AutoMod rules visually, dry-run test messages before saving, and flag repeated cross-channel spam.",
         "timestamp": "2026-11-22T17:50:00Z"
       },
       {
-        "type": "fix",
-        "scope": "ai",
-        "text": "Chino can name its creator",
-        "desc": "When asked who created Chino, it can credit Takiyo.",
-        "timestamp": "2026-11-22T17:40:28Z"
-      },
-      {
-        "type": "fix",
-        "scope": "ai",
-        "text": "Follow redirects when reading links",
-        "desc": "Chino can follow public short links before reading the destination, subject to your enabled sources and security checks.",
-        "timestamp": "2026-11-22T17:30:23Z"
-      },
-      {
-        "type": "change",
-        "scope": "ai",
-        "text": "Name AI steps by their action",
-        "desc": "Chat describes link reading and GitHub lookups in plain language, so you can tell what Chino is doing at a glance.",
-        "timestamp": "2026-11-22T17:09:29Z"
-      },
-      {
-        "type": "change",
-        "scope": "ai",
-        "text": "Choose tools using the conversation",
-        "desc": "Chino can use the conversation to decide when to look something up or continue investigating a source. You can ask follow-up questions in your own words.",
-        "timestamp": "2026-11-22T15:13:14Z"
-      },
-      {
-        "type": "fix",
-        "scope": "ai",
-        "text": "Keep the source in context when asking a follow-up",
-        "desc": "Chino can continue investigating a link you recently shared without asking you to paste it again. It uses the conversation to choose tools for the request.",
-        "timestamp": "2026-11-22T14:53:34Z"
+        "type": "feat",
+        "scope": "moderation",
+        "text": "Web Ban Appeals portal added",
+        "desc": "Share a public /appeal/<id> form with custom questions and 7-day cooldowns; approving an appeal automatically unbans the member.",
+        "timestamp": "2026-11-22T03:15:13Z"
       },
       {
         "type": "feat",
-        "scope": "ai",
-        "text": "Inspect public GitHub source, issues, and pull requests",
-        "desc": "Chino can browse repository files, read source, and inspect issues and pull request changes. When code search is configured, it can also find symbols and text within a public repository.",
-        "timestamp": "2026-11-22T14:38:22Z"
+        "scope": "moderation",
+        "text": "Server Snapshots & Anti-Nuke protection added",
+        "desc": "Back up roles and channels manually or daily, diff and restore deleted structure, and strip permissions automatically on mass deletions or bans.",
+        "timestamp": "2026-11-22T03:15:13Z"
       },
       {
         "type": "feat",
-        "scope": "dashboard",
-        "text": "Build automations on desktop or phone",
-        "desc": "Server admins can build workflows on a full-width desktop canvas with a settings drawer, or use a phone-sized step list. Test a draft, reorder actions, review versions, and save with conflict protection; simulations do not run actions in Discord.",
-        "timestamp": "2026-11-22T11:52:15Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Fix bot startup with snapshots enabled",
-        "desc": "The bot no longer crashes during startup when automatic snapshots are enabled, so snapshots and other server features can start normally.",
-        "timestamp": "2026-11-22T10:26:34Z"
-      },
-      {
-        "type": "feat",
-        "scope": "ai",
-        "text": "Look up public links in Chino chat",
-        "desc": "In Chat, Ask Chino and message summaries, Chino can search GitHub projects, read public repository READMEs, get YouTube video details and look through a few pages on the same website. You choose the sources in your AI settings; server admins can switch them off for their server. Chino only looks things up when you include a URL or clearly ask it to find or inspect a repository; general questions do not trigger external research. Server knowledge and Support Desk continue to use only approved server sources.",
-        "timestamp": "2026-11-22T09:29:43Z"
-      },
-      {
-        "type": "feat",
-        "scope": "ai",
-        "text": "Chino understands Discord replies",
-        "desc": "When you message Chino in reply to another Discord message, it can use the replied-to message and supported images to understand what you mean. It only reads a reply in the same channel, respects the original author's AI opt-out and existing image limits, and does not save the quoted message as chat history.",
-        "timestamp": "2026-11-22T10:14:36Z"
+        "scope": "analytics",
+        "text": "Member retention analytics added",
+        "desc": "Track daily joins and leaves, 7- and 30-day retention cohorts, quiet members, and top onboarding channels.",
+        "timestamp": "2026-11-22T03:15:13Z"
       },
       {
         "type": "feat",
         "scope": "bot",
-        "text": "Chino says hello and shares tips",
-        "desc": "When Chino joins a server it posts one short message on how to start, with a link to that server’s dashboard. After /play, /ban, /warn or /ask it may add a one-line tip about a related feature, at most once a day per tip.",
-        "timestamp": "2026-11-22T04:00:00Z"
-      },
-      {
-        "type": "feat",
-        "scope": "dashboard",
-        "text": "A setup checklist for your server",
-        "desc": "Each server’s dashboard now shows how many features are set up and links to the ones that are not, from the support desk, server knowledge and the music player to greetings, leveling and giveaways.",
-        "timestamp": "2026-11-22T04:00:00Z"
+        "text": "Keyword DM alerts added",
+        "desc": "Watch up to 10 keywords via /keywords and get private DM alerts with channel and blocked-word controls.",
+        "timestamp": "2026-11-22T03:15:13Z"
       },
       {
         "type": "feat",
         "scope": "ai",
-        "text": "Ask what Chino can do for your server",
-        "desc": "The chat now suggests asking what Chino can do for your server, as a quick tour of its features.",
-        "timestamp": "2026-11-22T04:00:00Z"
-      },
-      {
-        "type": "feat",
-        "scope": "dashboard",
-        "text": "An “I want to…” page in the docs",
-        "desc": "Short recipes for common goals, such as stopping raids, welcoming members or running a support desk, each pointing to the right command or dashboard page.",
-        "timestamp": "2026-11-22T04:00:00Z"
-      },
-      {
-        "type": "fix",
-        "scope": "dashboard",
-        "text": "Support desk preview plays on Safari",
-        "desc": "The support desk recording on the home page now has an MP4 version, so it plays on Safari and older iPhones.",
-        "timestamp": "2026-11-22T04:00:00Z"
-      },
-      {
-        "type": "feat",
-        "scope": "dashboard",
-        "text": "A welcome page after you add Chino to a server",
-        "desc": "After you add Chino, Discord now brings you back to the site with a short welcome: a link straight to that server’s dashboard and the first three things to try. If you cancel the invite, the page says nothing was added.",
-        "timestamp": "2026-11-21T12:00:00Z"
-      },
-      {
-        "type": "change",
-        "scope": "dashboard",
-        "text": "A new default look for the workspace",
-        "desc": "The chat and dashboard have a new default theme, Midnight: a navy night sky with a lavender accent, rounder controls and a serif for page titles. Your own colour choice is kept, and the other themes work as before.",
-        "timestamp": "2026-11-21T10:30:00Z"
-      },
-      {
-        "type": "change",
-        "scope": "ai",
-        "text": "A calmer chat page",
-        "desc": "Conversation search now sits behind a small magnifier until you have enough chats to need it, the usage panel starts closed, and the orb steps aside in a conversation unless Chino is working on a reply. Its colours now stay close to your theme.",
-        "timestamp": "2026-11-21T10:30:00Z"
-      },
-      {
-        "type": "feat",
-        "scope": "dashboard",
-        "text": "Easier ways around the dashboard",
-        "desc": "Chino's logo at the top of the server list takes you back to the main site, and the path at the top of each page can be clicked to go back a level. Ctrl K now also finds the main site's pages and, as you type, pages of every server you manage.",
-        "timestamp": "2026-11-20T13:11:00Z"
-      },
-      {
-        "type": "feat",
-        "scope": "ai",
-        "text": "Server knowledge crawls documentation sites and converts to Markdown",
-        "desc": "Web page knowledge sources now convert HTML to clean Markdown with headings and code blocks. Pointing to a documentation root automatically checks sitemaps (including sitemap indexes) or crawls subpages up to 50 pages and 8 hops deep, citing exact subpage links with a rich inspector on the dashboard. A slow site can no longer hold up other servers' refreshes, a refresh that cannot read every page keeps the pages it missed, and a refresh cut off by a restart is picked up again. A website source keeps answering from its last good copy while it refreshes or if the site is down.",
+        "text": "Documentation crawler for Server Knowledge added",
+        "desc": "Crawl sitemaps and subpages into clean Markdown so Chino cites exact documentation links.",
         "timestamp": "2026-11-20T11:21:00Z"
       },
       {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Voice room join codes respect the blacklist",
-        "desc": "Someone blocked from the room, including a room you claimed, can no longer get in with a code. Codes are now long and random, wrong guesses are limited, rooms without a user limit accept joins again, and two people claiming the same room can no longer both win.",
-        "timestamp": "2026-11-20T11:12:46Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "A recorder outage no longer cuts off the end of a meeting",
-        "desc": "When a recording is stopped while the recorder is briefly unreachable, Chino waits for the last audio to upload and marks a gap if it never does.",
-        "timestamp": "2026-11-20T11:12:46Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Birthday announcements and roles are retried",
-        "desc": "A short Discord error no longer costs a member their announcement or role for the year. A message that was delivered is never sent twice.",
-        "timestamp": "2026-11-20T11:12:46Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Reaction role clean-up no longer shows an error",
-        "desc": "Clicking a reaction role whose last role was deleted removes the panel and answers the click normally.",
-        "timestamp": "2026-11-20T11:12:46Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Starboard keeps private messages private",
-        "desc": "A starred message is only copied to a starboard channel when nobody can read it there who could not read the original channel, including members who were blocked from it personally. A copy that becomes unsafe is removed, and copies are checked again when roles or channel permissions change, including copies left in a board you moved or turned off. A removal that fails is retried until it works. Copies from before this release are located and checked too. Copies that cannot be found are listed in the Starboard panel so a manager can point to their channel.",
-        "timestamp": "2026-11-20T10:41:14Z"
-      },
-      {
-        "type": "fix",
-        "scope": "analytics",
-        "text": "Analytics keep the history you chose",
-        "desc": "Each server's own retention setting is used when old statistics are cleared, within what its plan allows, including servers that turned collection off.",
-        "timestamp": "2026-11-20T10:41:14Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Recordings are cleaned up more reliably",
-        "desc": "A recording is deleted only after a late playback upload can finish, a merged file can be rebuilt after someone opts out, and one unreachable recorder no longer holds up deleting other meetings.",
-        "timestamp": "2026-11-20T10:41:14Z"
-      },
-      {
-        "type": "fix",
-        "scope": "together",
-        "text": "Plan Together invites, edits and reminders hold up under load",
-        "desc": "An invite cannot admit more people than a plan holds or after it was revoked, an old edit can no longer undo an archive, and someone removed from a plan, or a plan that is archived, stops getting its reminders.",
-        "timestamp": "2026-11-20T10:41:14Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Deleted shop roles are refunded",
-        "desc": "If a role bought in the shop is deleted before it could be given, the purchase is refunded instead of staying pending.",
-        "timestamp": "2026-11-20T10:41:14Z"
-      },
-      {
-        "type": "fix",
-        "scope": "moderation",
-        "text": "Ghost pings are caught on quick deletes",
-        "desc": "A message that mentions someone and is deleted right away is now detected even when the database is slow.",
-        "timestamp": "2026-11-20T10:41:14Z"
-      },
-      {
-        "type": "fix",
-        "scope": "automations",
-        "text": "Joins and role changes are not crowded out",
-        "desc": "During a busy period messages can no longer fill the whole automation queue, so rules for joins and role changes still run, and dropped events are logged.",
-        "timestamp": "2026-11-20T10:41:14Z"
-      },
-      {
-        "type": "fix",
-        "scope": "ai",
-        "text": "Keep completed chat turns in order",
-        "desc": "A chat waits for its current request to finish saving before accepting another message, so overlapping requests cannot overwrite a recent turn.",
-        "timestamp": "2026-11-20T09:26:05Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Protect cancelled and retried reminders",
-        "desc": "Reminders are claimed close to delivery, and an old delivery attempt cannot overwrite a newer attempt or a cancellation.",
-        "timestamp": "2026-11-20T09:26:05Z"
-      },
-      {
         "type": "feat",
         "scope": "bot",
-        "text": "Voice recordings",
-        "desc": "Record a meeting from /record or the dashboard. Everyone in the call is told and can opt out, and \"Include my voice\" is always respected. Only the host, server managers, and the people in the meeting can listen: every speaker plays side by side, each shows when they talk, you can jump between talks or skip silence, any missing audio says why it is missing, and you can download a speaker or merge several into one file. Chino can message you when a recording is ready, and recordings are deleted after 7 days. Meetings are not transcribed, and music and recording take turns in a server.",
-        "timestamp": "2026-11-20T08:50:39Z"
-      },
-      {
-        "type": "feat",
-        "scope": "dashboard",
-        "text": "Premium renews automatically",
-        "desc": "Premium is now a monthly PayPal subscription. Upgrading charges only the difference for the rest of the month and switches at once, downgrading switches when your paid month ends, and cancelling stops future charges while you keep what you paid for. If a payment fails, premium stays on for a few days while PayPal retries. If you paid month by month, you can turn on auto-renew without paying twice. If you pay an older price, an upgrade charges the difference from what you really pay, and money returned for a plan you already replaced no longer ends your current one.",
-        "timestamp": "2026-11-20T08:50:39Z"
-      },
-      {
-        "type": "feat",
-        "scope": "dashboard",
-        "text": "Your plan on the home page pricing",
-        "desc": "The pricing table shows current prices and any free trials. When you are signed in, it shows your plan, when it renews or ends and how many days are left, and the other tiers say Upgrade or Downgrade.",
-        "timestamp": "2026-11-20T08:50:39Z"
-      },
-      {
-        "type": "feat",
-        "scope": "bot",
-        "text": "Billing control panel for the owner",
-        "desc": "The admin panel lists every subscriber and their billing history, and lets the owner set prices, give premium for a chosen period, cancel auto-renew and refund the last payment. Extending a gift adds days after the current end and never shortens or lowers time someone paid for, and a refund only ends premium when the owner chooses so.",
+        "text": "Voice recordings added",
+        "desc": "Record voice calls via /record with per-speaker tracks, visible opt-out controls, timeline playback, and 7-day automatic deletion.",
         "timestamp": "2026-11-20T08:50:39Z"
       },
       {
         "type": "feat",
         "scope": "ai",
-        "text": "Chino can see pictures in DMs and mentions",
-        "desc": "A picture you send to Chino in a DM or with an @mention now reaches the AI. If pictures are turned off, Chino still answers the text and says it could not see the picture.",
+        "text": "Reply context & image support in DMs/mentions added",
+        "desc": "Chino reads Discord message replies and attached images in DMs and @mentions.",
         "timestamp": "2026-11-20T08:50:39Z"
-      },
-      {
-        "type": "change",
-        "scope": "ai",
-        "text": "One thinking sign, then the answer",
-        "desc": "Asking Chino shows a single thinking or typing sign instead of two, and the answer fills in more smoothly.",
-        "timestamp": "2026-11-20T08:50:39Z"
-      },
-      {
-        "type": "change",
-        "scope": "ai",
-        "text": "AI is off in a server until an admin turns it on",
-        "desc": "Servers that never set up AI no longer have it on for members. An admin turns it on in the dashboard under AI Settings; servers that already saved their settings are not changed.",
-        "timestamp": "2026-11-20T08:50:39Z"
-      },
-      {
-        "type": "change",
-        "scope": "music",
-        "text": "Songs start faster",
-        "desc": "Songs played before start right away, even after a restart, and the first song after a quiet spell no longer times out.",
-        "timestamp": "2026-11-20T08:50:39Z"
-      },
-      {
-        "type": "change",
-        "scope": "dashboard",
-        "text": "Premium page shows each plan's current limits",
-        "desc": "The Premium page and the Pricing and Limits docs show the limits every plan has now, instead of a fixed copy.",
-        "timestamp": "2026-11-20T08:50:39Z"
-      },
-      {
-        "type": "fix",
-        "scope": "dashboard",
-        "text": "Reliability and security fixes",
-        "desc": "Signed-out sessions stay signed out, payments and refunds are recovered when a PayPal notice is missed, a renewal is never lost or applied twice, guest chat limits hold across restarts, and the dashboard stays responsive while it restarts.",
-        "timestamp": "2026-11-20T08:50:39Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Make scheduled actions and giveaway entries more reliable",
-        "desc": "A temporary database error no longer skips a scheduled minute, and simultaneous giveaway entries respect the participant limit and deadline.",
-        "timestamp": "2026-11-20T07:08:08Z"
-      },
-      {
-        "type": "fix",
-        "scope": "music",
-        "text": "Avoid disconnecting newly started playback",
-        "desc": "The idle watcher checks the current player and pending requests before leaving voice.",
-        "timestamp": "2026-11-20T07:08:08Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Protect support transcript retention",
-        "desc": "Tickets keep the correct retention period, and expired transcripts are processed oldest first. Replies and inactivity timeouts now respect the ticket's current state.",
-        "timestamp": "2026-11-20T07:08:08Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Make recording opt-outs more reliable",
-        "desc": "Concurrent opt-outs use the latest participant list, and removal of stored playback files is retried if storage is unavailable.",
-        "timestamp": "2026-11-20T07:08:08Z"
-      },
-      {
-        "type": "fix",
-        "scope": "ai",
-        "text": "Quieter mentions in servers with AI off",
-        "desc": "Mentioning Chino in a server with AI off no longer shows Chino typing before the notice. The server_id option of /ask now works only in DMs, as its description says.",
-        "timestamp": "2026-11-21T07:09:21Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Reference pages stay up while they are rewritten",
-        "desc": "Rewriting the reference pages from the admin panel keeps the current pages until the new ones are ready, and readers no longer wait while they are written.",
-        "timestamp": "2026-11-21T07:09:21Z"
-      },
-      {
-        "type": "fix",
-        "scope": "dashboard",
-        "text": "Premium page stays fast when the plan list is unreachable",
-        "desc": "If the plan list cannot be loaded, the Premium page keeps showing the last copy for a minute instead of waiting on every visit.",
-        "timestamp": "2026-11-21T07:09:21Z"
-      },
-      {
-        "type": "change",
-        "scope": "dashboard",
-        "text": "Subscription page moves into the dashboard",
-        "desc": "Your plan, renewal, orders and premium history now open at /me/subscription inside the dashboard, next to your other personal pages. Old links still work. The Account, Security and Subscription buttons in Discord open the new pages.",
-        "timestamp": "2026-11-21T07:29:06Z"
-      },
-      {
-        "type": "feat",
-        "scope": "moderation",
-        "text": "Ban appeals on the web",
-        "desc": "Banned members can sign in on the site and appeal a ban, once per server, with the questions your server sets. Moderators review appeals in the dashboard; accepting one unbans the member. Turn it on under Ban appeals.",
-        "timestamp": "2026-11-22T03:15:13Z"
-      },
-      {
-        "type": "feat",
-        "scope": "bot",
-        "text": "YouTube, Twitch and Bluesky alerts",
-        "desc": "Post new YouTube uploads, Twitch streams going live and new Bluesky posts into a channel, with an optional role ping and your own message. Set them up on the Social alerts page; old posts are never re-posted when you add a feed.",
-        "timestamp": "2026-11-22T03:15:13Z"
-      },
-      {
-        "type": "feat",
-        "scope": "bot",
-        "text": "Staff application forms",
-        "desc": "Build a form of up to five questions, post an Apply button in a channel, and review answers in Discord or the dashboard. Accepting can give the applicant a role and both decisions send them a DM.",
-        "timestamp": "2026-11-22T03:15:13Z"
-      },
-      {
-        "type": "feat",
-        "scope": "moderation",
-        "text": "Server snapshots, restore and anti-nuke",
-        "desc": "Save a snapshot of your roles and channels by hand or once a day, compare it with the server and bring back deleted roles and channels. Optional anti-nuke protection removes dangerous permissions from anyone who deletes or bans in bulk, and alerts a channel. Off by default.",
-        "timestamp": "2026-11-22T03:15:13Z"
-      },
-      {
-        "type": "feat",
-        "scope": "analytics",
-        "text": "Member retention in analytics",
-        "desc": "The analytics page now shows joins and leaves per day, how many members from each week are still here and still talking after 7 and 30 days, who went quiet, and where new members post first.",
-        "timestamp": "2026-11-22T03:15:13Z"
-      },
-      {
-        "type": "feat",
-        "scope": "bot",
-        "text": "Keyword alerts",
-        "desc": "Members can save up to 10 words with /keywords and get a DM when someone says one in a channel they can see. Admins turn it on, choose the channels, block words and see who watches what on the Keyword alerts page. Off by default, limited to 5 alerts an hour.",
-        "timestamp": "2026-11-22T03:15:13Z"
-      },
-      {
-        "type": "feat",
-        "scope": "automations",
-        "text": "Automations can do much more",
-        "desc": "Rules can now run when a member leaves, boosts, joins or leaves voice, or levels up; check the member's roles, account age, days in the server, level and the time; and reply in the same channel, DM the member, remove a role, time someone out, delete the message or react. Messages can use {username}, {server}, {memberCount}, {channel} and {level}.",
-        "timestamp": "2026-11-22T03:33:42Z"
-      },
-      {
-        "type": "fix",
-        "scope": "automations",
-        "text": "Automation delays now wait",
-        "desc": "A wait on an action now really happens, up to 30 days, and survives a restart; turning a rule off cancels what it was waiting to do. One failed action no longer stops the rest of the rule.",
-        "timestamp": "2026-11-22T03:33:42Z"
-      },
-      {
-        "type": "feat",
-        "scope": "bot",
-        "text": "Shop items members can use",
-        "desc": "Admins can sell temporary roles, coin and XP boosts, loot boxes, rob shields and redeemable rewards. Members keep them in their inventory and run /use when they want; /inventory shows what each item does and what is running.",
-        "timestamp": "2026-11-22T03:54:14Z"
-      },
-      {
-        "type": "feat",
-        "scope": "bot",
-        "text": "More leveling options and staff XP tools",
-        "desc": "Staff can correct XP with /xp give, take, set-level and reset. Servers choose where level-ups are announced (a channel, where the member leveled up, a DM or nowhere), whether reward roles stack or keep only the highest, and an optional ChinoCoin reward per level-up. XP boost items now count for voice XP too.",
-        "timestamp": "2026-11-22T04:05:50Z"
-      },
-      {
-        "type": "fix",
-        "scope": "dashboard",
-        "text": "Level-up channel setting said the wrong thing",
-        "desc": "The settings said an empty level-up channel meant the current channel, but nothing was sent. It now says so, and announcing where the member leveled up is its own choice.",
-        "timestamp": "2026-11-22T04:05:50Z"
-      },
-      {
-        "type": "feat",
-        "scope": "bot",
-        "text": "Rewards everywhere",
-        "desc": "Quests, level-ups, giveaway wins, birthdays, accepted applications and starboard posts can now pay any mix of ChinoCoins, XP, shop items and a role, each paid once. Staff can give or take shop items with /item.",
-        "timestamp": "2026-11-22T04:27:14Z"
-      },
-      {
-        "type": "feat",
-        "scope": "automations",
-        "text": "Automations react to rewards",
-        "desc": "New triggers for a completed quest, a giveaway win, an accepted form and a birthday, and a Give a reward action that pays coins, XP, a shop item or a role.",
-        "timestamp": "2026-11-22T04:27:14Z"
       }
     ]
   },
@@ -829,42 +178,28 @@
     "patch": 1,
     "prerelease": null,
     "released_at": "2026-11-17",
-    "summary": "Fix interaction channel check on external servers and show ErrorId in console logs.",
+    "summary": "Live bot and gateway status on /status, plus fixes for user-installed commands and /user info.",
     "changes": [
+      {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "Live bot & gateway status added to /status",
+        "desc": "Display live status and runtime versions for the bot and API gateway on /status.",
+        "timestamp": "2026-11-17T16:15:00Z"
+      },
       {
         "type": "fix",
         "scope": "bot",
-        "text": "Fix NullReferenceException in channel checks on external servers",
-        "desc": "Fall back to interaction channel ID so user-installed context commands (Explain, Ask Chino) run in servers where Chino is not a member.",
+        "text": "User-installed commands fixed for external servers",
+        "desc": "Context commands such as Explain and Ask Chino now work in servers where the bot is not a member.",
         "timestamp": "2026-11-17T14:30:00Z"
       },
       {
         "type": "fix",
         "scope": "bot",
-        "text": "Show ErrorId in text console output template",
-        "desc": "Reference IDs (E-XXXXXXXX) are now visible in plain text stdout logs.",
-        "timestamp": "2026-11-17T14:35:00Z"
-      },
-      {
-        "type": "fix",
-        "scope": "bot",
-        "text": "Fix /user info silent failure in DMs and external servers",
-        "desc": "Prevent Discord 400 Bad Request error on empty banner URLs, add guild null-safety for non-guild callers, and await paginator dispatches.",
+        "text": "/user info fixed in DMs and external servers",
+        "desc": "Fixed /user info failures when run in DMs or external servers.",
         "timestamp": "2026-11-17T15:10:00Z"
-      },
-      {
-        "type": "feat",
-        "scope": "dashboard",
-        "text": "Dynamic Bot & Gateway version display on /status",
-        "desc": "Display live liveness, database readiness, and runtime version badges for both Discord Bot Core and API Gateway on the status dashboard without exposing internal metrics.",
-        "timestamp": "2026-11-17T16:15:00Z"
-      },
-      {
-        "type": "fix",
-        "scope": "ai",
-        "text": "Fix SynchronizationLockException in AgentRuntime.StartAsync",
-        "desc": "Replace thread-affine Monitor lock with async-compatible SemaphoreSlim in AgentRuntime to prevent exit failures when unwinding async state machines on ThreadPool transitions.",
-        "timestamp": "2026-11-18T00:10:00Z"
       }
     ]
   },
@@ -875,210 +210,161 @@
     "patch": 0,
     "prerelease": "beta.5",
     "released_at": "2026-11-15",
-    "summary": "Major release featuring the new Music Engine with Lavalink v4 crossfade, self-healing AI circuit breaker and live topology graph, native SkiaSharp Canvas Studio, unified Support Desk with YouTrack ticketing, 3-level RBAC, and the root workspace dashboard.",
+    "summary": "Major release featuring the new Music Engine with Lavalink v4 crossfade, Canvas Studio, Support Desk with AI triage, 3-level RBAC, Personal commands, Together plans, and the unified workspace dashboard.",
     "changes": [
-      {
-        "type": "change",
-        "scope": "dashboard",
-        "text": "Add real monitor icons, API key modal, retention display, and faster permissions loading",
-        "desc": "Built-in Game Server Monitor icons now render real game PNG icons on the dashboard and Discord embeds, metric API keys open in a modal with clear plan retention and query range limits, and server permissions and session lookups are cached to speed up page loads.",
-        "timestamp": "2026-11-30T09:38:00Z"
-      },
       {
         "type": "feat",
         "scope": "music",
-        "text": "Lavalink v4 Crossfade & Automix Integration",
-        "desc": "Full client integration of Lavalink v4 Crossfade API (/crossfade [enabled] [duration]) with seamless audio transitions, automatic track reservations, and audio analysis-backed automix windows.",
+        "text": "Lavalink v4 Crossfade & Automix added",
+        "desc": "Seamless crossfade transitions (/crossfade) and beat-matched Automix playback.",
         "timestamp": "2026-11-15T14:00:00Z"
       },
       {
         "type": "feat",
         "scope": "music",
-        "text": "Centralized PostgreSQL Music Catalog & Spotify Integration",
-        "desc": "Universal database cache (music_tracks, music_lyrics) providing zero-latency song resolution before falling back to Spotify Web API, supporting albums, playlists, charts, and Spotify Canvas video loops.",
+        "text": "Spotify catalog caching & Canvas visuals added",
+        "desc": "Fast song, album, playlist, and chart loading with Spotify Canvas loops.",
         "timestamp": "2026-11-15T13:45:00Z"
       },
       {
         "type": "feat",
         "scope": "music",
-        "text": "Synchronized Lyrics with Real-Time Sliding Window",
-        "desc": "Word- and syllable-level synchronized lyrics playback via /lyrics and player button with a dynamic 3,800-character window preventing Discord rate limits.",
+        "text": "Synchronized lyrics (/lyrics) added",
+        "desc": "Word- and syllable-level live lyrics in Discord and the web player.",
         "timestamp": "2026-11-15T13:30:00Z"
       },
       {
         "type": "feat",
         "scope": "music",
-        "text": "/seek Command & Precise Position Scrubbing",
-        "desc": "Added /seek slash command and dashboard scrubber slider with flexible timestamp parsing (mm:ss, seconds, hh:mm:ss) and track duration validation.",
+        "text": "/seek command & playback scrubbing added",
+        "desc": "Jump to timestamps in Discord with /seek or scrub directly in the web player.",
         "timestamp": "2026-11-15T13:15:00Z"
       },
       {
         "type": "feat",
         "scope": "music",
-        "text": "Standalone /music Web App & Personal Playlists",
-        "desc": "Full-screen Apple Music Tahoe-styled desktop and mobile web player with personal playlists CRUD (/api/v1/me/playlists), server playback, queue management, and delta SSE streaming.",
+        "text": "/music web player & personal playlists added",
+        "desc": "Standalone desktop and mobile web player with personal playlists and live queue control.",
         "timestamp": "2026-11-15T13:00:00Z"
       },
       {
         "type": "feat",
         "scope": "music",
-        "text": "Dedicated Player Channel & Smart Lifecycle",
-        "desc": "One dedicated PlayerPanel per server with permission auto-detection, typed request support, in-memory activity ring buffer (500 events), voice co-presence checks, and idle auto-leave.",
+        "text": "Dedicated Music Player channel added",
+        "desc": "One-channel music request panel with live controls and idle auto-leave.",
         "timestamp": "2026-11-15T12:45:00Z"
       },
       {
         "type": "feat",
         "scope": "ai",
-        "text": "Self-Healing AI Circuit Breaker & Failover Router",
-        "desc": "Per-model-alias circuit breaker with sliding window trip thresholds, 5-minute HalfOpen canary cooldown, and tier-bypass fallback cascading failing requests to healthy higher tiers ordered by lowest cost.",
-        "timestamp": "2026-11-15T12:00:00Z"
-      },
-      {
-        "type": "feat",
-        "scope": "ai",
-        "text": "Real-Time AI Topology Graph in Admin Console",
-        "desc": "Interactive draggable and zoomable canvas in the Next.js Ops Console fed by live SSE streams, showing in-flight turn counters, model health, electric pulse cables, and failover beams.",
-        "timestamp": "2026-11-15T11:45:00Z"
-      },
-      {
-        "type": "feat",
-        "scope": "ai",
-        "text": "Multi-Lingual AI Safety & Zero-Vulnerability PromptGuard",
-        "desc": "Leetspeak normalization, base64 instruction decoding, and prompt injection detection across 8 languages, with delimiter fencing (<<<USER_CHAT_CONTENT>>>) and system model identity scrubbing.",
+        "text": "Multi-language AI prompt protection added",
+        "desc": "Added multi-language prompt injection checks and content isolation across AI chats.",
         "timestamp": "2026-11-15T11:30:00Z"
       },
       {
         "type": "feat",
         "scope": "ai",
-        "text": "3-Phase AI Access & Anonymous Guest Sessions",
-        "desc": "Granular AI access control for Members, Signed-in non-members, and 2-hour HMAC-SHA256 anonymous guest sessions validated via Cloudflare Turnstile with zero message history persistence.",
+        "text": "Granular AI access & guest chat links added",
+        "desc": "Set separate AI access levels for members, signed-in guests, and Turnstile-protected public chat links.",
         "timestamp": "2026-11-15T11:15:00Z"
       },
       {
         "type": "feat",
         "scope": "ai",
-        "text": "Interactive Docs Assistant with Dashboard Element Guidance",
-        "desc": "AI documentation assistant that answers queries, validates links against live generated docs, and opens dashboard settings pages while highlighting up to 5 target UI elements sequentially.",
+        "text": "Interactive Docs Assistant added",
+        "desc": "Ask docs questions and get guided highlights directly on dashboard settings pages.",
         "timestamp": "2026-11-15T11:00:00Z"
       },
       {
         "type": "feat",
         "scope": "canvas",
-        "text": "Native C# SkiaSharp 2D Rendering Engine",
-        "desc": "In-process SkiaSharp 2D rendering pipeline replacing external Node.js canvas service (saving 250MB+ RAM), supporting layered backgrounds, circular avatars, avatar decorations, text gradients, and progress bars.",
+        "text": "Built-in image card renderer added",
+        "desc": "Fast PNG rendering for layered backgrounds, circular avatars, avatar decorations, and progress bars.",
         "timestamp": "2026-11-15T10:30:00Z"
       },
       {
         "type": "feat",
         "scope": "canvas",
-        "text": "Web Canvas Studio & Custom Font Management",
-        "desc": "Interactive visual template editor (/dashboard/[id]/canvas) with real-time SkiaSharp previews, drag-and-drop layer controls, custom TrueType/OpenType font uploads (5MB cap), and 1-click slot assignments.",
+        "text": "Web Canvas Studio & custom font uploads added",
+        "desc": "Visual card editor with live previews, drag-and-drop layers, and custom TTF/OTF fonts.",
         "timestamp": "2026-11-15T10:15:00Z"
       },
       {
         "type": "feat",
         "scope": "support",
-        "text": "Unified Multi-Desk Support Desk with AI Triage",
-        "desc": "Complete replacement of Ask Desk with multi-desk support system featuring automated AI ticket triage, custom desk instructions, moderator escalation to private Discord threads, and live transcript streaming.",
+        "text": "Unified Multi-Desk Support Desk with AI triage added",
+        "desc": "Create multiple support desks with AI triage, private Discord ticket threads, and a live staff queue.",
         "timestamp": "2026-11-15T09:45:00Z"
       },
       {
         "type": "feat",
         "scope": "support",
-        "text": "YouTrack Ticketing Integration & Discord DM Follow-ups",
-        "desc": "Seamless bug and suggestion intake to YouTrack CHI project via /report and web forms, with Turnstile anti-abuse protection and opt-in 2-way Discord DM reply routing.",
+        "text": "Feedback & bug reporting (/report) added",
+        "desc": "Submit bug reports and suggestions via /report or the web with optional DM updates.",
         "timestamp": "2026-11-15T09:30:00Z"
       },
       {
         "type": "feat",
         "scope": "rbac",
-        "text": "3-Level RBAC (None / Read / Write) & Master-Detail Permissions",
-        "desc": "Granular role-based access control separating read-only inspection from settings mutation, backed by a unified module registry and Master-Detail management UI for roles and members.",
+        "text": "3-level role permissions (RBAC) added",
+        "desc": "Assign None, Read, or Write permissions per dashboard module for roles and members.",
         "timestamp": "2026-11-15T09:00:00Z"
       },
       {
         "type": "feat",
         "scope": "moderation",
-        "text": "Honeypot Trap Channels & AutoMod Exemptions",
-        "desc": "Automated Honeypot rule engine that catches unauthorized trap channel messages and applies immediate timeouts/kicks/bans, alongside new AutoMod exempt roles, channels, and categories.",
+        "text": "Honeypot trap channels & AutoMod exemptions added",
+        "desc": "Catch spam bots automatically in trap channels and exempt trusted roles, channels, and categories.",
         "timestamp": "2026-11-15T08:30:00Z"
       },
       {
         "type": "feat",
         "scope": "automations",
-        "text": "Role Transition Triggers & Hardened Cron Scheduling",
-        "desc": "Added role_direction condition (role added or removed) to the visual automation builder, with UTC-aligned cron scheduling, natural language AI drafting, and error recovery.",
+        "text": "Role transition conditions & cron automations added",
+        "desc": "Trigger workflows on role add/remove changes or scheduled cron times with natural language AI drafting.",
         "timestamp": "2026-11-15T08:00:00Z"
       },
       {
         "type": "feat",
         "scope": "analytics",
-        "text": "Scheduled Server Analytics Reports & /analytics Command",
-        "desc": "Automated periodic server analytics reports delivered to Discord channels with optional AI conversation summaries, alongside an interactive standalone /analytics slash command.",
+        "text": "Scheduled Analytics digests & /analytics command added",
+        "desc": "Send automated server analytics reports with optional AI summaries to Discord channels.",
         "timestamp": "2026-11-15T07:30:00Z"
       },
       {
         "type": "feat",
         "scope": "dashboard",
-        "text": "Root Workspace Shell & Flat Design Skin",
-        "desc": "Unified dashboard workspace moved to root (/dashboard, /chat, /me/*, /together/*) with flat outline-free styling, floating palette, server tour, and live usage meters.",
+        "text": "Unified root dashboard workspace added",
+        "desc": "Brought chat, server management, personal pages, and Together plans into one workspace shell.",
         "timestamp": "2026-11-15T07:00:00Z"
       },
       {
         "type": "feat",
-        "scope": "dashboard",
-        "text": "Beta 3D Spatial Showcase (/beta)",
-        "desc": "Interactive WebGL Aura shader stage with 3D perspective card deck, pointer-reactive tilt physics, real WebM feature video loops, and a 16-module visual feature atlas.",
-        "timestamp": "2026-11-15T06:30:00Z"
-      },
-      {
-        "type": "feat",
         "scope": "bot",
-        "text": "Personal Chino User-Installed App Commands",
-        "desc": "Right-click message actions (Explain, Ask Chino, Summarize, Translate) and personal onboarding that work in DMs and external servers without requiring bot guild membership.",
+        "text": "Personal Chino user-installed commands added",
+        "desc": "Use right-click Explain, Ask Chino, Summarize, and Translate in DMs and external servers.",
         "timestamp": "2026-11-15T06:00:00Z"
       },
       {
         "type": "feat",
         "scope": "together",
-        "text": "Chino Together Group Plans & Voice Handoff",
-        "desc": "Coordinate plans with interactive member availability time grids, ranked choice voting, RSVP attendance tracking, and automatic voice channel moves upon event start.",
+        "text": "Together group plans & voice handoff added",
+        "desc": "Plan group events with availability grids, ranked voting, RSVPs, and automatic voice channel moves.",
         "timestamp": "2026-11-15T05:30:00Z"
       },
       {
         "type": "feat",
         "scope": "bot",
-        "text": "Discord Components V2 Panels & 1-Click Web Links",
-        "desc": "Rebuilt Discord interactive panels (/configure, /mod, /music, /automate, /economy) with Components V2 layout, custom title emoji support, and direct 1-click web dashboard deep links.",
+        "text": "Redesigned Discord control panels added",
+        "desc": "Interactive Components V2 panels for /configure, /mod, /music, /automate, and /economy with web deep links.",
         "timestamp": "2026-11-15T05:00:00Z"
       },
       {
         "type": "feat",
         "scope": "bot",
-        "text": "Bot Internationalization (BotLocalizer)",
-        "desc": "Resource bundle-backed localization system supporting English and Japanese across slash command responses, panel sections, and user onboarding.",
+        "text": "Multi-language bot support (English & Japanese) added",
+        "desc": "Localized slash command responses, panel sections, and user onboarding for English and Japanese.",
         "timestamp": "2026-11-15T04:30:00Z"
-      },
-      {
-        "type": "feat",
-        "scope": "infra",
-        "text": "Structured JSON Logging for Grafana Loki",
-        "desc": "Serilog JSON output formatter emitting machine-readable logs with trace IDs, request IDs, ErrorId tags (E-XXXXXXXX), and live dynamic exception stack toggling in /admin console.",
-        "timestamp": "2026-11-15T04:00:00Z"
-      },
-      {
-        "type": "change",
-        "scope": "infra",
-        "text": "PostgreSQL 18 Database Migration",
-        "desc": "Complete migration from legacy Apache Cassandra to PostgreSQL 18 with 75+ idempotent schema migrations, connection pooling, and transactional integrity.",
-        "timestamp": "2026-11-15T03:30:00Z"
-      },
-      {
-        "type": "change",
-        "scope": "infra",
-        "text": "Clean Configuration Architecture",
-        "desc": "Eliminated legacy YAML configuration files in favor of strict separation: environment variables for secrets and network bindings, and database rows for tunable product settings.",
-        "timestamp": "2026-11-15T03:00:00Z"
       }
     ]
   }
