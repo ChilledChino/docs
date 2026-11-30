@@ -4,7 +4,7 @@
 
 Automatically send replies when messages match a trigger phrase, which can be configured in [`/configure`](/docs/reference/commands) (`autoresponse`) or **Dashboard → Auto Response** (`/dashboard/<id>/auto-response`):
 
-- Configure trigger text, case sensitivity, plain text or embed responses, and channel or role blacklists.
+- Configure up to **100** rules with trigger text, case sensitivity, plain text or embed responses, and channel or role blacklists.
 
 ## Starboard
 
@@ -15,7 +15,7 @@ Highlight popular messages in a dedicated channel. Configure in [`/configure`](/
 
 ## Scheduled Announcements
 
-Schedule future messages to post to any server channel in [`/configure`](/docs/reference/commands) (`announcements`) or **Dashboard → Announcements** (`/dashboard/<id>/announcements`).
+Schedule up to **50** pending messages (up to **365 days** ahead) to any server channel in [`/configure`](/docs/reference/commands) (`announcements`) or **Dashboard → Announcements** (`/dashboard/<id>/announcements`).
 
 ## Live Channel Counters
 

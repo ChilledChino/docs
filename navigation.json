@@ -217,6 +217,11 @@
         },
         {
           "type": "page",
+          "name": "Game Server Monitor",
+          "url": "/docs/server/engagement/game-server-monitor"
+        },
+        {
+          "type": "page",
           "name": "Forms & Staff Applications",
           "url": "/docs/server/engagement/forms"
         },

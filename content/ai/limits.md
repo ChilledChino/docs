@@ -1,27 +1,24 @@
 # Usage Limits & Fair Use
 
-Limits keep AI responsive and fair across members, servers, and guests. View live meters (showing percent used, amount remaining, and reset time; highlighted amber from 85% and red at 100%) in **Chat Settings → Usage** and **Dashboard → Usage & Limits** (`/dashboard/<id>/ai-usage`).
+View live usage meters (percent used, remaining allowance, and reset time; highlighted amber at 85% and red at 100%) in **Chat Settings → Usage** and **Dashboard → Usage & Limits** (`/dashboard/<id>/ai-usage`).
+
+For all current numbers, tiers, and thresholds, see [Pricing and Limits](/docs/reference/pricing).
 
 ## Plan Allowances
 
-- **Per-Person Limits:** Your personal plan sets your **daily allowance**, **concurrent requests**, **requests per minute**, **max steps**, **max tool calls**, and **max answer length**. See [Pricing and Limits](/docs/reference/pricing) for current numbers.
-- **Per-Server Background Allowance:** Automated server AI work (e.g. AI music autoplay or scheduled analytics conversation summaries) draws from the **server's** background allowance, never a member's quota.
-- **One Request Per Chat:** A conversation cannot start a second request while its current reply is still running or saving.
-- **Automatic Refund on Failure:** A request is reserved before running and automatically refunded if it fails through no fault of yours.
+- **Per-Person Limits:** Your plan sets daily window requests, concurrent runs, requests per minute, max steps, max tool calls, and max answer length.
+- **Per-Server Allowances:** Background server AI (AI music autoplay, scheduled analytics summaries) draws from the **server's** background allowance. Interactive **Form Helper** uses its own dedicated per-server allowance. Neither consumes a member's personal quota.
+- **One Request Per Chat & Auto-Refund:** A chat runs one request at a time. Requests failing through no fault of yours are automatically refunded.
 
 ## Misuse Pauses
 
-Chino refuses requests that are illegal, harmful, harassing, seek private data, or attempt to override its safety rules (including prompt-injection phrases in chat or `/ask-server`).
-
-Refused requests accumulate as misuse points within a 24-hour window. Reaching the warning threshold displays a **warning**, and reaching the pause threshold temporarily **pauses** AI access. Current thresholds are listed in [Misuse pauses](/docs/reference/pricing#misuse-pauses).
-
-Keep in mind that asking Chino *about* someone else's hostile message in a channel never penalizes the person who asked.
+Chino refuses harmful, illegal, harassing, private-data, or rule-override requests (including prompt injections in chat or `/ask-server`). Refusals accrue points over 24 hours, triggering a warning and then a temporary pause (thresholds in [Pricing and Limits](/docs/reference/pricing#misuse-pauses)). Asking *about* another user's hostile message never penalizes the asker.
 
 ## Guest Caps & Docs Assistant Quota
 
-- **Guests (Not Signed In):** Separate daily caps apply per guest session, per visitor address (across sessions), per server (based on the server's plan), and across all guests. See [Guests](/docs/reference/pricing#guests-not-signed-in).
-- **Docs Assistant (`/docs`):** Uses its own separate allowance for both signed-in users and guests, so asking documentation questions never consumes your regular AI chat quota.
+- **Guests:** Daily caps apply per session, per visitor address hash, per server, and globally (see [Pricing and Limits](/docs/reference/pricing#guests-not-signed-in)).
+- **Docs Assistant (`/docs`):** Uses a separate quota for both signed-in users and guests so documentation questions never use up normal chat requests.
 
 ## AI Studio (`/me/studio`)
 
-Signed-in users can inspect a paginated audit log of their own AI requests (timestamp, feature, model alias, tokens, duration, status) at `/me/studio`. Prompts and answers are never stored there.
+Signed-in users can view paginated audit metadata of their own AI requests (timestamp, feature, model alias, tokens, duration, status) at `/me/studio`. Prompts and answers are never stored there.

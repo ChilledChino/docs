@@ -4,7 +4,7 @@ Track server activity, member retention, and scheduled digests in [`/configure`]
 
 ## Activity Charts & Cohort Retention
 
-- **Time-Series Activity:** Explore activity charts over custom windows (from 5 minutes up to 400 days with automatic step sizing) covering members, messages, reactions, attachments, links, peak online count, voice activity, boosts, and busiest day.
+- **Time-Series Activity:** Explore activity charts over custom windows (5 minutes up to 400 days, max 1,500 points) covering members, messages, reactions, attachments, links, peak online count, voice activity, boosts, and busiest day.
 - **Member Retention:** Track daily joins and leaves, **7-day** and **30-day** weekly join cohorts, quiet members, and which channels new members post in first.
 - **History Window:** Data retention length follows your server's plan (see [Pricing and Limits](/docs/reference/pricing)).
 
@@ -14,4 +14,4 @@ Configure delivery channel, cadence (daily or weekly), schedule, and IANA timezo
 
 - **AI Conversation Summary (Off by Default):** Optionally summarizes recent activity in your chosen channels into one short line per channel (plus up to 2 links to the most-reacted messages). This channel list is separate from the channels Chino reads in AI chat.
 - **Strict Privacy:** Messages are read in memory without author names, links, or mentions (skipping bots, webhooks, and private threads), summarized as untrusted data, and immediately discarded. Channels whose audience differs from the report channel are skipped before reading.
-- **Server Background Allowance:** Summarization uses the server's background AI allowance, never a member's quota, and failed calls are refunded. Plan limits set how many channels and messages per channel are summarized (from 3 channels / 100 messages on Free up to 12 channels / 300 messages on Luminary). Scheduled runs include a small fixed per-server offset so reports deliver reliably without spikes.
+- **Server Background Allowance:** Summarization uses the server's background AI allowance, never a member's quota, and failed calls are refunded. Plan limits in [Pricing and Limits](/docs/reference/pricing) set how many channels and messages per channel are summarized. Scheduled runs include a small fixed per-server offset so reports deliver reliably without spikes.

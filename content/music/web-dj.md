@@ -18,7 +18,7 @@ The standalone **Aserith Player** Web DJ at `/music` lets you control server pla
 
 ## Personal Playlists
 
-Save and reuse your favorite queues across any server where Aserith is installed:
+Save and reuse up to **50 personal playlists** (up to **500 tracks** each) across any server where Aserith is installed:
 
 - **In Discord:** Open [`/music`](/docs/reference/commands) → **Playlists** to save the current queue, play or append a saved playlist, or delete playlists.
 - **On the Web:** Create, edit, and launch playlists into your active server from `/music/playlists`.
