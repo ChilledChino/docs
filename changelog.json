@@ -9,6 +9,20 @@
     "summary": "Fix Ask Chino dashboard links returning 404, accurate Discord AI status text, and the Quests dashboard reload loop.",
     "changes": [
       {
+        "type": "feat",
+        "scope": "analytics",
+        "text": "Send Minecraft metrics to multiple monitors",
+        "desc": "Minecraft server admins can send each metrics snapshot to multiple configured monitors, reload the plugin config without restarting, and check per-destination delivery status without exposing API keys.",
+        "timestamp": "2026-12-02T06:24:17Z"
+      },
+      {
+        "type": "feat",
+        "scope": "ai",
+        "text": "Add editable model-weighted AI credits",
+        "desc": "Platform admins can configure separate General AI and Docs Assistant credit budgets, token rates, cached input discounts, provider prices, and fallback caps. Credit enforcement stays off until rollout checks are complete.",
+        "timestamp": "2026-12-02T06:18:00Z"
+      },
+      {
         "type": "fix",
         "scope": "dashboard",
         "text": "Improve workspace dropdowns, account menu, and mobile theme picker",
