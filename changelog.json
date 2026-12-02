@@ -9,6 +9,20 @@
     "summary": "Fix Ask Chino dashboard links returning 404, accurate Discord AI status text, and the Quests dashboard reload loop.",
     "changes": [
       {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "Shareable public and member-only Game Server Monitor pages",
+        "desc": "Added per-server Public page settings for Game Server Monitor so admins can toggle public access, restrict viewing to Discord server members or anyone with the link, choose which fields, player counts, custom metrics, and charts are visible under /s/:guildOrSlug/monitor, and claim a premium vanity slug with a 7-day active and 30-day reserved grace window.",
+        "timestamp": "2026-12-02T15:13:00Z"
+      },
+      {
+        "type": "fix",
+        "scope": "analytics",
+        "text": "Keep metrics admin commands available to server operators",
+        "desc": "The Fabric 1.21.11 and Sponge integrations now recognize native server operators for metrics status and reload commands. Replies remain private, and players without operator access are denied.",
+        "timestamp": "2026-12-02T13:44:15Z"
+      },
+      {
         "type": "change",
         "scope": "ai",
         "text": "Switch all personal, guest, and server AI limits to always-on credits",
@@ -117,6 +131,13 @@
     "released_at": "2026-12-01",
     "summary": "Voice recordings, Game Server Monitor, auto-renewing Premium with sponsorships, multi-page Forms, upgraded Canvas Studio, Visual AutoMod, Ban Appeals, Snapshots & Anti-Nuke, Social Alerts, AI web search, and visual workflows.",
     "changes": [
+      {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "Shareable public and member-only Game Server Monitor pages",
+        "desc": "Added per-server Public page settings for Game Server Monitor so admins can toggle public access, restrict viewing to Discord server members or anyone with the link, choose which fields, player counts, custom metrics, and charts are visible under /s/:guildOrSlug/monitor, and claim a premium vanity slug with a 7-day active and 30-day reserved grace window.",
+        "timestamp": "2026-12-02T15:13:00Z"
+      },
       {
         "type": "fix",
         "scope": "dashboard",
