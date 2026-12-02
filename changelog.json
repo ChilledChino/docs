@@ -10,6 +10,13 @@
     "changes": [
       {
         "type": "fix",
+        "scope": "dashboard",
+        "text": "Fix server member dropdowns and add live search",
+        "desc": "Member pickers now show an initial sample of 10 server members and search Discord by username, display name, or user ID when you type.",
+        "timestamp": "2026-12-02T09:53:00Z"
+      },
+      {
+        "type": "fix",
         "scope": "ai",
         "text": "Separate personal credit balances from server request allowances",
         "desc": "Personal usage shows General AI and Docs Assistant credits. Server usage shows background AI requests and, for people with Forms access, Form Studio requests.",
