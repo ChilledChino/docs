@@ -12,7 +12,7 @@
         "type": "feat",
         "scope": "dashboard",
         "text": "Publish a homepage for your Discord server",
-        "desc": "Share your server’s banner, description, Discord invite, and public game monitors from one link. Enable the page in Overview & Access and choose whether search engines can discover it.",
+        "desc": "Share your server’s banner, description, Discord invite, and public game monitors from one link. Enable the page from General under Overview & Access, alongside the vanity slug settings. You can also choose whether search engines can discover it.",
         "timestamp": "2026-12-02T16:49:54Z"
       },
       {
