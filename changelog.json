@@ -1,5 +1,37 @@
 [
   {
+    "version": "4.2.1",
+    "major": 4,
+    "minor": 2,
+    "patch": 1,
+    "prerelease": null,
+    "released_at": "2026-12-02",
+    "summary": "Fix Ask Chino dashboard links returning 404, accurate Discord AI status text, and the Quests dashboard reload loop.",
+    "changes": [
+      {
+        "type": "fix",
+        "scope": "ai",
+        "text": "Show accurate AI status text in Discord replies",
+        "desc": "Chino now shows what it is actually doing while working in Discord (such as searching the web, checking reminders, or reading docs) and clears the status once finished.",
+        "timestamp": "2026-12-02T05:15:00Z"
+      },
+      {
+        "type": "fix",
+        "scope": "dashboard",
+        "text": "Fix infinite reload loop on the Quests page",
+        "desc": "Opening a server's Quests settings page no longer flickers between loading and loaded or triggers rate limits.",
+        "timestamp": "2026-12-02T05:10:00Z"
+      },
+      {
+        "type": "fix",
+        "scope": "ai",
+        "text": "Fix Ask Chino dashboard links returning 404",
+        "desc": "Ask Chino now links directly to the current dashboard and personal workspace pages instead of retired /v2 paths, and keeps its page list in sync with site updates.",
+        "timestamp": "2026-12-02T04:59:00Z"
+      }
+    ]
+  },
+  {
     "version": "4.2.0",
     "major": 4,
     "minor": 2,
@@ -8,6 +40,13 @@
     "released_at": "2026-12-01",
     "summary": "Voice recordings, Game Server Monitor, auto-renewing Premium with sponsorships, multi-page Forms, upgraded Canvas Studio, Visual AutoMod, Ban Appeals, Snapshots & Anti-Nuke, Social Alerts, AI web search, and visual workflows.",
     "changes": [
+      {
+        "type": "fix",
+        "scope": "dashboard",
+        "text": "Fix saving Canvas banners in onboarding",
+        "desc": "Welcome and farewell settings now save with a Canvas banner selected without asking for a separate image URL.",
+        "timestamp": "2026-11-30T17:46:29Z"
+      },
       {
         "type": "fix",
         "scope": "bot",
