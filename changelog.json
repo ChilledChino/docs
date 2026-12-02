@@ -9,6 +9,13 @@
     "summary": "Fix Ask Chino dashboard links returning 404, accurate Discord AI status text, and the Quests dashboard reload loop.",
     "changes": [
       {
+        "type": "feat",
+        "scope": "ai",
+        "text": "Support per-model first-token timeouts",
+        "desc": "Slower thinking models can now have their own first-token wait time before failover triggers, keeping fast models responsive without interrupting deeper reasoning.",
+        "timestamp": "2026-12-02T05:42:00Z"
+      },
+      {
         "type": "fix",
         "scope": "ai",
         "text": "Show accurate AI status text in Discord replies",
