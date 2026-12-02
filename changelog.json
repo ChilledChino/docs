@@ -11,6 +11,13 @@
       {
         "type": "fix",
         "scope": "ai",
+        "text": "Show separate General AI and Docs Assistant credit limits",
+        "desc": "Usage shows available credits and reset times for both windows. Pricing and settings explain which features spend credits and which have server request allowances.",
+        "timestamp": "2026-12-02T09:34:18Z"
+      },
+      {
+        "type": "fix",
+        "scope": "ai",
         "text": "Harden AI credit refunds and balance formatting",
         "desc": "Failed AI retries and timed-out attempts now refund holds before failover, and remaining credit balances format cleanly in the chat composer.",
         "timestamp": "2026-12-02T07:40:00Z"
