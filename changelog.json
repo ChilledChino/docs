@@ -11,6 +11,13 @@
       {
         "type": "fix",
         "scope": "ai",
+        "text": "Separate personal credit balances from server request allowances",
+        "desc": "Personal usage shows General AI and Docs Assistant credits. Server usage shows background AI requests and, for people with Forms access, Form Studio requests.",
+        "timestamp": "2026-12-02T09:50:26Z"
+      },
+      {
+        "type": "fix",
+        "scope": "ai",
         "text": "Show separate General AI and Docs Assistant credit limits",
         "desc": "Usage shows available credits and reset times for both windows. Pricing and settings explain which features spend credits and which have server request allowances.",
         "timestamp": "2026-12-02T09:34:18Z"
