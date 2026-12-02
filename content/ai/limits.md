@@ -6,9 +6,9 @@ For all current numbers, tiers, and thresholds, see [Pricing and Limits](/docs/r
 
 ## Plan Allowances
 
-- **Per-Person Limits:** Your plan sets concurrent runs, requests per minute, max steps, max tool calls, and max answer length. When credit enforcement is enabled, signed-in General AI and Docs Assistant each use their own short and weekly credit windows. The windows default to five hours and seven days and start on the first charged call after the previous window expires. Each model call charges uncached input, cached input at its configured discount or rate, and output tokens. Tool rounds, retries, and fallback calls are charged separately. Until enforcement is enabled, existing signed-in request limits remain in effect.
-- **Credit Rates:** The launch defaults are provisional: 100 credits per million uncached input tokens, 10 per million cached input tokens (a 90% discount), and 300 per million output tokens. Model rates and each plan's General AI and Docs budgets can be changed by a platform admin. The pricing page reads the current plan values from the bot.
-- **Per-Server Allowances:** Background server AI (AI music autoplay, scheduled analytics summaries) draws from the **server's** background request allowance. Interactive **Form Helper** uses its own per-server daily request allowance, on the UTC day. Neither consumes a member's personal credit balance.
+- **Per-Person Limits:** All AI usage is metered by token-weighted credits. Your plan sets concurrent runs, requests per minute, max steps, max tool calls, max answer length, and separate 5-hour and 7-day credit windows for **General AI** (chat, message actions, drafts, setup, and member-initiated Knowledge Q&A) and **Docs Assistant**. Each model call charges uncached input, cached input at its configured discount or rate, and output tokens. Failed turns and retries are automatically refunded.
+- **Credit Rates:** The launch defaults are provisional: 100 credits per million uncached input tokens, 10 per million cached input tokens (a 90% discount), and 300 per million output tokens. Model rates and each plan's General AI, Docs, and server credit budgets can be changed by a platform admin. The pricing page reads the current plan values from the bot.
+- **Per-Server Credit Buckets:** Each server has three separate 5-hour and daily credit buckets: **General Usage** (Form Studio), **AI Support Usage** (Support Desk ticket replies, with admin-configurable per-member allowances), and **Background AI Usage** (music autoplay and analytics digests/reports). Member-initiated Knowledge Q&A stays on the member's own General AI credits.
 - **One Request Per Chat & Auto-Refund:** A chat runs one request at a time. Requests failing through no fault of yours are automatically refunded.
 
 ## Misuse Pauses
@@ -17,8 +17,8 @@ Chino refuses harmful, illegal, harassing, private-data, or rule-override reques
 
 ## Guest Caps & Docs Assistant Quota
 
-- **Guests:** Daily caps apply per session, per visitor address hash, per server, and globally (see [Pricing and Limits](/docs/reference/pricing#guests-not-signed-in)).
-- **Docs Assistant (`/docs`):** Has separate usage from General AI. Signed-in users use the Docs credit pool when credit enforcement is enabled; guests keep the separate Docs request quota. Documentation questions do not use General AI credits.
+- **Guests:** Guest chat and guest Docs Assistant use separate session, IP, and global credit budgets sized to roughly 3 to 5 typical turns (see [Pricing and Limits](/docs/reference/pricing#guests-not-signed-in)).
+- **Docs Assistant (`/docs`):** Has separate usage from General AI. Signed-in users use the Docs credit pool; guests use the guest Docs credit pool. Documentation questions do not use General AI credits.
 
 ## AI Studio (`/me/studio`)
 

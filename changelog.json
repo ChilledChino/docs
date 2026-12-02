@@ -9,6 +9,13 @@
     "summary": "Fix Ask Chino dashboard links returning 404, accurate Discord AI status text, and the Quests dashboard reload loop.",
     "changes": [
       {
+        "type": "change",
+        "scope": "ai",
+        "text": "Switch all personal, guest, and server AI limits to always-on credits",
+        "desc": "Replaced request-per-window limits with token-weighted credits, added three 5-hour and daily server credit buckets (General Usage, AI Support Usage, Background AI Usage), added model cost multipliers and per-reply credit totals, and opened Settings from the sidebar menu.",
+        "timestamp": "2026-12-02T11:30:00Z"
+      },
+      {
         "type": "fix",
         "scope": "dashboard",
         "text": "Keep the Premium introduction below the navigation",
