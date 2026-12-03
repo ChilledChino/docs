@@ -9,6 +9,13 @@
     "summary": "Fix Ask Eiryn dashboard links returning 404, accurate Discord AI status text, and the Quests dashboard reload loop.",
     "changes": [
       {
+        "type": "fix",
+        "scope": "ai",
+        "text": "Open server AI usage from the dashboard",
+        "desc": "Ask how to see AI usage from a server settings page to open the Usage tab for that server.",
+        "timestamp": "2026-12-03T15:41:39Z"
+      },
+      {
         "type": "feat",
         "scope": "ai",
         "text": "Ask Eiryn can open dashboard tabs",
