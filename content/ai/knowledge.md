@@ -1,11 +1,11 @@
 # Server Knowledge & /ask-server
 
-Server Knowledge lets admins index approved content so Chino answers member (or public) questions strictly from your sources with citations, and says it is not sure when evidence is weak.
+Server Knowledge lets admins index approved content so Eiryn answers member (or public) questions strictly from your sources with citations, and says it is not sure when evidence is weak.
 
 ## How Search Works
 
 - **Always Grounded:** Every Server Knowledge question runs a search first before answering, matching both passage content and source titles (for example, a channel named `rules` answers *"what are the rules?"* even if its messages never repeat the word).
-- **Small Knowledge Bases:** If no word matches and your server's visible knowledge base is small (at most **6 passages** and **6,000 characters**), Chino reviews it in full to judge relevance. Larger knowledge bases are never dumped in full.
+- **Small Knowledge Bases:** If no word matches and your server's visible knowledge base is small (at most **6 passages** and **6,000 characters**), Eiryn reviews it in full to judge relevance. Larger knowledge bases are never dumped in full.
 - **1-Hop Linked Memory Retrieval:** When a matching [Memory](#support-desk-memories--second-brain-graph) links to related memories, those directly linked entries are pulled in automatically so multi-part policies stay complete.
 
 ## Supported Sources

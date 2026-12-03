@@ -13,14 +13,14 @@ Every live feature in Aserith. Highlights: [Top Features](/docs/top-features) ·
 | [**AI Server Setup**](/docs/ai/overview) | Inspects server state and proposes channel/role change plans for approval | [`/setup`](/docs/reference/commands), `/dashboard/<id>/chat` |
 | [**AI Automation & Form Drafting**](/docs/server/engagement/automation) | Drafts workflow rules and multi-page forms/Decor themes from plain English for admin review | [`/automate`](/docs/reference/commands) (`draft`), `/dashboard/<id>/automation`, `forms` |
 | [**Guest Chat & Public Knowledge Links**](/docs/ai/access-guests) | Random, rotatable `/chat/<slug>` links protected by Turnstile for public Server Knowledge Q&A | `/chat`, `/chat/<slug>`, `/dashboard/<id>/ai-access` |
-| [**Interactive Docs Assistant**](/docs/ai/overview) | Built-in `/docs` helper (Ask Chino) that reads docs, navigates to accessible settings, and highlights UI controls | `/docs` |
+| [**Interactive Docs Assistant**](/docs/ai/overview) | Built-in `/docs` helper (Ask Eiryn) that reads docs, navigates to accessible settings, and highlights UI controls | `/docs` |
 
 ## 2. Support Desk
 
 | Feature | What it does | How to access |
 |---|---|---|
 | [**Multi-Desk Ticket Panels**](/docs/server/support/desks) | Publish button or select-menu panels that open private support threads with custom types, greetings, and notification overrides | [`/configure`](/docs/reference/commands) (`support`), `/dashboard/<id>/support/desks` |
-| [**AI Triage, Escalation & Live Queue**](/docs/server/support/triage) | Chino triages from Server Knowledge and Memories, escalates automatically when needed, streams live transcripts, and auto-closes/purges on schedule | Private ticket threads, `/dashboard/<id>/support/queue`, `settings` |
+| [**AI Triage, Escalation & Live Queue**](/docs/server/support/triage) | Eiryn triages from Server Knowledge and Memories, escalates automatically when needed, streams live transcripts, and auto-closes/purges on schedule | Private ticket threads, `/dashboard/<id>/support/queue`, `settings` |
 | [**Ticket-to-Memory Promotion**](/docs/server/support/triage) | One-click Discord and web promotion of resolved tickets into anonymized, reviewed Memories | Closed tickets, `/dashboard/<id>/support/queue`, `/dashboard/<id>/knowledge` |
 
 ## 3. Moderation, AutoMod & Server Safety
@@ -81,7 +81,7 @@ Every live feature in Aserith. Highlights: [Top Features](/docs/top-features) ·
 
 | Feature | What it does | How to access |
 |---|---|---|
-| [**Right-Click AI Actions**](/docs/personal/context-actions) | Ephemeral Ask Chino, Explain, Summarize, and Translate on any message across any server, DM, or group DM | Right-click *Apps* |
+| [**Right-Click AI Actions**](/docs/personal/context-actions) | Ephemeral Ask Eiryn, Explain, Summarize, and Translate on any message across any server, DM, or group DM | Right-click *Apps* |
 | [**Natural-Language & Link-Only Reminders**](/docs/personal/reminders) | One-off and DST-aware recurring DM reminders from Discord, web, AI chat, or link-only right-click capture | [`/remind`](/docs/reference/commands), Right-click *Remind me*, `/me/reminders` |
 | [**Account, Languages, Character Modes & Workspace**](/docs/personal/account) | Dynamic languages (`en-US`, `ja-JP`, `id-ID`, or follow Discord), bot character modes (`Normal`, `Maid`), `/me/canvas`, `/explore`, starry theme, session manager, and AI Studio logs | [`/account`](/docs/reference/commands), `/me`, `/me/settings`, `/me/security`, `/me/studio`, `/me/canvas`, `/explore` |
 | [**Utilities, Lookups & Fun**](/docs/personal/utilities) | Urban Dictionary, IP lookup, movie search, translation, anime/animal/booru images, `/server` inspector, `/user info`, and `/info` | [`/define`](/docs/reference/commands), [`/ip`](/docs/reference/commands), [`/movie`](/docs/reference/commands), [`/translate`](/docs/reference/commands), [`/anime`](/docs/reference/commands), [`/animal`](/docs/reference/commands), [`/booru`](/docs/reference/commands), [`/server`](/docs/reference/commands), [`/user info`](/docs/reference/commands) |

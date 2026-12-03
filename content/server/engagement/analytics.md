@@ -12,6 +12,6 @@ Track server activity, member retention, and scheduled digests in [`/configure`]
 
 Configure delivery channel, cadence (daily or weekly), schedule, and IANA timezone in **Analytics → Settings** (`/dashboard/<id>/analytics-settings`), or generate a report on demand with [`/analytics`](/docs/reference/commands).
 
-- **AI Conversation Summary (Off by Default):** Optionally summarizes recent activity in your chosen channels into one short line per channel (plus up to 2 links to the most-reacted messages). This channel list is separate from the channels Chino reads in AI chat.
+- **AI Conversation Summary (Off by Default):** Optionally summarizes recent activity in your chosen channels into one short line per channel (plus up to 2 links to the most-reacted messages). This channel list is separate from the channels Eiryn reads in AI chat.
 - **Strict Privacy:** Messages are read in memory without author names, links, or mentions (skipping bots, webhooks, and private threads), summarized as untrusted data, and immediately discarded. Channels whose audience differs from the report channel are skipped before reading.
 - **Server Background Allowance:** Summarization uses the server's background AI allowance, never a member's quota, and failed calls are refunded. Plan limits in [Pricing and Limits](/docs/reference/pricing) set how many channels and messages per channel are summarized. Scheduled runs include a small fixed per-server offset so reports deliver reliably without spikes.

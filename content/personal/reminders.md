@@ -7,7 +7,7 @@ Create one-off or recurring reminders delivered by Discord DM, from any server, 
 - **In Discord ([`/remind`](/docs/reference/commands)):** Open the `create` tab with natural-language timing (`when` + `what` up to **1,500 characters**), your timezone, and an optional repeat rule.
 - **Right-Click Message Action:** Right-click any message → **Apps → Remind me about this**, then enter when and an optional timezone. **Link-only:** Aserith stores only the message jump link, never the message text.
 - **On the Web (`/me/reminders`):** Natural-language time input with a live parsed-time preview and recurrence presets (`1d`, `1w`, or custom `h`/`d`/`w` intervals).
-- **Through Chino Chat:** Ask Chino in personal or server chat to list, create, snooze, or cancel your reminders directly.
+- **Through Eiryn Chat:** Ask Eiryn in personal or server chat to list, create, snooze, or cancel your reminders directly.
 
 ## Managing, Snoozing & DST
 

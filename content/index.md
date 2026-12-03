@@ -1,6 +1,6 @@
 # Aserith
 
-Aserith (formerly ChilledChino) is a Discord bot and web workspace with **Chino** as its AI character.
+Aserith (formerly ChilledChino) is a Discord bot and web workspace with **Eiryn** as its AI character.
 
 ## Start Here
 

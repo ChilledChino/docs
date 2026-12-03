@@ -6,8 +6,15 @@
     "patch": 1,
     "prerelease": null,
     "released_at": "2026-12-02",
-    "summary": "Fix Ask Chino dashboard links returning 404, accurate Discord AI status text, and the Quests dashboard reload loop.",
+    "summary": "Fix Ask Eiryn dashboard links returning 404, accurate Discord AI status text, and the Quests dashboard reload loop.",
     "changes": [
+      {
+        "type": "change",
+        "scope": "ai",
+        "text": "Meet Eiryn, the AI character",
+        "desc": "The AI character is now Eiryn in conversations, the dashboard, and the Ask Eiryn Discord action. Your custom character settings still apply.",
+        "timestamp": "2026-12-03T10:34:55Z"
+      },
       {
         "type": "fix",
         "scope": "dashboard",
@@ -18,8 +25,8 @@
       {
         "type": "feat",
         "scope": "ai",
-        "text": "Chino replies in natural chunks in Discord DMs",
-        "desc": "When you type directly to Chino in a DM, a longer answer can arrive as several short messages in Chino's voice or your selected character's voice. Long prose can split at sentence boundaries even when the answer has no breaks. While Chino looks things up, Discord shows the typing indicator until the answer is ready.",
+        "text": "Eiryn replies in natural chunks in Discord DMs",
+        "desc": "When you type directly to Eiryn in a DM, a longer answer can arrive as several short messages in Eiryn's voice or your selected character's voice. Long prose can split at sentence boundaries even when the answer has no breaks. While Eiryn looks things up, Discord shows the typing indicator until the answer is ready.",
         "timestamp": "2026-12-03T10:00:38Z"
       },
       {
@@ -124,7 +131,7 @@
         "type": "fix",
         "scope": "ai",
         "text": "Show accurate AI status text in Discord replies",
-        "desc": "Chino now shows what it is actually doing while working in Discord (such as searching the web, checking reminders, or reading docs) and clears the status once finished.",
+        "desc": "Eiryn now shows what it is actually doing while working in Discord (such as searching the web, checking reminders, or reading docs) and clears the status once finished.",
         "timestamp": "2026-12-02T05:15:00Z"
       },
       {
@@ -137,8 +144,8 @@
       {
         "type": "fix",
         "scope": "ai",
-        "text": "Fix Ask Chino dashboard links returning 404",
-        "desc": "Ask Chino now links directly to the current dashboard and personal workspace pages instead of retired /v2 paths, and keeps its page list in sync with site updates.",
+        "text": "Fix Ask Eiryn dashboard links returning 404",
+        "desc": "Ask Eiryn now links directly to the current dashboard and personal workspace pages instead of retired /v2 paths, and keeps its page list in sync with site updates.",
         "timestamp": "2026-12-02T04:59:00Z"
       }
     ]
@@ -219,7 +226,7 @@
         "type": "feat",
         "scope": "ai",
         "text": "AI web search & research tools added",
-        "desc": "Chino can search the web, read public URLs, and inspect GitHub repos and YouTube details with per-server and personal tool toggles.",
+        "desc": "Eiryn can search the web, read public URLs, and inspect GitHub repos and YouTube details with per-server and personal tool toggles.",
         "timestamp": "2026-11-28T17:05:07Z"
       },
       {
@@ -254,7 +261,7 @@
         "type": "change",
         "scope": "dashboard",
         "text": "Aserith rebrand, workspace redesign & setup checklist added",
-        "desc": "Rebranded the bot to Aserith (with Chino as the AI character), refreshed the workspace and server checklist, and moved languages and character modes to live packs.",
+        "desc": "Rebranded the bot to Aserith (with Eiryn as the AI character), refreshed the workspace and server checklist, and moved languages and character modes to live packs.",
         "timestamp": "2026-11-26T07:30:00Z"
       },
       {
@@ -317,7 +324,7 @@
         "type": "feat",
         "scope": "ai",
         "text": "Documentation crawler for Server Knowledge added",
-        "desc": "Crawl sitemaps and subpages into clean Markdown so Chino cites exact documentation links.",
+        "desc": "Crawl sitemaps and subpages into clean Markdown so Eiryn cites exact documentation links.",
         "timestamp": "2026-11-20T11:21:00Z"
       },
       {
@@ -331,7 +338,7 @@
         "type": "feat",
         "scope": "ai",
         "text": "Reply context & image support in DMs/mentions added",
-        "desc": "Chino reads Discord message replies and attached images in DMs and @mentions.",
+        "desc": "Eiryn reads Discord message replies and attached images in DMs and @mentions.",
         "timestamp": "2026-11-20T08:50:39Z"
       }
     ]
@@ -356,7 +363,7 @@
         "type": "fix",
         "scope": "bot",
         "text": "User-installed commands fixed for external servers",
-        "desc": "Context commands such as Explain and Ask Chino now work in servers where the bot is not a member.",
+        "desc": "Context commands such as Explain and Ask Eiryn now work in servers where the bot is not a member.",
         "timestamp": "2026-11-17T14:30:00Z"
       },
       {
@@ -506,8 +513,8 @@
       {
         "type": "feat",
         "scope": "bot",
-        "text": "Personal Chino user-installed commands added",
-        "desc": "Use right-click Explain, Ask Chino, Summarize, and Translate in DMs and external servers.",
+        "text": "Personal Eiryn user-installed commands added",
+        "desc": "Use right-click Explain, Ask Eiryn, Summarize, and Translate in DMs and external servers.",
         "timestamp": "2026-11-15T06:00:00Z"
       },
       {

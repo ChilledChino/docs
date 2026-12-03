@@ -1,6 +1,6 @@
 # Privacy & Data Rules
 
-How Aserith processes, stores, and protects data across its infrastructure, Discord bot, web workspace, AI character (**Chino**), and voice recording workers.
+How Aserith processes, stores, and protects data across its infrastructure, Discord bot, web workspace, AI character (**Eiryn**), and voice recording workers.
 
 ## 1. Infrastructure & Security
 
@@ -37,7 +37,7 @@ How Aserith processes, stores, and protects data across its infrastructure, Disc
 
 ## 4. AI Processing & Storage
 
-Prompts are sent to Aserith's configured OpenAI-compatible AI provider (whose own terms apply). Sent: system rules, your message, recent turns of that chat, tool results Chino requested, and allowed images. **Never sent:** tokens, passwords, or other servers' data.
+Prompts are sent to Aserith's configured OpenAI-compatible AI provider (whose own terms apply). Sent: system rules, your message, recent turns of that chat, tool results Eiryn requested, and allowed images. **Never sent:** tokens, passwords, or other servers' data.
 
 | AI Data | Stored? | Retention |
 |---|---|---|
@@ -51,7 +51,7 @@ Prompts are sent to Aserith's configured OpenAI-compatible AI provider (whose ow
 
 ### AI Opt-Out & Admin Controls
 
-- **Personal Opt-Out:** Turn AI off in [`/account`](/docs/reference/commands) (`privacy`) or `/me/settings`. Chino immediately stops running for you (including [`/ask-server`](/docs/reference/commands) and [Support Desk](/docs/server/support/desks) AI), skips your messages/forum posts in AI reading tools and [Server Knowledge](/docs/ai/knowledge), and skips AI drafting when promoting tickets to Memories.
+- **Personal Opt-Out:** Turn AI off in [`/account`](/docs/reference/commands) (`privacy`) or `/me/settings`. Eiryn immediately stops running for you (including [`/ask-server`](/docs/reference/commands) and [Support Desk](/docs/server/support/desks) AI), skips your messages/forum posts in AI reading tools and [Server Knowledge](/docs/ai/knowledge), and skips AI drafting when promoting tickets to Memories.
 - **Admin Controls:** Disable AI, restrict features/channels/tools ([AI Tools](/docs/ai/overview)), toggle images or chat saving, set per-feature access levels, and audit every change.
 
 ## 5. Voice Recordings

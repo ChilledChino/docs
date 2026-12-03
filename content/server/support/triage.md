@@ -4,7 +4,7 @@
 
 | Status | Meaning |
 |---|---|
-| **Active (AI)** | Chino answers inside the private thread using approved [Server Knowledge](/docs/ai/knowledge), reviewed Memories, enabled readable channels/forums, and thread context (never private threads or personal tools) |
+| **Active (AI)** | Eiryn answers inside the private thread using approved [Server Knowledge](/docs/ai/knowledge), reviewed Memories, enabled readable channels/forums, and thread context (never private threads or personal tools) |
 | **Waiting for staff** | Escalated to moderators (member asked for a human in any language, AI lacked enough evidence, or AI was unavailable) |
 | **Staff replied** | A moderator responded from Discord or directly from the web queue |
 | **Closed** | Closed by the member, staff, AI (when resolved), or the inactivity timeout |
@@ -14,7 +14,7 @@
 Support Desk never leaves a member stuck without help:
 
 - If server AI is off, the member opted out of AI, access is denied, or AI quota is exhausted, the ticket switches straight to **Waiting for staff**, notifies the member, and pings your configured staff channel.
-- During active AI triage, Chino can call `escalate_to_moderator` whenever human help is requested or knowledge is insufficient, or `close_ticket` once the issue is resolved.
+- During active AI triage, Eiryn can call `escalate_to_moderator` whenever human help is requested or knowledge is insufficient, or `close_ticket` once the issue is resolved.
 
 ## Turning Resolved Tickets into Memories
 

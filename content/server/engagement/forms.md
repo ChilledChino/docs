@@ -20,5 +20,5 @@ Build multi-page surveys, RSVPs, anonymous member feedback, public links, and st
 - **Supported Field Types (20):** `short`, `paragraph`, `single_choice`, `multi_choice`, `scale`, `rating`, `number`, `yes_no`, `date`, `time`, `color`, `url`, `email`, `section`, plus Discord-member-only pickers (`user`, `users`, `channel`, `channels`, `role`, `roles`).
 - **Conditional Branching (`showIf`):** Show questions or pages conditionally (`equals`, `not_equals`, `contains`, `gt`, `lt`).
 - **Decor Studio:** Customize accent colors, glass/gradient/solid backgrounds, banner presets or HTTPS images, typography, radii, layout width, and Discord panel color.
-- **AI Form Helper:** Prompt Chino or click **"Decor my form"** inside the builder (admins only, uses the server's Form AI allowance in [Pricing and Limits](/docs/reference/pricing)). Always previews drafts before saving.
+- **AI Form Helper:** Prompt Eiryn or click **"Decor my form"** inside the builder (admins only, uses the server's Form AI allowance in [Pricing and Limits](/docs/reference/pricing)). Always previews drafts before saving.
 - **Responses & Triggers:** Inspect answer summaries, export formula-safe CSV/JSON, and trigger `form_submitted`, `form_accepted`, and `form_denied` in [Server Automation](/docs/server/engagement/automation).

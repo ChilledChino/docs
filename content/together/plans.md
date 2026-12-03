@@ -4,7 +4,7 @@
 
 ## Creating, Templates & Invites
 
-Use [`/together`](/docs/reference/commands) (`create`, `join`, `plans`), `/together` on the web, or ask Chino in personal/server chat:
+Use [`/together`](/docs/reference/commands) (`create`, `join`, `plans`), `/together` on the web, or ask Eiryn in personal/server chat:
 
 - **Plan Kinds:** `game`, `study`, or `watch` (title up to **80 characters**).
 - **Reusable Templates:** Start from built-in templates or save your own custom templates (kind, title, description, optional default music query) to launch recurring group nights quickly.

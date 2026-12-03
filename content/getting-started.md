@@ -18,17 +18,17 @@ Every server feature works from **Discord panels** or the **web workspace** (`/d
 
 ## 3. Turn On AI (Optional)
 
-Server AI starts **off** until an admin enables it. While off, Chino does not read the server or answer mentions (mentions receive one short notice per 30 minutes), and [`/ask`](/docs/reference/commands) runs as a private personal chat.
+Server AI starts **off** until an admin enables it. While off, Eiryn does not read the server or answer mentions (mentions receive one short notice per 30 minutes), and [`/ask`](/docs/reference/commands) runs as a private personal chat.
 
 1. Open **Dashboard → AI Settings** (`/dashboard/<id>/ai`) and enable AI.
 2. Pick which features are on ([AI Chat & Modes](/docs/ai/overview)).
 3. In **AI Tools** (`/dashboard/<id>/ai-tools`), toggle optional tool categories like web search, GitHub, YouTube, or activity stats.
-4. In **Chat & Catch Up** (`/dashboard/<id>/ai-chats`), select channels Chino may read.
+4. In **Chat & Catch Up** (`/dashboard/<id>/ai-chats`), select channels Eiryn may read.
 5. In **AI Access & Links** (`/dashboard/<id>/ai-access`), set who can use each feature.
 
 ## 4. Need Help?
 
-- Use **Ask Chino** on `/docs` to search docs or jump directly to dashboard settings.
+- Use **Ask Eiryn** on `/docs` to search docs or jump directly to dashboard settings.
 - Submit bug reports or feature requests via [`/report`](/docs/reference/commands) or `/feedback` (see [Tickets](/docs/support/tickets)).
 
 Quick recipes by task: [I want to...](/docs/goals).

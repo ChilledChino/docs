@@ -36,11 +36,11 @@
       "segment": "chat",
       "requiresSignIn": true,
       "requiresManageServer": false,
-      "summary": "Chat with Chino inside a specific server using that server's enabled AI features and channels.",
+      "summary": "Chat with Eiryn inside a specific server using that server's enabled AI features and channels.",
       "keywords": [
         "chat",
         "server chat",
-        "ask chino",
+        "ask eiryn",
         "conversation",
         "talk",
         "catchup",
@@ -813,7 +813,7 @@
       "segment": "ai",
       "requiresSignIn": true,
       "requiresManageServer": true,
-      "summary": "The master controls for AI in a server: turn AI on or off, choose which AI features the server allows, allow image inputs, choose what usage is recorded, and give Chino a server character. Who can use each feature, Catch Up, saved chats and the channels the AI may read (Server Chats), and usage and limits (Usage & Limits) have their own pages.",
+      "summary": "The master controls for AI in a server: turn AI on or off, choose which AI features the server allows, allow image inputs, choose what usage is recorded, and give Eiryn a server character. Who can use each feature, Catch Up, saved chats and the channels the AI may read (Server Chats), and usage and limits (Usage & Limits) have their own pages.",
       "keywords": [
         "ai",
         "turn on ai",
@@ -946,7 +946,7 @@
       "segment": "knowledge",
       "requiresSignIn": true,
       "requiresManageServer": true,
-      "summary": "Manage approved guides, FAQ entries, synced forum sources, and pinned facts that Chino treats as official server knowledge.",
+      "summary": "Manage approved guides, FAQ entries, synced forum sources, and pinned facts that Eiryn treats as official server knowledge.",
       "keywords": [
         "knowledge",
         "knowledge base",
@@ -996,18 +996,18 @@
     },
     {
       "key": "workspace.chat",
-      "title": "Personal Ask Chino",
+      "title": "Personal Ask Eiryn",
       "section": "personal",
       "route": "/chat",
       "staticPath": "/chat",
       "requiresSignIn": true,
       "requiresManageServer": false,
-      "summary": "Chat directly with Personal Chino without selecting a specific server.",
+      "summary": "Chat directly with Personal Eiryn without selecting a specific server.",
       "keywords": [
         "personal chat",
         "chat",
         "dm chat",
-        "personal chino"
+        "personal eiryn"
       ]
     },
     {
@@ -1018,7 +1018,7 @@
       "staticPath": "/me",
       "requiresSignIn": true,
       "requiresManageServer": false,
-      "summary": "Your Personal Chino overview linking reminders, Studio personas, and personal settings.",
+      "summary": "Your Personal Eiryn overview linking reminders, Studio personas, and personal settings.",
       "keywords": [
         "me",
         "personal space",
@@ -1052,7 +1052,7 @@
       "staticPath": "/me/studio",
       "requiresSignIn": true,
       "requiresManageServer": false,
-      "summary": "Customize Personal Chino personas, tone, and reusable prompt templates.",
+      "summary": "Customize Personal Eiryn personas, tone, and reusable prompt templates.",
       "keywords": [
         "studio",
         "persona",
@@ -1070,7 +1070,7 @@
       "staticPath": "/me/settings",
       "requiresSignIn": true,
       "requiresManageServer": false,
-      "summary": "Manage Personal Chino preferences, chat history saving consent, and defaults.",
+      "summary": "Manage Personal Eiryn preferences, chat history saving consent, and defaults.",
       "keywords": [
         "personal settings",
         "me settings",
@@ -1108,7 +1108,7 @@
       "summary": "Coordinate group plans with availability polls, ranked choice voting, RSVP, and voice handoff.",
       "keywords": [
         "together",
-        "chino together",
+        "aserith together",
         "aserith together",
         "group plans",
         "availability",
@@ -1353,7 +1353,7 @@
       "staticPath": "/privacy-summary",
       "requiresSignIn": false,
       "requiresManageServer": false,
-      "summary": "Plain-language summary of what Chino AI reads, stores, and discards.",
+      "summary": "Plain-language summary of what Eiryn AI reads, stores, and discards.",
       "keywords": [
         "privacy",
         "privacy summary",

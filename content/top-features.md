@@ -26,7 +26,7 @@ Guide: [AI Chat & Modes](/docs/ai/overview) · [Server Knowledge](/docs/ai/knowl
 ## 2. AI Support Desk
 
 - **Private Ticket Threads:** Multi-desk button/select panels open private threads with per-type greetings, AI instructions, and notification overrides.
-- **Fail-Closed Staff Handoff:** Chino triages using Server Knowledge and Memories, and switches to **Waiting for staff** whenever human help is requested or AI is unavailable.
+- **Fail-Closed Staff Handoff:** Eiryn triages using Server Knowledge and Memories, and switches to **Waiting for staff** whenever human help is requested or AI is unavailable.
 - **Live Queue & Ticket Memories:** Reply to threads from `/dashboard/<id>/support/queue` and promote resolved tickets into anonymized Memories in one click.
 
 Guide: [Support Desks](/docs/server/support/desks) · [AI Triage & Queue](/docs/server/support/triage)

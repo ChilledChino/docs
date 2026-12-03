@@ -23,7 +23,7 @@ The builder filters options to match the chosen trigger: replies require an in-c
 ## Visual Builder, AI Drafting & Simulation
 
 - **Desktop Canvas & Mobile Editor:** Build rules on a draggable node canvas or keyboard-accessible step editor, start from templates, and recover cleanly from concurrent edit conflicts.
-- **AI Rule Drafting:** Describe a rule in [`/automate`](/docs/reference/commands) (`draft`) or `/dashboard/<id>/chat` (`Automation` mode). Chino outputs a validated preview card (**Create turned off**, **Create and turn on**, or **Discard**).
+- **AI Rule Drafting:** Describe a rule in [`/automate`](/docs/reference/commands) (`draft`) or `/dashboard/<id>/chat` (`Automation` mode). Eiryn outputs a validated preview card (**Create turned off**, **Create and turn on**, or **Discard**).
 - **Simulator & Revisions:** Test rules against sample events without touching Discord, and inspect up to **50** revision diffs per rule.
 
 ## Limits & Rate Caps
