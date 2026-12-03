@@ -1,6 +1,6 @@
 # Usage Limits & Fair Use
 
-View live usage meters (percent used, remaining allowance, and reset time; highlighted amber at 85% and red at 100%) in **Chat Settings → Usage** and **Dashboard → Usage & Limits** (`/dashboard/<id>/ai-usage`).
+Open your server’s dashboard and choose **AI Settings → Usage** to see server AI usage meters, remaining allowance, reset times, and recent requests. You can also view usage in **Chat Settings → Usage**.
 
 For all current numbers, tiers, and thresholds, see [Pricing and Limits](/docs/reference/pricing).
 

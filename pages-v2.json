@@ -1,0 +1,2167 @@
+{
+  "version": 2,
+  "pages": [
+    {
+      "key": "server.overview",
+      "title": "Server Overview",
+      "section": "server",
+      "route": "/dashboard/<server-id>",
+      "serverTarget": "general",
+      "segment": "",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "General settings: how Aserith appears in the server (nickname), its language and timezone, the plan, and the members and activity charts. (Who can open the dashboard is set under Permissions.)",
+      "keywords": [
+        "general",
+        "overview",
+        "server settings",
+        "server home",
+        "setup",
+        "manage",
+        "configure",
+        "dashboard",
+        "nickname",
+        "timezone",
+        "language",
+        "activity chart",
+        "members chart"
+      ]
+    },
+    {
+      "key": "server.chat",
+      "title": "Server Chat",
+      "section": "server",
+      "route": "/dashboard/<server-id>/chat",
+      "serverTarget": "chat",
+      "segment": "chat",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "summary": "Chat with Eiryn inside a specific server using that server's enabled AI features and channels.",
+      "keywords": [
+        "chat",
+        "server chat",
+        "ask eiryn",
+        "conversation",
+        "talk",
+        "catchup",
+        "q&a"
+      ]
+    },
+    {
+      "key": "server.insights",
+      "title": "Plan & Backup",
+      "section": "server",
+      "route": "/dashboard/<server-id>/insights",
+      "serverTarget": "insights",
+      "segment": "insights",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "The server's premium plan, and exporting or importing the server's settings to copy them to another server. It has no analytics.",
+      "keywords": [
+        "insights",
+        "premium plan",
+        "plan",
+        "export settings",
+        "import settings",
+        "backup",
+        "share settings",
+        "copy settings"
+      ]
+    },
+    {
+      "key": "server.analytics",
+      "title": "Analytics",
+      "section": "server",
+      "route": "/dashboard/<server-id>/analytics",
+      "serverTarget": "analytics",
+      "segment": "analytics",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Charts and numbers for 7, 30 or 90 days: members, who is online, messages and reactions. It shows nothing until analytics collection is turned on in Analytics Settings.",
+      "keywords": [
+        "analytics",
+        "stats",
+        "statistics",
+        "metrics",
+        "activity",
+        "charts",
+        "graphs",
+        "members chart",
+        "messages chart"
+      ]
+    },
+    {
+      "key": "server.analytics-settings",
+      "title": "Analytics Settings",
+      "section": "server",
+      "route": "/dashboard/<server-id>/analytics-settings",
+      "serverTarget": "analytics-settings",
+      "segment": "analytics-settings",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Turn analytics collection on or off, set how many months the numbers are kept, and set up the scheduled analytics report: the channel, how often, the day, hour and time zone, an optional AI summary of the numbers, and an optional summary of what members talked about in chosen channels (separate from the channels the AI may read).",
+      "keywords": [
+        "analytics-settings",
+        "analytics settings",
+        "enable analytics",
+        "turn on analytics",
+        "retention",
+        "report",
+        "scheduled report",
+        "analytics report",
+        "weekly report",
+        "digest",
+        "community digest"
+      ]
+    },
+    {
+      "key": "server.permissions",
+      "title": "Permissions & Access",
+      "section": "server",
+      "route": "/dashboard/<server-id>/permissions",
+      "serverTarget": "permissions",
+      "segment": "permissions",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Who can open the dashboard and what they can use. Give a role, or one person, access to individual dashboard modules; a manager can preview the dashboard as a role or person with View as.",
+      "keywords": [
+        "permissions",
+        "rbac",
+        "access",
+        "admin roles",
+        "dashboard access",
+        "who can open the dashboard",
+        "give access",
+        "grant access",
+        "staff",
+        "helper",
+        "module access",
+        "role grants"
+      ]
+    },
+    {
+      "key": "server.moderation",
+      "title": "Moderation",
+      "section": "server",
+      "route": "/dashboard/<server-id>/moderation",
+      "serverTarget": "moderation",
+      "segment": "moderation",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure server moderation settings, ban/kick/timeout defaults, and staff tools.",
+      "keywords": [
+        "moderation",
+        "mod",
+        "ban",
+        "kick",
+        "timeout",
+        "mute",
+        "purge",
+        "staff"
+      ]
+    },
+    {
+      "key": "server.automod",
+      "title": "AutoMod",
+      "section": "server",
+      "route": "/dashboard/<server-id>/automod",
+      "serverTarget": "automod",
+      "segment": "automod",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure automatic filters for spam, invites, links, bad words, mentions, and raids.",
+      "keywords": [
+        "automod",
+        "auto mod",
+        "filters",
+        "spam",
+        "links",
+        "invites",
+        "raid",
+        "profanity",
+        "bad words"
+      ]
+    },
+    {
+      "key": "server.modlogs",
+      "title": "Mod Logs",
+      "section": "server",
+      "route": "/dashboard/<server-id>/modlogs",
+      "serverTarget": "modlogs",
+      "segment": "modlogs",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Browse the server moderation audit log and configure channels for moderation and server event logs.",
+      "keywords": [
+        "modlogs",
+        "mod logs",
+        "logs",
+        "audit log",
+        "logging channels",
+        "deleted messages"
+      ]
+    },
+    {
+      "key": "server.snapshots",
+      "title": "Snapshots & Anti-nuke",
+      "section": "server",
+      "route": "/dashboard/<server-id>/snapshots",
+      "serverTarget": "snapshots",
+      "segment": "snapshots",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Save server snapshots, restore roles and channels, and configure anti-nuke protection.",
+      "keywords": [
+        "snapshots",
+        "backup",
+        "restore",
+        "anti-nuke",
+        "antinuke",
+        "nuke",
+        "server backup"
+      ]
+    },
+    {
+      "key": "server.warnings",
+      "title": "Warnings",
+      "section": "server",
+      "route": "/dashboard/<server-id>/warnings",
+      "serverTarget": "warnings",
+      "segment": "warnings",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "View member warnings and configure automatic punishments at warning thresholds.",
+      "keywords": [
+        "warnings",
+        "warn",
+        "infractions",
+        "strikes",
+        "punishments"
+      ]
+    },
+    {
+      "key": "server.reports",
+      "title": "Member Reports",
+      "section": "server",
+      "route": "/dashboard/<server-id>/reports",
+      "serverTarget": "reports",
+      "segment": "reports",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Review member-submitted reports and configure the server report queue.",
+      "keywords": [
+        "reports",
+        "report",
+        "mod queue",
+        "review"
+      ]
+    },
+    {
+      "key": "server.appeals",
+      "title": "Ban Appeals",
+      "section": "server",
+      "route": "/dashboard/<server-id>/appeals",
+      "serverTarget": "appeals",
+      "segment": "appeals",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Review ban appeals and set up the appeal form, questions and notification channel.",
+      "keywords": [
+        "appeals",
+        "appeal",
+        "unban",
+        "ban appeal"
+      ]
+    },
+    {
+      "key": "server.support",
+      "title": "Support Desk",
+      "section": "server",
+      "route": "/dashboard/<server-id>/support/queue",
+      "serverTarget": "support",
+      "segment": "support/queue",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "View and manage the Support Desk ticket queue and inbox. For creating or configuring support desks and ticket types, use support-desks.",
+      "keywords": [
+        "support",
+        "ticket queue",
+        "inbox",
+        "tickets",
+        "help desk",
+        "ticket system"
+      ]
+    },
+    {
+      "key": "server.support.desks",
+      "title": "Support Desks & Types",
+      "section": "server",
+      "route": "/dashboard/<server-id>/support/desks",
+      "serverTarget": "support-desks",
+      "segment": "support/desks",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Create and set up support desks, configure ticket types, greeting messages, AI triage, notification overrides, and publish desk panels.",
+      "keywords": [
+        "desks",
+        "create desk",
+        "setup desk",
+        "support desk setup",
+        "ticket types",
+        "publish panel",
+        "support desk"
+      ]
+    },
+    {
+      "key": "server.support.settings",
+      "title": "Support Desk Settings",
+      "section": "server",
+      "route": "/dashboard/<server-id>/support/settings",
+      "serverTarget": "support-settings",
+      "segment": "support/settings",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure server-wide Support Desk defaults, moderator handoff, and notifications.",
+      "keywords": [
+        "support settings",
+        "moderator handoff",
+        "handoff settings",
+        "support defaults"
+      ]
+    },
+    {
+      "key": "server.xp",
+      "title": "XP Rules",
+      "section": "server",
+      "route": "/dashboard/<server-id>/xp",
+      "serverTarget": "xp",
+      "segment": "xp",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure XP rates per message or voice minute, cooldowns, multipliers, and ignored channels or roles.",
+      "keywords": [
+        "xp",
+        "experience",
+        "xp rules",
+        "multipliers",
+        "cooldown",
+        "ignored channels"
+      ]
+    },
+    {
+      "key": "server.onboarding",
+      "title": "Onboarding & Welcome",
+      "section": "server",
+      "route": "/dashboard/<server-id>/onboarding",
+      "serverTarget": "onboarding",
+      "segment": "onboarding",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure join welcome messages, goodbye notifications, and automatic join roles.",
+      "keywords": [
+        "onboarding",
+        "welcome",
+        "goodbye",
+        "autorole",
+        "join role",
+        "greeting"
+      ]
+    },
+    {
+      "key": "server.canvas",
+      "title": "Canvas Templates",
+      "section": "server",
+      "route": "/dashboard/<server-id>/canvas",
+      "serverTarget": "canvas",
+      "segment": "canvas",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Manage server welcome, farewell, rank, and profile card templates. In Canvas Studio, create or edit card layouts and preview the result.",
+      "keywords": [
+        "canvas",
+        "templates",
+        "cards",
+        "rank card",
+        "profile card"
+      ]
+    },
+    {
+      "key": "server.canvas-studio",
+      "title": "Server Canvas Studio",
+      "section": "server",
+      "route": "/dashboard/<server-id>/canvas/studio",
+      "serverTarget": "canvas-studio",
+      "segment": "canvas/studio",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Design and edit server Canvas templates.",
+      "keywords": [
+        "canvas",
+        "studio",
+        "designer"
+      ]
+    },
+    {
+      "key": "server.public-page",
+      "title": "Server Public Page",
+      "section": "server",
+      "route": "/dashboard/<server-id>/public-page",
+      "serverTarget": "public-page",
+      "segment": "public-page",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure your published server homepage, vanity slug, and visibility.",
+      "keywords": [
+        "public page",
+        "homepage",
+        "vanity slug"
+      ]
+    },
+    {
+      "key": "server.public-feature-pages",
+      "title": "Public Feature Pages",
+      "section": "server",
+      "route": "/dashboard/<server-id>/public-page/pages",
+      "serverTarget": "public-feature-pages",
+      "segment": "public-page/pages",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Manage publicly shared leaderboards and game monitors.",
+      "keywords": [
+        "feature pages",
+        "public",
+        "leaderboard",
+        "monitors"
+      ]
+    },
+    {
+      "key": "server.roles",
+      "title": "Reaction & Self-Roles",
+      "section": "server",
+      "route": "/dashboard/<server-id>/roles",
+      "serverTarget": "roles",
+      "segment": "roles",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Create self-assignable role panels using buttons or select menus.",
+      "keywords": [
+        "roles",
+        "self roles",
+        "reaction roles",
+        "role panel",
+        "button roles"
+      ]
+    },
+    {
+      "key": "server.leveling",
+      "title": "Leveling",
+      "section": "server",
+      "route": "/dashboard/<server-id>/leveling",
+      "serverTarget": "leveling",
+      "segment": "leveling",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure server XP and leveling.",
+      "keywords": [
+        "leveling",
+        "levels",
+        "rank",
+        "rank card",
+        "level roles",
+        "leaderboard"
+      ]
+    },
+    {
+      "key": "server.leveling-public-page",
+      "title": "Leveling · Public Page",
+      "section": "server",
+      "route": "/dashboard/<server-id>/leveling?tab=public-page",
+      "serverTarget": "leveling-public-page",
+      "segment": "leveling",
+      "tab": "public-page",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure the public XP leaderboard and who can view it.",
+      "keywords": [
+        "Public Page",
+        "public-page"
+      ]
+    },
+    {
+      "key": "server.auto-response",
+      "title": "Auto-Responses",
+      "section": "server",
+      "route": "/dashboard/<server-id>/auto-response",
+      "serverTarget": "auto-response",
+      "segment": "auto-response",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Set up automatic replies triggered by keywords or patterns in chat.",
+      "keywords": [
+        "auto-response",
+        "auto response",
+        "autoresponder",
+        "triggers",
+        "custom replies",
+        "tags"
+      ]
+    },
+    {
+      "key": "server.engagement",
+      "title": "Engagement Hub",
+      "section": "server",
+      "route": "/dashboard/<server-id>/engagement",
+      "serverTarget": "engagement",
+      "segment": "engagement",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Manage community engagement tools such as starboard and activity highlights.",
+      "keywords": [
+        "engagement",
+        "starboard",
+        "highlights",
+        "social",
+        "interactions"
+      ]
+    },
+    {
+      "key": "server.announcements",
+      "title": "Announcements",
+      "section": "server",
+      "route": "/dashboard/<server-id>/announcements",
+      "serverTarget": "announcements",
+      "segment": "announcements",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Schedule recurring or one-time announcements into Discord channels.",
+      "keywords": [
+        "announcements",
+        "announce",
+        "scheduled messages",
+        "embeds",
+        "broadcast"
+      ]
+    },
+    {
+      "key": "server.socialalerts",
+      "title": "Social Alerts",
+      "section": "server",
+      "route": "/dashboard/<server-id>/socialalerts",
+      "serverTarget": "socialalerts",
+      "segment": "socialalerts",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Post YouTube uploads, Twitch live streams, GitHub events, and Bluesky posts into a Discord channel, with per-event templates and role pings.",
+      "keywords": [
+        "socialalerts",
+        "youtube",
+        "twitch",
+        "bluesky",
+        "github",
+        "stream alerts",
+        "live notifications",
+        "upload notifications"
+      ]
+    },
+    {
+      "key": "server.forms",
+      "title": "Forms",
+      "section": "server",
+      "route": "/dashboard/<server-id>/forms",
+      "serverTarget": "forms",
+      "segment": "forms",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Build multi-page forms, surveys, and staff application forms with decor, branching, and submission review.",
+      "keywords": [
+        "forms",
+        "applications",
+        "staff applications",
+        "surveys",
+        "apply"
+      ]
+    },
+    {
+      "key": "server.counters",
+      "title": "Channel Counters",
+      "section": "server",
+      "route": "/dashboard/<server-id>/counters",
+      "serverTarget": "counters",
+      "segment": "counters",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Display live member, boost, or goal counts in locked voice channel names.",
+      "keywords": [
+        "counters",
+        "stat channels",
+        "member count",
+        "voice counters"
+      ]
+    },
+    {
+      "key": "server.keyword-alerts",
+      "title": "Keyword Alerts",
+      "section": "server",
+      "route": "/dashboard/<server-id>/keyword-alerts",
+      "serverTarget": "keyword-alerts",
+      "segment": "keyword-alerts",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Enable keyword alerts, choose which channels to watch or exclude, and manage blocked terms and watchers.",
+      "keywords": [
+        "keyword",
+        "alerts",
+        "keyword alerts"
+      ]
+    },
+    {
+      "key": "server.economy-admin",
+      "title": "Economy Settings",
+      "section": "server",
+      "route": "/dashboard/<server-id>/economy-admin",
+      "serverTarget": "economy-admin",
+      "segment": "economy-admin",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure server currency name, symbol, daily rewards, and economy payouts.",
+      "keywords": [
+        "economy-admin",
+        "economy admin",
+        "economy settings",
+        "currency",
+        "daily",
+        "coin",
+        "payouts"
+      ]
+    },
+    {
+      "key": "server.economy",
+      "title": "Server Economy",
+      "section": "server",
+      "route": "/dashboard/<server-id>/economy",
+      "serverTarget": "economy",
+      "segment": "economy",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "View server balances, economy leaderboards, and manage member wallets.",
+      "keywords": [
+        "economy",
+        "balance",
+        "money",
+        "coins",
+        "wallet",
+        "leaderboard"
+      ]
+    },
+    {
+      "key": "server.shop",
+      "title": "Server Shop",
+      "section": "server",
+      "route": "/dashboard/<server-id>/shop",
+      "serverTarget": "shop",
+      "segment": "shop",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Create and price buyable roles and items for server currency.",
+      "keywords": [
+        "shop",
+        "store",
+        "items",
+        "buy roles",
+        "inventory"
+      ]
+    },
+    {
+      "key": "server.quests",
+      "title": "Quests",
+      "section": "server",
+      "route": "/dashboard/<server-id>/quests",
+      "serverTarget": "quests",
+      "segment": "quests",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure server quests and missions that reward XP or currency.",
+      "keywords": [
+        "quests",
+        "missions",
+        "tasks",
+        "challenges",
+        "rewards"
+      ]
+    },
+    {
+      "key": "server.game-server-monitor",
+      "title": "Game Server Monitor",
+      "section": "server",
+      "route": "/dashboard/<server-id>/game-server-monitor",
+      "serverTarget": "game-server-monitor",
+      "segment": "game-server-monitor",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Add a supported game server for automatic checks, or create a push-only monitor. Open a monitor to see its readings, alerts, settings, and metric keys.",
+      "keywords": [
+        "games",
+        "monitor",
+        "server status",
+        "game server monitor"
+      ]
+    },
+    {
+      "key": "server.monitor-history",
+      "title": "Game Server Monitor · Metrics & alerts",
+      "section": "server",
+      "route": "/dashboard/<server-id>/game-server-monitor/<monitor-id>",
+      "serverTarget": "monitor-history",
+      "segment": "game-server-monitor",
+      "resource": "monitor",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Inspect the selected monitor’s measurements, history, and alerts.",
+      "keywords": [
+        "Metrics & alerts",
+        "history"
+      ]
+    },
+    {
+      "key": "server.monitor-keys",
+      "title": "Game Server Monitor · Metric keys",
+      "section": "server",
+      "route": "/dashboard/<server-id>/game-server-monitor/<monitor-id>?tab=keys",
+      "serverTarget": "monitor-keys",
+      "segment": "game-server-monitor",
+      "tab": "keys",
+      "resource": "monitor",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Manage metric keys for the selected monitor.",
+      "keywords": [
+        "Metric keys",
+        "keys"
+      ]
+    },
+    {
+      "key": "server.monitor-public",
+      "title": "Game Server Monitor · Public page",
+      "section": "server",
+      "route": "/dashboard/<server-id>/game-server-monitor/<monitor-id>?tab=public",
+      "serverTarget": "monitor-public",
+      "segment": "game-server-monitor",
+      "tab": "public",
+      "resource": "monitor",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure the selected monitor’s public page and its visibility.",
+      "keywords": [
+        "Public page",
+        "public"
+      ]
+    },
+    {
+      "key": "server.giveaway",
+      "title": "Giveaways",
+      "section": "server",
+      "route": "/dashboard/<server-id>/giveaway",
+      "serverTarget": "giveaway",
+      "segment": "giveaway",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Create, inspect, end, and reroll server giveaways.",
+      "keywords": [
+        "giveaway",
+        "giveaways",
+        "raffle",
+        "prizes",
+        "reroll",
+        "draw"
+      ]
+    },
+    {
+      "key": "server.birthdays",
+      "title": "Birthdays",
+      "section": "server",
+      "route": "/dashboard/<server-id>/birthdays",
+      "serverTarget": "birthdays",
+      "segment": "birthdays",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure server birthday announcements, channels, and birthday roles.",
+      "keywords": [
+        "birthdays",
+        "birthday",
+        "celebration"
+      ]
+    },
+    {
+      "key": "server.community",
+      "title": "Community Hub",
+      "section": "server",
+      "route": "/dashboard/<server-id>/community",
+      "serverTarget": "community",
+      "segment": "community",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Overview of community participation features like giveaways, birthdays, and mini-games.",
+      "keywords": [
+        "community",
+        "community hub",
+        "events",
+        "social",
+        "mini-games",
+        "quiz",
+        "typeracer"
+      ]
+    },
+    {
+      "key": "server.voice",
+      "title": "Temporary Voice",
+      "section": "server",
+      "route": "/dashboard/<server-id>/voice",
+      "serverTarget": "voice",
+      "segment": "voice",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Set up join-to-create voice lobbies that create personal temporary voice rooms.",
+      "keywords": [
+        "voice",
+        "temp voice",
+        "join to create",
+        "jtc",
+        "temporary voice channels"
+      ]
+    },
+    {
+      "key": "server.voice-channels",
+      "title": "Voice Channel Controls",
+      "section": "server",
+      "route": "/dashboard/<server-id>/voice-channels",
+      "serverTarget": "voice-channels",
+      "segment": "voice-channels",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure active temporary voice room defaults, naming templates, and user limits.",
+      "keywords": [
+        "voice-channels",
+        "voice channels",
+        "voice rooms",
+        "vc"
+      ]
+    },
+    {
+      "key": "server.recordings",
+      "title": "Recordings",
+      "section": "server",
+      "route": "/dashboard/<server-id>/recordings",
+      "serverTarget": "recordings",
+      "segment": "recordings",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "summary": "Browse voice session recordings available to you, play per-speaker audio, and manage recording consent.",
+      "keywords": [
+        "recordings",
+        "voice recording",
+        "audio",
+        "playback",
+        "recording consent"
+      ]
+    },
+    {
+      "key": "server.music",
+      "title": "Music Player & DJ",
+      "section": "server",
+      "route": "/dashboard/<server-id>/music",
+      "serverTarget": "music",
+      "segment": "music",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Open the server music player and manage playback.",
+      "keywords": [
+        "music",
+        "dj",
+        "player",
+        "queue",
+        "lavalink",
+        "audio",
+        "songs"
+      ]
+    },
+    {
+      "key": "server.music-settings",
+      "title": "Music Settings",
+      "section": "server",
+      "route": "/dashboard/<server-id>/music/settings",
+      "serverTarget": "music-settings",
+      "segment": "music/settings",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure DJ roles, player channel, default volume, and music safeguards for the server.",
+      "keywords": [
+        "music settings",
+        "dj role",
+        "player channel",
+        "music safeguards"
+      ]
+    },
+    {
+      "key": "server.ask",
+      "title": "AI & Automation Overview",
+      "section": "server",
+      "route": "/dashboard/<server-id>/ask",
+      "serverTarget": "ask",
+      "segment": "ask",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "The AI & Automation landing page: the status of each AI feature (AI Settings, Access & Sharing, Server Chats, Usage & Limits, Catch Up, Knowledge Base, Automation) with a link to each. The limits themselves are on Usage & Limits.",
+      "keywords": [
+        "ask",
+        "ai overview",
+        "ai and automation",
+        "automation overview",
+        "ai landing"
+      ]
+    },
+    {
+      "key": "server.ai",
+      "title": "AI Settings · General",
+      "section": "server",
+      "route": "/dashboard/<server-id>/ai",
+      "serverTarget": "ai",
+      "segment": "ai",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Turn server AI on or off, configure its persona, image inputs, and what usage is recorded.",
+      "keywords": [
+        "ai",
+        "turn on ai",
+        "enable ai",
+        "turn off ai",
+        "ai settings",
+        "ai policy",
+        "allowed features",
+        "image inputs",
+        "data use",
+        "persona",
+        "character",
+        "server character"
+      ]
+    },
+    {
+      "key": "server.ai-access",
+      "title": "AI Settings · Access & Links",
+      "section": "server",
+      "route": "/dashboard/<server-id>/ai?tab=access",
+      "serverTarget": "ai-access",
+      "segment": "ai",
+      "tab": "access",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Choose who can use server AI and manage access rules and AI links.",
+      "keywords": [
+        "ai-access",
+        "who can use ai",
+        "access",
+        "ai access",
+        "members",
+        "public chat",
+        "public link",
+        "share link",
+        "guest",
+        "allow roles",
+        "chat link"
+      ]
+    },
+    {
+      "key": "server.ai-tools",
+      "title": "AI Settings · Tools",
+      "section": "server",
+      "route": "/dashboard/<server-id>/ai?tab=tools",
+      "serverTarget": "ai-tools",
+      "segment": "ai",
+      "tab": "tools",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Choose which tools Eiryn can use and configure them.",
+      "keywords": [
+        "ai-tools",
+        "ai tools",
+        "tools",
+        "tool categories",
+        "web research",
+        "github research",
+        "disable tools",
+        "what tools can ai use"
+      ]
+    },
+    {
+      "key": "server.ai-usage",
+      "title": "AI Settings · Usage",
+      "section": "server",
+      "route": "/dashboard/<server-id>/ai?tab=usage",
+      "serverTarget": "ai-usage",
+      "segment": "ai",
+      "tab": "usage",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "See server AI usage meters, shared credit limits, remaining allowance, reset times, and recent requests.",
+      "keywords": [
+        "ai-usage",
+        "usage",
+        "ai usage",
+        "limits",
+        "quota",
+        "allowance",
+        "how much ai",
+        "requests left",
+        "rate limit"
+      ]
+    },
+    {
+      "key": "server.ai-catchup",
+      "title": "Catch Up",
+      "section": "server",
+      "route": "/dashboard/<server-id>/ai-catchup",
+      "serverTarget": "ai-catchup",
+      "segment": "ai-catchup",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "How much Catch Up reads when a member asks for a summary of what they missed: the most messages and how far back to look. Whether Catch Up is offered is set in AI Settings (allowed features) and who can use it in Access & Sharing.",
+      "keywords": [
+        "ai-catchup",
+        "catch up",
+        "catchup",
+        "summary",
+        "missed messages",
+        "summarize",
+        "lookback"
+      ]
+    },
+    {
+      "key": "server.ai-chats",
+      "title": "Server Chats",
+      "section": "server",
+      "route": "/dashboard/<server-id>/ai-chats",
+      "serverTarget": "ai-chats",
+      "segment": "ai-chats",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Whether chats in this server are saved (kept 30 days of inactivity), and which channels the AI may read to answer questions about the server. Changing this needs the Manage Server permission.",
+      "keywords": [
+        "ai-chats",
+        "server chats",
+        "save chats",
+        "chat history",
+        "channels the ai may read",
+        "readable channels",
+        "ai channels",
+        "which channels can the ai read"
+      ]
+    },
+    {
+      "key": "server.knowledge",
+      "title": "Server Knowledge Base",
+      "section": "server",
+      "route": "/dashboard/<server-id>/knowledge",
+      "serverTarget": "knowledge",
+      "segment": "knowledge",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Manage approved guides, FAQ entries, synced forum sources, and pinned facts that Eiryn treats as official server knowledge.",
+      "keywords": [
+        "knowledge",
+        "knowledge base",
+        "kb",
+        "faq",
+        "approved facts",
+        "forum sync",
+        "pinned sources"
+      ]
+    },
+    {
+      "key": "server.automation",
+      "title": "AI Automations",
+      "section": "server",
+      "route": "/dashboard/<server-id>/automation",
+      "serverTarget": "automation",
+      "segment": "automation",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Create, review, enable, and manage automated scheduled or trigger-based server workflows.",
+      "keywords": [
+        "automation",
+        "automations",
+        "workflows",
+        "scheduled",
+        "triggers",
+        "draft automation",
+        "cron"
+      ]
+    },
+    {
+      "key": "server.appeals-settings",
+      "title": "appeals · Form Settings",
+      "section": "server",
+      "route": "/dashboard/<server-id>/appeals?tab=settings",
+      "serverTarget": "appeals-settings",
+      "segment": "appeals",
+      "tab": "settings",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Set up the ban appeal form and choose where appeals go.",
+      "keywords": [
+        "Form Settings",
+        "settings"
+      ]
+    },
+    {
+      "key": "server.automod-rules",
+      "title": "automod · Rules",
+      "section": "server",
+      "route": "/dashboard/<server-id>/automod?tab=rules",
+      "serverTarget": "automod-rules",
+      "segment": "automod",
+      "tab": "rules",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "View and configure automatic moderation rules.",
+      "keywords": [
+        "Rules",
+        "rules"
+      ]
+    },
+    {
+      "key": "server.automod-settings",
+      "title": "automod · Settings",
+      "section": "server",
+      "route": "/dashboard/<server-id>/automod?tab=settings",
+      "serverTarget": "automod-settings",
+      "segment": "automod",
+      "tab": "settings",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure shared AutoMod settings and exemptions.",
+      "keywords": [
+        "Settings",
+        "settings"
+      ]
+    },
+    {
+      "key": "server.birthdays-settings",
+      "title": "birthdays · Settings",
+      "section": "server",
+      "route": "/dashboard/<server-id>/birthdays?tab=settings",
+      "serverTarget": "birthdays-settings",
+      "segment": "birthdays",
+      "tab": "settings",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure birthday announcements and roles.",
+      "keywords": [
+        "Settings",
+        "settings"
+      ]
+    },
+    {
+      "key": "server.economy-admin-inventory",
+      "title": "economy admin · Member Inventory",
+      "section": "server",
+      "route": "/dashboard/<server-id>/economy-admin?tab=inventory",
+      "serverTarget": "economy-admin-inventory",
+      "segment": "economy-admin",
+      "tab": "inventory",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Look up, grant, or remove member items.",
+      "keywords": [
+        "Member Inventory",
+        "inventory"
+      ]
+    },
+    {
+      "key": "server.forms-submissions",
+      "title": "forms · Inbox & History",
+      "section": "server",
+      "route": "/dashboard/<server-id>/forms?tab=submissions",
+      "serverTarget": "forms-submissions",
+      "segment": "forms",
+      "tab": "submissions",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Review new and historical form submissions.",
+      "keywords": [
+        "Inbox & History",
+        "submissions"
+      ]
+    },
+    {
+      "key": "server.keyword-alerts-settings",
+      "title": "keyword alerts · Settings",
+      "section": "server",
+      "route": "/dashboard/<server-id>/keyword-alerts?tab=settings",
+      "serverTarget": "keyword-alerts-settings",
+      "segment": "keyword-alerts",
+      "tab": "settings",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure keyword alert settings for the server.",
+      "keywords": [
+        "Settings",
+        "settings"
+      ]
+    },
+    {
+      "key": "server.knowledge-memories",
+      "title": "knowledge · Memories",
+      "section": "server",
+      "route": "/dashboard/<server-id>/knowledge?tab=memories",
+      "serverTarget": "knowledge-memories",
+      "segment": "knowledge",
+      "tab": "memories",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Manage curated answers and notes, including items promoted from support tickets.",
+      "keywords": [
+        "Memories",
+        "memories"
+      ]
+    },
+    {
+      "key": "server.modlogs-settings",
+      "title": "modlogs · Settings",
+      "section": "server",
+      "route": "/dashboard/<server-id>/modlogs?tab=settings",
+      "serverTarget": "modlogs-settings",
+      "segment": "modlogs",
+      "tab": "settings",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure where moderation events are logged.",
+      "keywords": [
+        "Settings",
+        "settings"
+      ]
+    },
+    {
+      "key": "server.permissions-grants",
+      "title": "permissions · Role grants",
+      "section": "server",
+      "route": "/dashboard/<server-id>/permissions?tab=grants",
+      "serverTarget": "permissions-grants",
+      "segment": "permissions",
+      "tab": "grants",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Manage dashboard access granted to roles.",
+      "keywords": [
+        "Role grants",
+        "grants"
+      ]
+    },
+    {
+      "key": "server.permissions-people",
+      "title": "permissions · People",
+      "section": "server",
+      "route": "/dashboard/<server-id>/permissions?tab=people",
+      "serverTarget": "permissions-people",
+      "segment": "permissions",
+      "tab": "people",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Review or manage individual dashboard access.",
+      "keywords": [
+        "People",
+        "people"
+      ]
+    },
+    {
+      "key": "server.permissions-modules",
+      "title": "permissions · Modules",
+      "section": "server",
+      "route": "/dashboard/<server-id>/permissions?tab=modules",
+      "serverTarget": "permissions-modules",
+      "segment": "permissions",
+      "tab": "modules",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Review the dashboard permissions assigned to each module.",
+      "keywords": [
+        "Modules",
+        "modules"
+      ]
+    },
+    {
+      "key": "server.permissions-why",
+      "title": "permissions · Why can't I?",
+      "section": "server",
+      "route": "/dashboard/<server-id>/permissions?tab=why",
+      "serverTarget": "permissions-why",
+      "segment": "permissions",
+      "tab": "why",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Diagnose why you cannot access a dashboard module.",
+      "keywords": [
+        "Why can't I?",
+        "why"
+      ]
+    },
+    {
+      "key": "server.roles-menus",
+      "title": "roles · Role menus",
+      "section": "server",
+      "route": "/dashboard/<server-id>/roles?tab=menus",
+      "serverTarget": "roles-menus",
+      "segment": "roles",
+      "tab": "menus",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Manage self-assignable role menus.",
+      "keywords": [
+        "Role menus",
+        "menus"
+      ]
+    },
+    {
+      "key": "server.shop-logs",
+      "title": "shop · Purchase Logs",
+      "section": "server",
+      "route": "/dashboard/<server-id>/shop?tab=logs",
+      "serverTarget": "shop-logs",
+      "segment": "shop",
+      "tab": "logs",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "View server shop purchase history.",
+      "keywords": [
+        "Purchase Logs",
+        "logs"
+      ]
+    },
+    {
+      "key": "server.snapshots-antinuke",
+      "title": "snapshots · Anti-Nuke",
+      "section": "server",
+      "route": "/dashboard/<server-id>/snapshots?tab=antinuke",
+      "serverTarget": "snapshots-antinuke",
+      "segment": "snapshots",
+      "tab": "antinuke",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Configure protection against destructive server changes.",
+      "keywords": [
+        "Anti-Nuke",
+        "antinuke"
+      ]
+    },
+    {
+      "key": "workspace.servers",
+      "title": "Your Servers",
+      "section": "personal",
+      "route": "/dashboard",
+      "staticPath": "/dashboard",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "summary": "Browse all Discord servers you belong to or can manage with Aserith.",
+      "keywords": [
+        "servers",
+        "server picker",
+        "select server",
+        "guilds",
+        "dashboard"
+      ]
+    },
+    {
+      "key": "workspace.chat",
+      "title": "Personal Ask Eiryn",
+      "section": "personal",
+      "route": "/chat",
+      "staticPath": "/chat",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "summary": "Chat directly with Personal Eiryn without selecting a specific server.",
+      "keywords": [
+        "personal chat",
+        "chat",
+        "dm chat",
+        "personal eiryn"
+      ]
+    },
+    {
+      "key": "me.overview",
+      "title": "Personal Space",
+      "section": "personal",
+      "route": "/me",
+      "staticPath": "/me",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "summary": "Your Personal Eiryn overview linking reminders, Studio personas, and personal settings.",
+      "keywords": [
+        "me",
+        "personal space",
+        "personal home",
+        "profile",
+        "account"
+      ]
+    },
+    {
+      "key": "me.reminders",
+      "title": "Personal Reminders",
+      "section": "personal",
+      "route": "/me/reminders",
+      "staticPath": "/me/reminders",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "summary": "Create, inspect, and manage your personal timed reminders.",
+      "keywords": [
+        "reminders",
+        "remind",
+        "alerts",
+        "timers",
+        "schedule"
+      ]
+    },
+    {
+      "key": "me.studio",
+      "title": "Studio (Personas & Prompts)",
+      "section": "personal",
+      "route": "/me/studio",
+      "staticPath": "/me/studio",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "summary": "Customize Personal Eiryn personas, tone, and reusable prompt templates.",
+      "keywords": [
+        "studio",
+        "persona",
+        "personas",
+        "custom prompts",
+        "voice",
+        "style"
+      ]
+    },
+    {
+      "key": "me.settings",
+      "title": "Personal Settings",
+      "section": "personal",
+      "route": "/me/settings",
+      "staticPath": "/me/settings",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "summary": "Manage Personal Eiryn preferences, chat history saving consent, and defaults.",
+      "keywords": [
+        "personal settings",
+        "me settings",
+        "preferences",
+        "history consent",
+        "save personal chat",
+        "privacy settings"
+      ]
+    },
+    {
+      "key": "me.security",
+      "title": "Account & Security",
+      "section": "personal",
+      "route": "/me/security",
+      "staticPath": "/me/security",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "summary": "Inspect active dashboard sessions and revoke signed-in devices.",
+      "keywords": [
+        "security",
+        "sessions",
+        "devices",
+        "logout",
+        "account security"
+      ]
+    },
+    {
+      "key": "together",
+      "title": "Aserith Together",
+      "section": "personal",
+      "route": "/together",
+      "staticPath": "/together",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "summary": "Coordinate group plans with availability polls, ranked choice voting, RSVP, and voice handoff.",
+      "keywords": [
+        "together",
+        "aserith together",
+        "aserith together",
+        "group plans",
+        "availability",
+        "ranked voting",
+        "rsvp",
+        "events"
+      ]
+    },
+    {
+      "key": "me.canvas",
+      "title": "Card Studio",
+      "section": "personal",
+      "route": "/me/canvas",
+      "staticPath": "/me/canvas",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "summary": "Manage your personal rank and profile card templates. In the editor, create or edit a card layout and preview the result.",
+      "keywords": [
+        "canvas",
+        "cards",
+        "templates",
+        "rank card",
+        "profile card"
+      ]
+    },
+    {
+      "key": "me.twitch",
+      "title": "Twitch Accounts",
+      "section": "personal",
+      "route": "/me/twitch",
+      "staticPath": "/me/twitch",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "summary": "Connect or disconnect Twitch accounts.",
+      "keywords": [
+        "twitch",
+        "accounts"
+      ]
+    },
+    {
+      "key": "workspace.explore",
+      "title": "Explore",
+      "section": "personal",
+      "route": "/explore",
+      "staticPath": "/explore",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "summary": "Browse and search for pages and features in the workspace.",
+      "keywords": [
+        "explore",
+        "directory"
+      ]
+    },
+    {
+      "key": "subscription",
+      "title": "Subscription & Plans",
+      "section": "personal",
+      "route": "/me/subscription",
+      "staticPath": "/me/subscription",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "summary": "View your Personal Aserith tier, AI allowance, server sponsorships, and subscription billing status.",
+      "keywords": [
+        "subscription",
+        "premium",
+        "billing",
+        "plan",
+        "luminary",
+        "upgrade",
+        "tier",
+        "sponsorship"
+      ]
+    },
+    {
+      "key": "public.home",
+      "title": "Home",
+      "section": "public",
+      "route": "/",
+      "staticPath": "/",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "summary": "Main Aserith landing page introducing AI chat, moderation, music, giveaways, and utilities, with invite and dashboard links.",
+      "keywords": [
+        "home",
+        "landing",
+        "index",
+        "invite",
+        "main page"
+      ]
+    },
+    {
+      "key": "public.features",
+      "title": "Features",
+      "section": "public",
+      "route": "/features",
+      "staticPath": "/features",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "summary": "Overview and deep-dives of Aserith features and modules.",
+      "keywords": [
+        "features",
+        "capabilities",
+        "modules",
+        "overview"
+      ]
+    },
+    {
+      "key": "public.faq",
+      "title": "FAQ",
+      "section": "public",
+      "route": "/faq",
+      "staticPath": "/faq",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "summary": "Frequently asked questions about Aserith.",
+      "keywords": [
+        "faq",
+        "questions",
+        "answers",
+        "help"
+      ]
+    },
+    {
+      "key": "public.premium",
+      "title": "Premium & Plans",
+      "section": "public",
+      "route": "/premium",
+      "staticPath": "/premium",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "summary": "Compare Aserith plans, AI allowances, and server or personal upgrades.",
+      "keywords": [
+        "premium",
+        "pricing",
+        "plans",
+        "upgrade",
+        "luminary"
+      ]
+    },
+    {
+      "key": "public.changelog",
+      "title": "Changelog",
+      "section": "public",
+      "route": "/changelog",
+      "staticPath": "/changelog",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "summary": "Recent updates, new features, and fixes in Aserith.",
+      "keywords": [
+        "changelog",
+        "updates",
+        "releases",
+        "whats new"
+      ]
+    },
+    {
+      "key": "public.tickets",
+      "title": "Support Tickets",
+      "section": "public",
+      "route": "/tickets",
+      "staticPath": "/tickets",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "summary": "Submit or track support tickets for Aserith.",
+      "keywords": [
+        "tickets",
+        "support ticket",
+        "bug report",
+        "contact support"
+      ]
+    },
+    {
+      "key": "public.feedback",
+      "title": "Feedback",
+      "section": "public",
+      "route": "/feedback",
+      "staticPath": "/feedback",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "summary": "Send product feedback or feature suggestions for Aserith.",
+      "keywords": [
+        "feedback",
+        "suggestions",
+        "feature request"
+      ]
+    },
+    {
+      "key": "public.commands",
+      "title": "Commands List",
+      "section": "public",
+      "route": "/commands",
+      "staticPath": "/commands",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "summary": "Browse Aserith slash commands, parameters, and required permissions.",
+      "keywords": [
+        "commands",
+        "slash commands",
+        "command list",
+        "help"
+      ]
+    },
+    {
+      "key": "public.docs",
+      "title": "Documentation",
+      "section": "public",
+      "route": "/docs",
+      "staticPath": "/docs",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "summary": "Public guides, tutorials, and feature documentation for Aserith.",
+      "keywords": [
+        "docs",
+        "documentation",
+        "guides",
+        "manual",
+        "tutorials"
+      ]
+    },
+    {
+      "key": "public.status",
+      "title": "System Status",
+      "section": "public",
+      "route": "/status",
+      "staticPath": "/status",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "summary": "Live shard status, uptime, and latency across Aserith.",
+      "keywords": [
+        "status",
+        "shards",
+        "uptime",
+        "outage",
+        "ping"
+      ]
+    },
+    {
+      "key": "public.privacy",
+      "title": "Privacy Summary",
+      "section": "public",
+      "route": "/privacy-summary",
+      "staticPath": "/privacy-summary",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "summary": "Plain-language summary of what Eiryn AI reads, stores, and discards.",
+      "keywords": [
+        "privacy",
+        "privacy summary",
+        "data",
+        "ai privacy",
+        "gdpr"
+      ]
+    },
+    {
+      "key": "giveaway.home",
+      "title": "Giveaways",
+      "section": "public",
+      "route": "/giveaway",
+      "staticPath": "/giveaway",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "summary": "Browse or jump to public server giveaways.",
+      "keywords": [
+        "giveaway",
+        "giveaways",
+        "raffle",
+        "prizes"
+      ]
+    },
+    {
+      "key": "giveaway.detail",
+      "title": "Giveaway Page",
+      "section": "public",
+      "route": "/giveaway/<server-id>/<giveaway-id>",
+      "staticPath": "/giveaway",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "summary": "View a server giveaway's prizes, entry requirements, status, winners, and mini-games.",
+      "keywords": [
+        "giveaway",
+        "giveaway entry",
+        "prizes",
+        "winners",
+        "requirements"
+      ]
+    },
+    {
+      "key": "giveaway.lucky-draw",
+      "title": "Giveaway Lucky Draw",
+      "section": "public",
+      "route": "/giveaway/<server-id>/<giveaway-id>/games/lucky-draw",
+      "staticPath": "/giveaway",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "summary": "Play the Lucky Draw mini-game for a giveaway: pick numbers, check how to play, and view draw status.",
+      "keywords": [
+        "lucky draw",
+        "giveaway game",
+        "mini-game",
+        "pick numbers",
+        "draw"
+      ]
+    },
+    {
+      "key": "public.features.detail",
+      "title": "Feature Details",
+      "route": "/features/<feature>",
+      "summary": "Read about a specific Aserith feature.",
+      "staticPath": "/features",
+      "section": "public",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "keywords": [
+        "feature",
+        "details"
+      ]
+    },
+    {
+      "key": "public.tickets.detail",
+      "title": "Support Ticket",
+      "route": "/tickets/<ticket-id>",
+      "summary": "View one support ticket and its replies.",
+      "staticPath": "/tickets",
+      "section": "public",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "keywords": [
+        "support",
+        "ticket"
+      ]
+    },
+    {
+      "key": "public.appeal",
+      "title": "Submit a Ban Appeal",
+      "route": "/appeal/<server-id>",
+      "summary": "Open the ban appeal form for a server.",
+      "section": "public",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "keywords": [
+        "submit",
+        "a",
+        "ban",
+        "appeal"
+      ]
+    },
+    {
+      "key": "public.form",
+      "title": "Published Form",
+      "route": "/f/<form-id>",
+      "summary": "Open a shared form and submit a response.",
+      "section": "public",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "keywords": [
+        "published",
+        "form"
+      ]
+    },
+    {
+      "key": "public.server",
+      "title": "Server Homepage",
+      "route": "/s/<server>",
+      "summary": "See a Discord server’s public homepage.",
+      "section": "public",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "keywords": [
+        "server",
+        "homepage"
+      ]
+    },
+    {
+      "key": "public.server.leaderboard",
+      "title": "Public XP Leaderboard",
+      "route": "/s/<server>/leaderboard",
+      "summary": "See a Discord server’s publicly shared XP rankings.",
+      "section": "public",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "keywords": [
+        "public",
+        "xp",
+        "leaderboard"
+      ]
+    },
+    {
+      "key": "public.server.monitors",
+      "title": "Public Game Monitors",
+      "route": "/s/<server>/monitor",
+      "summary": "Browse a server’s publicly shared game server monitors.",
+      "section": "public",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "keywords": [
+        "public",
+        "game",
+        "monitors"
+      ]
+    },
+    {
+      "key": "public.server.monitor",
+      "title": "Public Game Monitor",
+      "route": "/s/<server>/monitor/<monitor-id>",
+      "summary": "See status and metrics a server chose to share.",
+      "section": "public",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "keywords": [
+        "public",
+        "game",
+        "monitor"
+      ]
+    },
+    {
+      "key": "public.invited",
+      "title": "Invite Confirmation",
+      "route": "/invited",
+      "summary": "See the confirmation after inviting Aserith.",
+      "staticPath": "/invited",
+      "section": "public",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "keywords": [
+        "invite",
+        "confirmation"
+      ]
+    },
+    {
+      "key": "workspace.chat.detail",
+      "title": "Chat Conversation",
+      "route": "/chat/<conversation>",
+      "summary": "Continue a specific conversation.",
+      "staticPath": "/chat",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "chat",
+        "conversation"
+      ]
+    },
+    {
+      "key": "together.detail",
+      "title": "Together Plan",
+      "route": "/together/<plan-id>",
+      "summary": "View a specific plan, respond to polls, or RSVP.",
+      "staticPath": "/together",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "together",
+        "plan"
+      ]
+    },
+    {
+      "key": "me.canvas.studio",
+      "title": "Personal Canvas Studio",
+      "route": "/me/canvas/studio",
+      "summary": "Edit a personal Canvas template.",
+      "staticPath": "/me/canvas/studio",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "personal",
+        "canvas",
+        "studio"
+      ]
+    },
+    {
+      "key": "me.subscription.share",
+      "title": "Shared Subscription",
+      "route": "/me/subscription/share/<server-id>",
+      "summary": "Manage the subscription share for a selected server.",
+      "staticPath": "/me/subscription",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "shared",
+        "subscription"
+      ]
+    },
+    {
+      "key": "me.subscription.server",
+      "title": "Server Sponsorship",
+      "route": "/me/subscription/server/<server-id>",
+      "summary": "Review sponsorship for a selected server.",
+      "staticPath": "/me/subscription",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "server",
+        "sponsorship"
+      ]
+    },
+    {
+      "key": "me.twitch.cheer-access",
+      "title": "Twitch Cheer Access",
+      "route": "/twitch/cheer-access",
+      "summary": "Manage Twitch cheer access.",
+      "staticPath": "/twitch/cheer-access",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "twitch",
+        "cheer",
+        "access"
+      ]
+    },
+    {
+      "key": "music.home",
+      "title": "Music Home",
+      "route": "/music",
+      "summary": "Browse music and your listening history.",
+      "staticPath": "/music",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "music",
+        "home"
+      ]
+    },
+    {
+      "key": "music.new",
+      "title": "New Music",
+      "route": "/music/new",
+      "summary": "Discover new music releases.",
+      "staticPath": "/music/new",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "new",
+        "music"
+      ]
+    },
+    {
+      "key": "music.player",
+      "title": "Now Playing",
+      "route": "/music/now-playing",
+      "summary": "Open the player and see what is playing.",
+      "staticPath": "/music/now-playing",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "now",
+        "playing"
+      ]
+    },
+    {
+      "key": "music.recent",
+      "title": "Recently Played",
+      "route": "/music/recent",
+      "summary": "Browse recently played music.",
+      "staticPath": "/music/recent",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "recently",
+        "played"
+      ]
+    },
+    {
+      "key": "music.playlists",
+      "title": "Music Playlists",
+      "route": "/music/playlists",
+      "summary": "Browse and manage your music playlists.",
+      "staticPath": "/music/playlists",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "music",
+        "playlists"
+      ]
+    },
+    {
+      "key": "music.search",
+      "title": "Music Search",
+      "route": "/music/search",
+      "summary": "Search for tracks, albums, and artists.",
+      "staticPath": "/music/search",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "music",
+        "search"
+      ]
+    },
+    {
+      "key": "music.playlist",
+      "title": "Playlist",
+      "route": "/music/playlists/<playlist-id>",
+      "summary": "Open the songs in a selected playlist.",
+      "staticPath": "/music/playlists",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "playlist"
+      ]
+    },
+    {
+      "key": "music.album",
+      "title": "Album",
+      "route": "/music/album/<album-id>",
+      "summary": "Browse tracks in a selected album.",
+      "staticPath": "/music",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "album"
+      ]
+    },
+    {
+      "key": "music.artist",
+      "title": "Artist",
+      "route": "/music/artist/<artist-id>",
+      "summary": "Browse a selected artist’s music.",
+      "staticPath": "/music",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "artist"
+      ]
+    },
+    {
+      "key": "music.catalog-playlist",
+      "title": "Featured Playlist",
+      "route": "/music/catalog-playlist/<playlist-id>",
+      "summary": "Browse a playlist from the music catalog.",
+      "staticPath": "/music",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "featured",
+        "playlist"
+      ]
+    },
+    {
+      "key": "music.chart",
+      "title": "Music Chart",
+      "route": "/music/chart/<chart>",
+      "summary": "Browse tracks in the selected chart.",
+      "staticPath": "/music",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "music",
+        "chart"
+      ]
+    },
+    {
+      "key": "server.giveaway.detail",
+      "title": "Server Giveaway Details",
+      "route": "/dashboard/<server-id>/giveaway/<giveaway-id>",
+      "summary": "Inspect a selected server giveaway and manage its participants.",
+      "staticPath": "/dashboard",
+      "section": "personal",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "keywords": [
+        "server",
+        "giveaway",
+        "details"
+      ]
+    }
+  ]
+}
