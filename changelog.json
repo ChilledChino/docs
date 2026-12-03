@@ -19,7 +19,7 @@
         "type": "feat",
         "scope": "ai",
         "text": "Chino replies in natural chunks in Discord DMs",
-        "desc": "When you type directly to Chino in a DM, a longer answer can arrive as several short messages. While Chino looks things up, Discord shows the typing indicator until the answer is ready.",
+        "desc": "When you type directly to Chino in a DM, a longer answer can arrive as several short messages. Long prose can split at sentence boundaries even when the answer has no breaks. While Chino looks things up, Discord shows the typing indicator until the answer is ready.",
         "timestamp": "2026-12-03T10:00:38Z"
       },
       {
