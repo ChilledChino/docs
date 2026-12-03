@@ -9,11 +9,25 @@
     "summary": "Fix Ask Eiryn dashboard links returning 404, accurate Discord AI status text, and the Quests dashboard reload loop.",
     "changes": [
       {
+        "type": "feat",
+        "scope": "finance",
+        "text": "Financial terminal, live perps, and Eiryn desk",
+        "desc": "Added the /finance trading workstation with multi-chart TradingView grids, 26+ live news/macro/regulatory feeds with importance scoring, CoinXview/DEX/equity price alerts, Hyperliquid/multi-venue perps funding and whale tape, and Eiryn market briefs.",
+        "timestamp": "2026-12-03T20:20:00Z"
+      },
+      {
         "type": "fix",
         "scope": "ai",
         "text": "Ask Eiryn opens dashboard settings",
         "desc": "Ask how to find or configure a setting to open it in your current server. On the landing page or docs, pick a server to continue.",
         "timestamp": "2026-12-03T15:41:39Z"
+      },
+      {
+        "type": "feat",
+        "scope": "finance",
+        "text": "Financial intelligence alerts and crypto quotes",
+        "desc": "Servers can subscribe channels to Federal Reserve announcements, SEC EDGAR filings, and breaking crypto or macro news with Eiryn summaries, or look up live quotes and technical charts with /crypto.",
+        "timestamp": "2026-12-03T13:27:00Z"
       },
       {
         "type": "feat",
@@ -82,7 +96,7 @@
         "type": "change",
         "scope": "ai",
         "text": "Put AI credit allowances first in pricing",
-        "desc": "The landing page shows each plan\u2019s General AI and Docs Assistant credit allowances up front. Per-minute AI request limits appear at the bottom of both expanded pricing comparisons.",
+        "desc": "The landing page shows each plan’s General AI and Docs Assistant credit allowances up front. Per-minute AI request limits appear at the bottom of both expanded pricing comparisons.",
         "timestamp": "2026-12-02T10:03:13Z"
       },
       {
@@ -173,6 +187,13 @@
     "released_at": "2026-12-01",
     "summary": "Voice recordings, Game Server Monitor, auto-renewing Premium with sponsorships, multi-page Forms, upgraded Canvas Studio, Visual AutoMod, Ban Appeals, Snapshots & Anti-Nuke, Social Alerts, AI web search, and visual workflows.",
     "changes": [
+      {
+        "type": "feat",
+        "scope": "finance",
+        "text": "Financial intelligence alerts and crypto quotes",
+        "desc": "Servers can subscribe channels to Federal Reserve announcements, SEC EDGAR filings, and breaking crypto or macro news with Eiryn summaries, or look up live quotes and technical charts with /crypto.",
+        "timestamp": "2026-12-03T13:27:00Z"
+      },
       {
         "type": "feat",
         "scope": "dashboard",
@@ -368,6 +389,13 @@
     "changes": [
       {
         "type": "feat",
+        "scope": "finance",
+        "text": "Financial intelligence alerts and crypto quotes",
+        "desc": "Servers can subscribe channels to Federal Reserve announcements, SEC EDGAR filings, and breaking crypto or macro news with Eiryn summaries, or look up live quotes and technical charts with /crypto.",
+        "timestamp": "2026-12-03T13:27:00Z"
+      },
+      {
+        "type": "feat",
         "scope": "dashboard",
         "text": "Live bot & gateway status added to /status",
         "desc": "Display live status and runtime versions for the bot and API gateway on /status.",
@@ -398,6 +426,13 @@
     "released_at": "2026-11-15",
     "summary": "Major release featuring the new Music Engine with Lavalink v4 crossfade, Canvas Studio, Support Desk with AI triage, 3-level RBAC, Personal commands, Together plans, and the unified workspace dashboard.",
     "changes": [
+      {
+        "type": "feat",
+        "scope": "finance",
+        "text": "Financial intelligence alerts and crypto quotes",
+        "desc": "Servers can subscribe channels to Federal Reserve announcements, SEC EDGAR filings, and breaking crypto or macro news with Eiryn summaries, or look up live quotes and technical charts with /crypto.",
+        "timestamp": "2026-12-03T13:27:00Z"
+      },
       {
         "type": "feat",
         "scope": "music",
