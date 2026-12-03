@@ -10,6 +10,13 @@
     "changes": [
       {
         "type": "feat",
+        "scope": "ai",
+        "text": "Chino replies in natural chunks in Discord DMs",
+        "desc": "When you type directly to Chino in a DM, a longer answer can arrive as several short messages. While Chino looks things up, Discord shows the typing indicator until the answer is ready.",
+        "timestamp": "2026-12-03T10:00:38Z"
+      },
+      {
+        "type": "feat",
         "scope": "dashboard",
         "text": "Publish a homepage for your Discord server",
         "desc": "Share your server’s banner, description, Discord invite, and public game monitors from one link. Enable the page from General under Overview & Access, alongside the vanity slug settings. You can also choose whether search engines can discover it.",
