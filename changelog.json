@@ -11,8 +11,8 @@
       {
         "type": "fix",
         "scope": "ai",
-        "text": "Open server AI usage from the dashboard",
-        "desc": "Ask how to see AI usage from a server settings page to open the Usage tab for that server.",
+        "text": "Ask Eiryn opens dashboard settings",
+        "desc": "Ask how to find or configure a setting to open it in your current server. On the landing page or docs, pick a server to continue.",
         "timestamp": "2026-12-03T15:41:39Z"
       },
       {
