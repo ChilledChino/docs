@@ -1,5 +1,30 @@
 [
   {
+    "version": "4.3.1",
+    "major": 4,
+    "minor": 3,
+    "patch": 1,
+    "prerelease": null,
+    "released_at": "2026-12-05",
+    "summary": "Multipurpose Discord AI chat with public docs, Finance market tools, and verified Aserith links.",
+    "changes": [
+      {
+        "type": "feat",
+        "scope": "ai",
+        "text": "Multipurpose Discord AI chat with docs and Finance tools",
+        "desc": "Interactive Discord and web chat can now search Aserith's public documentation, use Finance market and quant tools, and link directly to Aserith Finance for deeper live analysis.",
+        "timestamp": "2026-12-04T18:54:00Z"
+      },
+      {
+        "type": "fix",
+        "scope": "ai",
+        "text": "Keep verified Aserith site links in AI replies",
+        "desc": "Links to Aserith's own dashboard, Finance, and docs pages stay intact in AI replies instead of being replaced with an unverified-link notice.",
+        "timestamp": "2026-12-04T18:48:00Z"
+      }
+    ]
+  },
+  {
     "version": "4.3.0",
     "major": 4,
     "minor": 3,
