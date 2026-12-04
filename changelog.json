@@ -10,66 +10,10 @@
     "changes": [
       {
         "type": "feat",
-        "scope": "dashboard",
-        "text": "Add Finance terminal documentation and math rendering",
-        "desc": "Added full Finance terminal documentation covering charts, quant formulas, Eiryn AI, news scoring, alerts, and risk tools, with KaTeX formula rendering on the docs site.",
-        "timestamp": "2026-12-04T16:19:00Z"
-      },
-      {
-        "type": "fix",
-        "scope": "finance",
-        "text": "Fix Bloomberg Live TV embed in Finance",
-        "desc": "Bloomberg Live TV now plays directly inside the Finance Live TV drawer alongside CNBC.",
-        "timestamp": "2026-12-04T15:15:00Z"
-      },
-      {
-        "type": "change",
-        "scope": "finance",
-        "text": "Share ingested market data across Finance",
-        "desc": "The terminal, Discord quotes, and Eiryn market tools reuse shared market snapshots. Refreshes work within provider rate limits, the charts show the tracked symbols, and TradingView opens separately when selected.",
-        "timestamp": "2026-12-04T14:34:31Z"
-      },
-      {
-        "type": "fix",
-        "scope": "finance",
-        "text": "Fix asset selection and Finance alert delivery",
-        "desc": "Alerts save from the asset picker, preserve Solana token addresses, and evaluate percentage moves over the chosen window. News and price alerts queue reliably, and private watch symbols and alert thresholds stay out of shared terminal data.",
-        "timestamp": "2026-12-04T14:04:50Z"
-      },
-      {
-        "type": "fix",
-        "scope": "finance",
-        "text": "Validate trade targets in Risk and Eiryn",
-        "desc": "The calculator and Eiryn audit reject targets on the wrong side of entry. The journal no longer treats those targets as wins.",
-        "timestamp": "2026-12-04T14:04:50Z"
-      },
-      {
-        "type": "fix",
-        "scope": "finance",
-        "text": "Keep charts readable and books on the selected asset",
-        "desc": "Finance uses tabbed navigation on narrower screens and preserves chart space on desktop. The order book shows when an asset is unsupported.",
-        "timestamp": "2026-12-04T14:04:50Z"
-      },
-      {
-        "type": "feat",
-        "scope": "finance",
-        "text": "More charting, alerts, and Eiryn tools in Finance",
-        "desc": "The terminal adds live order-book depth, technical indicators, risk calculators, and more alert conditions. Eiryn can review a trade or analyze a chart, and visitors can preview the terminal before signing in.",
-        "timestamp": "2026-12-04T13:42:02Z"
-      },
-      {
-        "type": "fix",
-        "scope": "analytics",
-        "text": "Minecraft metrics admin commands use server operator checks",
-        "desc": "Fabric and Sponge servers use their operator permission checks for metrics administration commands.",
-        "timestamp": "2026-12-04T13:42:02Z"
-      },
-      {
-        "type": "feat",
         "scope": "finance",
         "text": "Financial terminal, live perps, and Eiryn desk",
-        "desc": "Added the /finance trading workstation with multi-chart TradingView grids, 26+ live news/macro/regulatory feeds with importance scoring, CoinXview/DEX/equity price alerts, Hyperliquid/multi-venue perps funding and whale tape, and Eiryn market briefs.",
-        "timestamp": "2026-12-03T20:20:00Z"
+        "desc": "Added the /finance trading workstation with multi-chart grids, live order-book depth, technical indicators, risk calculators, 26+ live news/macro/regulatory feeds with importance scoring, price alerts, multi-venue perps funding and whale tape, Eiryn market briefs and chart analysis, and full documentation.",
+        "timestamp": "2026-12-04T16:19:00Z"
       },
       {
         "type": "fix",
