@@ -105,3 +105,14 @@ Every live feature in Aserith. Highlights: [Top Features](/docs/top-features) ·
 | [**Syllable-Synced Lyrics**](/docs/music/advanced) | Live public lyrics card with a 3,800-char sliding window and word/syllable timing | [`/lyrics`](/docs/reference/commands), `/music` |
 | [**Audio Effects**](/docs/music/advanced) | Tone, Spatial/8D, Time & Pitch (Nightcore/Vaporwave), Modulation, and Distortion DSP filters | [`/music`](/docs/reference/commands) (`effects`) |
 | [**Personal Playlists**](/docs/music/web-dj) | Save, edit, and play up to 50 personal playlists (500 tracks each) across any server | [`/music`](/docs/reference/commands) (`playlists`), `/music/playlists` |
+
+## 12. Aserith Finance
+
+| Feature | What it does | How to access |
+|---|---|---|
+| [**Trading Terminal & Navigation**](/docs/finance/terminal-navigation) | Free real-time crypto, equity, and macro terminal with command console, multi-chart grids, DEX pools, and embedded Bloomberg/CNBC Live TV | `/finance` |
+| [**Quant Charts & Overlays**](/docs/finance/charts-and-quant) | AI View with auto S/R pivots, Volume Profile POC/VAH/VAL, Fair Value Gaps, 25x/50x liquidation levels, L2 walls, and Whale CVD + OI | `/finance` |
+| [**Eiryn AI Desk & Chart Analysis**](/docs/finance/eiryn-ai) | Market regime synthesis, 15m Why Is It Moving (WYIM) summaries, trade audits, and on-chart Entry/Invalidation/TP1/TP2 generation | `/finance` |
+| [**Live Wire & Importance Scoring**](/docs/finance/news-wire-and-scoring) | Real-time SSE wire aggregating Fed, SEC EDGAR, GDELT, crypto, and macro feeds with rule-based + Eiryn scoring | `/finance` |
+| [**Price & Macro Discord Alerts**](/docs/finance/alerts-and-discord) | Threshold, percentage-move, and breaking-news alerts delivered to Discord channels or DMs, plus `/crypto` live quote cards | `/finance`, `/dashboard/<id>/finance`, `/me/finance`, [`/crypto`](/docs/reference/commands) |
+| [**Order Book, Perps Funding & Risk**](/docs/finance/risk-and-perps) | Live Hyperliquid L2 depth, burst-grouped market trades, cross-venue funding spreads, position sizer, and trade journal | `/finance` |

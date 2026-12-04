@@ -12,6 +12,8 @@ Pick a task to jump straight to the right command or dashboard page.
 | Design custom Welcome, Rank, or Profile cards | `/dashboard/<id>/canvas` or `/me/canvas` | [Custom Canvas Cards](/docs/server/onboarding/canvas) |
 | Plan an event with availability & ranked voting | [`/together`](/docs/reference/commands) or `/together` | [Plans](/docs/together/plans) · [Sessions](/docs/together/sessions) |
 | Play music in Discord or via Web DJ | [`/play`](/docs/reference/commands) or `/music` | [Playback](/docs/music/playback) · [Web DJ](/docs/music/web-dj) |
+| Track crypto/macro markets, quant charts, and perps funding | `/finance` or [`/crypto`](/docs/reference/commands) | [Finance Overview](/docs/finance/overview) · [Charts & Quant](/docs/finance/charts-and-quant) |
+| Get SEC, Fed, and crypto price alerts in Discord | `/dashboard/<id>/finance` or `/me/finance` | [Alerts & Discord](/docs/finance/alerts-and-discord) |
 | Stop spam, raids, and server nukes | [`/mod`](/docs/reference/commands) (`automod`), `/dashboard/<id>/automod`, `snapshots` | [AutoMod](/docs/server/moderation/automod) · [Snapshots](/docs/server/moderation/snapshots) |
 | Handle ban appeals on the web | `/dashboard/<id>/appeals` (public form `/appeal/<id>`) | [Ban Appeals](/docs/server/moderation/ban-appeals) |
 | Automate server workflows | [`/automate`](/docs/reference/commands) or `/dashboard/<id>/automation` | [Server Automation](/docs/server/engagement/automation) |

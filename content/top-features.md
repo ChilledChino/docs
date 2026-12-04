@@ -8,11 +8,12 @@ The standout capabilities in Aserith. Jump straight to a section below, or open 
 |---|---|---|---|
 | 1 | **AI & Knowledge Base** | 8 scoped AI modes, Memory Graph, SearXNG web search, GitHub/YouTube lookup, AI Tools | [Read](#1-ai-and-knowledge-base) |
 | 2 | **AI Support Desk** | Private ticket threads, AI triage from Knowledge/Memories, fail-closed staff handoff | [Read](#2-ai-support-desk) |
-| 3 | **Moderation & Safety** | 14-rule visual AutoMod, Ban Appeals with auto-unban, Snapshots & Anti-Nuke | [Read](#3-moderation-and-server-safety) |
-| 4 | **Customizable Forms** | 30-question/10-page forms, `showIf` branching, Decor Studio, AI Helper, `/f/<id>` | [Read](#4-customizable-forms) |
-| 5 | **Social Alerts** | YouTube (`video`, `short`, `live`, `upcoming`), Twitch EventSub + cheers, Bluesky, GitHub | [Read](#5-social-alerts) |
-| 6 | **Game Server Monitoring** | Polls Minecraft Java/Bedrock, Source, FiveM + custom push API (`mtr_...`) & charts | [Read](#6-game-server-monitoring) |
-| 7 | **Everything Else** | Web DJ & syllable lyrics, Voice Recording, Workflows, Canvas Studio, Together, RBAC | [Read](#7-everything-else) |
+| 3 | **Aserith Finance** | Live crypto/macro terminal (`/finance`), quant S/R + FVG + POC charts, L2 book, Eiryn AI, Discord alerts | [Read](#3-aserith-finance) |
+| 4 | **Moderation & Safety** | 14-rule visual AutoMod, Ban Appeals with auto-unban, Snapshots & Anti-Nuke | [Read](#4-moderation-and-server-safety) |
+| 5 | **Customizable Forms** | 30-question/10-page forms, `showIf` branching, Decor Studio, AI Helper, `/f/<id>` | [Read](#5-customizable-forms) |
+| 6 | **Social Alerts** | YouTube (`video`, `short`, `live`, `upcoming`), Twitch EventSub + cheers, Bluesky, GitHub | [Read](#6-social-alerts) |
+| 7 | **Game Server Monitoring** | Polls Minecraft Java/Bedrock, Source, FiveM + custom push API (`mtr_...`) & charts | [Read](#7-game-server-monitoring) |
+| 8 | **Everything Else** | Web DJ & syllable lyrics, Voice Recording, Workflows, Canvas Studio, Together, RBAC | [Read](#8-everything-else) |
 
 ## 1. AI and Knowledge Base
 
@@ -31,7 +32,16 @@ Guide: [AI Chat & Modes](/docs/ai/overview) · [Server Knowledge](/docs/ai/knowl
 
 Guide: [Support Desks](/docs/server/support/desks) · [AI Triage & Queue](/docs/server/support/triage)
 
-## 3. Moderation and Server Safety
+## 3. Aserith Finance
+
+- **Real-Time Trading Terminal (`/finance`):** Multi-chart layouts (`1x1`, `2x1`, `2x2`), TradingView + custom AI View with auto S/R pivots, Volume POC, Fair Value Gaps, 25x/50x liquidation estimates, resting L2 order-book walls, and Whale CVD + OI.
+- **Eiryn AI Desk & WYIM:** Synthesizes 26+ live macro/crypto feeds with 15m outlier movers to explain *Why Is It Moving*, track risk-on/risk-off regime, audit trades, and draw chart Entry/Invalidation/TP1/TP2 levels.
+- **Live News Wire & Live TV:** Importance-scored feeds across Fed, SEC EDGAR, GDELT, crypto, and macro wires with embedded Bloomberg and CNBC Live TV.
+- **Perps Funding, Risk & Discord Alerts:** Cross-exchange funding spreads (Hyperliquid, Binance, Bybit, OKX), position sizing & trade journal, `/crypto` quotes, and Discord price/news alerts (`/dashboard/<id>/finance`, `/me/finance`).
+
+Guide: [Finance Overview](/docs/finance/overview) · [Charts & Quant](/docs/finance/charts-and-quant) · [Eiryn AI Desk](/docs/finance/eiryn-ai) · [Risk & Perps](/docs/finance/risk-and-perps)
+
+## 4. Moderation and Server Safety
 
 - **Visual AutoMod:** 14 real-time rule types (incl. 41 ad types, anti-ghost-ping, honeypot traps), 4 presets, 7 actions, and a dry-run tester.
 - **Mod Hub, Warnings & Reports:** Timed auto-bans, bulk purge (up to 1,000), 8-char warning cases, right-click message/member reporting, and event logs.
@@ -40,7 +50,7 @@ Guide: [Support Desks](/docs/server/support/desks) · [AI Triage & Queue](/docs/
 
 Guide: [AutoMod](/docs/server/moderation/automod) · [Ban Appeals](/docs/server/moderation/ban-appeals) · [Snapshots & Anti-Nuke](/docs/server/moderation/snapshots)
 
-## 4. Customizable Forms
+## 5. Customizable Forms
 
 - **Up to 30 Questions & 10 Pages:** 20 field types (choices, scales, ratings, dates, Discord user/role/channel pickers) with `showIf` conditional branching.
 - **Smart Delivery & Public Links:** Simple 1-5 field forms open as native Discord modals; complex or public forms route to `/f/<id>` with Turnstile protection.
@@ -49,7 +59,7 @@ Guide: [AutoMod](/docs/server/moderation/automod) · [Ban Appeals](/docs/server/
 
 Guide: [Forms & Staff Applications](/docs/server/engagement/forms)
 
-## 5. Social Alerts
+## 6. Social Alerts
 
 - **4 Platforms, Per-Event Controls:** YouTube (`video`, `short`, `live`, `upcoming`), Twitch EventSub (`stream.online`, `stream.offline`, `channel.update`, `channel.cheer`), Bluesky (`post`), and GitHub (`release`, `issue_opened`, `pr_opened`, `pr_merged`, `push`).
 - **Custom Per-Event Templates:** Independent message wording and role-ping toggles per event type, plus paced offline backlog draining.
@@ -57,7 +67,7 @@ Guide: [Forms & Staff Applications](/docs/server/engagement/forms)
 
 Guide: [Social Alerts](/docs/server/engagement/social-alerts)
 
-## 6. Game Server Monitoring
+## 7. Game Server Monitoring
 
 - **Built-In Probes & Push API:** Polls Minecraft Java (with SRV), Minecraft Bedrock, Source Engine, and FiveM, or ingests custom metrics via SHA-256 `mtr_...` API keys.
 - **Live Discord Status & MOTD Banners:** Auto-updating channel embeds with 24h metric charts or rendered Minecraft MOTD banners.
@@ -65,7 +75,7 @@ Guide: [Social Alerts](/docs/server/engagement/social-alerts)
 
 Guide: [Game Server Monitor](/docs/server/engagement/game-server-monitor)
 
-## 7. Everything Else
+## 8. Everything Else
 
 - **Per-Speaker Voice Recording (`/record`):** Visible opt-out notice, per-speaker timelines/solo/mute/skip-silence/merge, 7-day auto-deletion, zero AI transcription. ([Voice Recordings](/docs/server/engagement/recordings))
 - **Visual Workflows & Canvas Studio:** 16-trigger automation builder with 30-day delays and AI drafting, plus a 2000x2000px frosted-glass Canvas Studio with `/me/canvas` personal overrides. ([Automation](/docs/server/engagement/automation) · [Custom Canvas](/docs/server/onboarding/canvas))
