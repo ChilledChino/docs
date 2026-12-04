@@ -333,6 +333,11 @@
       "children": [
         {
           "type": "page",
+          "name": "Overview",
+          "url": "/docs/finance/overview"
+        },
+        {
+          "type": "page",
           "name": "Alerts, Server Feeds & Discord Commands",
           "url": "/docs/finance/alerts-and-discord"
         },
@@ -350,11 +355,6 @@
           "type": "page",
           "name": "News Feeds, Clustering & Importance Scoring",
           "url": "/docs/finance/news-wire-and-scoring"
-        },
-        {
-          "type": "page",
-          "name": "Aserith Finance Overview",
-          "url": "/docs/finance/overview"
         },
         {
           "type": "page",
