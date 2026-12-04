@@ -599,6 +599,28 @@
       ]
     },
     {
+      "key": "server.finance",
+      "title": "Finance Alerts",
+      "section": "server",
+      "route": "/dashboard/<server-id>/finance",
+      "serverTarget": "finance",
+      "segment": "finance",
+      "requiresSignIn": true,
+      "requiresManageServer": true,
+      "summary": "Subscribe channels to Federal Reserve announcements, SEC EDGAR filings, and breaking crypto or macro news with Eiryn summaries.",
+      "keywords": [
+        "finance",
+        "crypto",
+        "bitcoin",
+        "sec",
+        "fed",
+        "edgar",
+        "gdelt",
+        "market news",
+        "alerts"
+      ]
+    },
+    {
       "key": "server.keyword-alerts",
       "title": "Keyword Alerts",
       "section": "server",
@@ -1416,6 +1438,23 @@
         "alerts",
         "timers",
         "schedule"
+      ]
+    },
+    {
+      "key": "me.finance",
+      "title": "Personal Price Alerts",
+      "section": "personal",
+      "route": "/me/finance",
+      "staticPath": "/me/finance",
+      "requiresSignIn": true,
+      "requiresManageServer": false,
+      "summary": "Create and manage personal crypto price alerts delivered via Discord DM.",
+      "keywords": [
+        "finance",
+        "crypto",
+        "price alerts",
+        "btc",
+        "dex"
       ]
     },
     {
