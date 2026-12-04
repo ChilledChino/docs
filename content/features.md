@@ -23,7 +23,18 @@ Every live feature in Aserith. Highlights: [Top Features](/docs/top-features) ·
 | [**AI Triage, Escalation & Live Queue**](/docs/server/support/triage) | Eiryn triages from Server Knowledge and Memories, escalates automatically when needed, streams live transcripts, and auto-closes/purges on schedule | Private ticket threads, `/dashboard/<id>/support/queue`, `settings` |
 | [**Ticket-to-Memory Promotion**](/docs/server/support/triage) | One-click Discord and web promotion of resolved tickets into anonymized, reviewed Memories | Closed tickets, `/dashboard/<id>/support/queue`, `/dashboard/<id>/knowledge` |
 
-## 3. Moderation, AutoMod & Server Safety
+## 3. Aserith Finance
+
+| Feature | What it does | How to access |
+|---|---|---|
+| [**Trading Terminal & Navigation**](/docs/finance/terminal-navigation) | Free real-time crypto, equity, and macro terminal with command console, multi-chart grids, DEX pools, and embedded Bloomberg/CNBC Live TV | `/finance` |
+| [**Quant Charts & Overlays**](/docs/finance/charts-and-quant) | AI View with auto S/R pivots, Volume Profile POC/VAH/VAL, Fair Value Gaps, 25x/50x liquidation levels, L2 walls, and Whale CVD + OI | `/finance` |
+| [**Eiryn AI Desk & Chart Analysis**](/docs/finance/eiryn-ai) | Market regime synthesis, 15m Why Is It Moving (WYIM) summaries, trade audits, and on-chart Entry/Invalidation/TP1/TP2 generation | `/finance` |
+| [**Live Wire & Importance Scoring**](/docs/finance/news-wire-and-scoring) | Real-time SSE wire aggregating Fed, SEC EDGAR, GDELT, crypto, and macro feeds with rule-based + Eiryn scoring | `/finance` |
+| [**Price & Macro Discord Alerts**](/docs/finance/alerts-and-discord) | Threshold, percentage-move, and breaking-news alerts delivered to Discord channels or DMs, plus `/crypto` live quote cards | `/finance`, `/dashboard/<id>/finance`, `/me/finance`, [`/crypto`](/docs/reference/commands) |
+| [**Order Book, Perps Funding & Risk**](/docs/finance/risk-and-perps) | Live Hyperliquid L2 depth, burst-grouped market trades, cross-venue funding spreads, position sizer, and trade journal | `/finance` |
+
+## 4. Moderation, AutoMod & Server Safety
 
 | Feature | What it does | How to access |
 |---|---|---|
@@ -33,7 +44,7 @@ Every live feature in Aserith. Highlights: [Top Features](/docs/top-features) ·
 | [**Public Ban Appeal Portal**](/docs/server/moderation/ban-appeals) | Public appeal form with custom questions, anti-enumeration protection, 7-day denial cooldown, and atomic unban-before-accept | `/dashboard/<id>/appeals`, `/appeal/<id>` |
 | [**Snapshots & Opt-In Anti-Nuke**](/docs/server/moderation/snapshots) | 10 manual + 7 daily role/channel backups, live diff, selective restore, and 60s sliding-window anti-nuke protection | `/dashboard/<id>/snapshots` |
 
-## 4. Automation, Monitoring, Alerts & Forms
+## 5. Automation, Monitoring, Alerts & Forms
 
 | Feature | What it does | How to access |
 |---|---|---|
@@ -45,14 +56,14 @@ Every live feature in Aserith. Highlights: [Top Features](/docs/top-features) ·
 | [**Keyword Alerts**](/docs/server/engagement/keyword-alerts) | Member DM alerts with snippet and jump link when watched words appear in visible channels, with rate caps and admin scopes | [`/keywords`](/docs/reference/commands), `/dashboard/<id>/keyword-alerts` |
 | [**Auto Response, Starboard, Counters & Announcements**](/docs/server/engagement/tools) | Keyword auto-replies, live starboard with rewards, 14+ live stat voice counters, and scheduled announcements | [`/configure`](/docs/reference/commands), `/dashboard/<id>/auto-response`, `engagement`, `counters`, `announcements` |
 
-## 5. Voice Rooms & Voice Recording
+## 6. Voice Rooms & Voice Recording
 
 | Feature | What it does | How to access |
 |---|---|---|
 | [**Per-Speaker Voice Recording**](/docs/server/engagement/recordings) | Records voice meetings with a visible opt-out notice, per-speaker tracks, timelines, skip-silence, audio merge, live view, and 7-day auto-deletion | [`/record`](/docs/reference/commands), `/dashboard/<id>/recordings` |
 | [**Managed Voice Rooms (Join-to-Create)**](/docs/server/engagement/voice) | Auto-created temporary rooms with owner controls, lock/hide/bitrate, passkey join codes, blacklists, and auto-cleanup | [`/voice`](/docs/reference/commands), [`/configure`](/docs/reference/commands) (`voice`), `/dashboard/<id>/voice-channels` |
 
-## 6. Onboarding, Roles & Canvas Studio
+## 7. Onboarding, Roles & Canvas Studio
 
 | Feature | What it does | How to access |
 |---|---|---|
@@ -60,7 +71,7 @@ Every live feature in Aserith. Highlights: [Top Features](/docs/top-features) ·
 | [**Welcome & Farewell Greetings**](/docs/server/onboarding/greetings) | Join/leave messages with `{` placeholder autocomplete, live preview, image URLs, or Canvas cards | [`/configure`](/docs/reference/commands) (`welcome`, `farewell`), `/dashboard/<id>/onboarding` |
 | [**Autoroles & Role Menus**](/docs/server/onboarding/roles) | Join roles plus reaction and button self-role menus with allow/block lists and hierarchy safety checks | [`/configure`](/docs/reference/commands) (`roles`, `joinroles`), `/dashboard/<id>/roles` |
 
-## 7. Leveling, Economy, Quests & Giveaways
+## 8. Leveling, Economy, Quests & Giveaways
 
 | Feature | What it does | How to access |
 |---|---|---|
@@ -70,14 +81,14 @@ Every live feature in Aserith. Highlights: [Top Features](/docs/top-features) ·
 | [**Giveaways & Lucky Draw**](/docs/server/community/giveaways) | [Requirement-gated](/docs/server/community/giveaways-requirements) giveaways with Random, Manual, or interactive web [Lucky Draw](/docs/server/community/giveaways-lucky-draw) and public pages | [`/giveaway`](/docs/reference/commands), `/dashboard/<id>/giveaway`, `/giveaway/<id>/<giveawayId>` |
 | [**Birthdays, Mini-Games & AFK**](/docs/server/community/birthdays-games) | Automated birthday announcements/gifts, trivia Quiz, multiplayer TypeRacer (WPM), and AFK notices | [`/birthday`](/docs/reference/commands), [`/game`](/docs/reference/commands) (`quiz`, `typeracer`), [`/afk`](/docs/reference/commands), `/dashboard/<id>/birthdays`, `community` |
 
-## 8. Aserith Together
+## 9. Aserith Together
 
 | Feature | What it does | How to access |
 |---|---|---|
 | [**Group Plans & Availability Grids**](/docs/together/plans) | Game, study, and watch plans with templates, invite codes, 7-day 30-min availability grids, and overlap ranking | [`/together`](/docs/reference/commands), `/together` |
 | [**Ranked Voting, Sessions & Voice Handoff**](/docs/together/sessions) | Instant-Runoff ranked-choice voting, RSVPs, SVG share cards, and one-click Discord voice room handoff | [`/together`](/docs/reference/commands), `/together/<id>` |
 
-## 9. Personal Tools & Workspace
+## 10. Personal Tools & Workspace
 
 | Feature | What it does | How to access |
 |---|---|---|
@@ -86,7 +97,7 @@ Every live feature in Aserith. Highlights: [Top Features](/docs/top-features) ·
 | [**Account, Languages, Character Modes & Workspace**](/docs/personal/account) | Dynamic languages (`en-US`, `ja-JP`, `id-ID`, or follow Discord), bot character modes (`Normal`, `Maid`), `/me/canvas`, `/explore`, starry theme, session manager, and AI Studio logs | [`/account`](/docs/reference/commands), `/me`, `/me/settings`, `/me/security`, `/me/studio`, `/me/canvas`, `/explore` |
 | [**Utilities, Lookups & Fun**](/docs/personal/utilities) | Urban Dictionary, IP lookup, movie search, translation, anime/animal/booru images, `/server` inspector, `/user info`, and `/info` | [`/define`](/docs/reference/commands), [`/ip`](/docs/reference/commands), [`/movie`](/docs/reference/commands), [`/translate`](/docs/reference/commands), [`/anime`](/docs/reference/commands), [`/animal`](/docs/reference/commands), [`/booru`](/docs/reference/commands), [`/server`](/docs/reference/commands), [`/user info`](/docs/reference/commands) |
 
-## 10. Permissions, Backups, Plans & Support
+## 11. Permissions, Backups, Plans & Support
 
 | Feature | What it does | How to access |
 |---|---|---|
@@ -95,7 +106,7 @@ Every live feature in Aserith. Highlights: [Top Features](/docs/top-features) ·
 | [**User-Owned Premium & Server Sponsorships**](/docs/admin/plans) | Account-owned subscriptions with prorated upgrades, server share slots, shareable sponsorship links, trials, and gifts | [`/account`](/docs/reference/commands) (`premium`), `/premium`, `/me/subscription` |
 | [**Bug Reports & Feedback Tickets**](/docs/support/tickets) | Submit bug reports, feedback, or feature requests with optional Discord DM reply notifications | [`/report`](/docs/reference/commands), [`/tickets`](/docs/reference/commands), `/feedback`, `/tickets` |
 
-## 11. Music & Web DJ
+## 12. Music & Web DJ
 
 | Feature | What it does | How to access |
 |---|---|---|
@@ -105,14 +116,3 @@ Every live feature in Aserith. Highlights: [Top Features](/docs/top-features) ·
 | [**Syllable-Synced Lyrics**](/docs/music/advanced) | Live public lyrics card with a 3,800-char sliding window and word/syllable timing | [`/lyrics`](/docs/reference/commands), `/music` |
 | [**Audio Effects**](/docs/music/advanced) | Tone, Spatial/8D, Time & Pitch (Nightcore/Vaporwave), Modulation, and Distortion DSP filters | [`/music`](/docs/reference/commands) (`effects`) |
 | [**Personal Playlists**](/docs/music/web-dj) | Save, edit, and play up to 50 personal playlists (500 tracks each) across any server | [`/music`](/docs/reference/commands) (`playlists`), `/music/playlists` |
-
-## 12. Aserith Finance
-
-| Feature | What it does | How to access |
-|---|---|---|
-| [**Trading Terminal & Navigation**](/docs/finance/terminal-navigation) | Free real-time crypto, equity, and macro terminal with command console, multi-chart grids, DEX pools, and embedded Bloomberg/CNBC Live TV | `/finance` |
-| [**Quant Charts & Overlays**](/docs/finance/charts-and-quant) | AI View with auto S/R pivots, Volume Profile POC/VAH/VAL, Fair Value Gaps, 25x/50x liquidation levels, L2 walls, and Whale CVD + OI | `/finance` |
-| [**Eiryn AI Desk & Chart Analysis**](/docs/finance/eiryn-ai) | Market regime synthesis, 15m Why Is It Moving (WYIM) summaries, trade audits, and on-chart Entry/Invalidation/TP1/TP2 generation | `/finance` |
-| [**Live Wire & Importance Scoring**](/docs/finance/news-wire-and-scoring) | Real-time SSE wire aggregating Fed, SEC EDGAR, GDELT, crypto, and macro feeds with rule-based + Eiryn scoring | `/finance` |
-| [**Price & Macro Discord Alerts**](/docs/finance/alerts-and-discord) | Threshold, percentage-move, and breaking-news alerts delivered to Discord channels or DMs, plus `/crypto` live quote cards | `/finance`, `/dashboard/<id>/finance`, `/me/finance`, [`/crypto`](/docs/reference/commands) |
-| [**Order Book, Perps Funding & Risk**](/docs/finance/risk-and-perps) | Live Hyperliquid L2 depth, burst-grouped market trades, cross-venue funding spreads, position sizer, and trade journal | `/finance` |
