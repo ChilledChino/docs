@@ -326,6 +326,47 @@
           "url": "/docs/music/web-dj"
         }
       ]
+    },
+    {
+      "type": "folder",
+      "name": "Finance",
+      "children": [
+        {
+          "type": "page",
+          "name": "Alerts, Server Feeds & Discord Commands",
+          "url": "/docs/finance/alerts-and-discord"
+        },
+        {
+          "type": "page",
+          "name": "Charts, Order Book & Quant Algorithms",
+          "url": "/docs/finance/charts-and-quant"
+        },
+        {
+          "type": "page",
+          "name": "How Eiryn AI Works (Data, Tools & Decisions)",
+          "url": "/docs/finance/eiryn-ai"
+        },
+        {
+          "type": "page",
+          "name": "News Feeds, Clustering & Importance Scoring",
+          "url": "/docs/finance/news-wire-and-scoring"
+        },
+        {
+          "type": "page",
+          "name": "Aserith Finance Overview",
+          "url": "/docs/finance/overview"
+        },
+        {
+          "type": "page",
+          "name": "Risk Calculator, Trade Journal, Perps & Movers",
+          "url": "/docs/finance/risk-and-perps"
+        },
+        {
+          "type": "page",
+          "name": "Terminal Navigation, `CMD>` Console & Mobile",
+          "url": "/docs/finance/terminal-navigation"
+        }
+      ]
     }
   ]
 }
