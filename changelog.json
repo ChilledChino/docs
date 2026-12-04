@@ -11,6 +11,20 @@
       {
         "type": "feat",
         "scope": "finance",
+        "text": "More charting, alerts, and Eiryn tools in Finance",
+        "desc": "The terminal adds live order-book depth, technical indicators, risk calculators, and more alert conditions. Eiryn can review a trade or analyze a chart, and visitors can preview the terminal before signing in.",
+        "timestamp": "2026-12-04T13:42:02Z"
+      },
+      {
+        "type": "fix",
+        "scope": "analytics",
+        "text": "Minecraft metrics admin commands use server operator checks",
+        "desc": "Fabric and Sponge servers use their operator permission checks for metrics administration commands.",
+        "timestamp": "2026-12-04T13:42:02Z"
+      },
+      {
+        "type": "feat",
+        "scope": "finance",
         "text": "Financial terminal, live perps, and Eiryn desk",
         "desc": "Added the /finance trading workstation with multi-chart TradingView grids, 26+ live news/macro/regulatory feeds with importance scoring, CoinXview/DEX/equity price alerts, Hyperliquid/multi-venue perps funding and whale tape, and Eiryn market briefs.",
         "timestamp": "2026-12-03T20:20:00Z"
