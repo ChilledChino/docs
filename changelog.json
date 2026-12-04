@@ -9,6 +9,27 @@
     "summary": "Fix Ask Eiryn dashboard links returning 404, accurate Discord AI status text, and the Quests dashboard reload loop.",
     "changes": [
       {
+        "type": "fix",
+        "scope": "finance",
+        "text": "Fix asset selection and Finance alert delivery",
+        "desc": "Alerts save from the asset picker, preserve Solana token addresses, and evaluate percentage moves over the chosen window. News and price alerts queue reliably, and private watch symbols and alert thresholds stay out of shared terminal data.",
+        "timestamp": "2026-12-04T14:04:50Z"
+      },
+      {
+        "type": "fix",
+        "scope": "finance",
+        "text": "Validate trade targets in Risk and Eiryn",
+        "desc": "The calculator and Eiryn audit reject targets on the wrong side of entry. The journal no longer treats those targets as wins.",
+        "timestamp": "2026-12-04T14:04:50Z"
+      },
+      {
+        "type": "fix",
+        "scope": "finance",
+        "text": "Keep charts readable and books on the selected asset",
+        "desc": "Finance uses tabbed navigation on narrower screens and preserves chart space on desktop. The order book shows when an asset is unsupported.",
+        "timestamp": "2026-12-04T14:04:50Z"
+      },
+      {
         "type": "feat",
         "scope": "finance",
         "text": "More charting, alerts, and Eiryn tools in Finance",
