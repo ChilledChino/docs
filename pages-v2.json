@@ -2201,6 +2201,27 @@
         "giveaway",
         "details"
       ]
+    },
+    {
+      "key": "finance.terminal",
+      "title": "Aserith Finance Terminal",
+      "route": "/finance",
+      "summary": "Open the free live crypto, stocks, and macro trading terminal with order flow, quant charts, live TV, and Eiryn AI.",
+      "staticPath": "/finance",
+      "section": "public",
+      "requiresSignIn": false,
+      "requiresManageServer": false,
+      "keywords": [
+        "finance",
+        "crypto",
+        "bloomberg",
+        "terminal",
+        "order book",
+        "perps",
+        "eiryn",
+        "live tv",
+        "aserith finance"
+      ]
     }
   ]
 }
