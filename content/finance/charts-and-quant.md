@@ -50,7 +50,7 @@ Every overlay is computed deterministically in code from OHLCV bars `[t, O, H, L
   - `SWEEP_LOW`: $L_i < \min(L_{i-10..i-1})$ and $C_i > \min(L_{i-10..i-1})$ and $C_i > O_i$ (inverse for `SWEEP_HIGH`).
   - `BULL_DIV`: $L_i < L_{\text{minPrev}}$ (over `i-8..i-3`) while $\text{RSI}_i > \text{RSI}_{\text{minPrev}} + 4$ and $\text{RSI}_i \le 42$. Keeps last `10` signals.
 - **`Walls` (Resting L2 Depth):**
-  - Notional per level $= px \times sz$. Flags top 2 bid walls and top 2 ask walls where $\text{notional} \ge \max(\$50{,}000,\ 1.6 \times \text{avgNotional})$.
+  - Notional per level $= px \times sz$. Flags top 2 bid walls and top 2 ask walls where $\text{notional} \ge \max(50{,}000\ \mathrm{USD},\ 1.6 \times \text{avgNotional})$.
 - **`CVD` & `OI`:** Per-candle net whale delta (`sum(notional * side)` for trades `>= $10,000`) and Open Interest change.
 - **Basis (bps):**
   $$\text{Basis (bps)} = \text{round}\left(\frac{P_{\text{perp}} - P_{\text{spot}}}{P_{\text{spot}}} \times 10{,}000,\ 1\right)$$
