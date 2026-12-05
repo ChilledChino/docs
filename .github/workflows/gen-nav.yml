@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   gen-nav:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.RUNNER_OS || 'ubuntu-latest' }}
     steps:
       - uses: actions/checkout@v4
 
