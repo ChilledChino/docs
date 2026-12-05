@@ -1,5 +1,37 @@
 [
   {
+    "version": "4.3.2",
+    "major": 4,
+    "minor": 3,
+    "patch": 2,
+    "prerelease": null,
+    "released_at": "2026-12-05",
+    "summary": "Per-model AI thinking effort slider, Finance AI controls, upgrade prompts, gift expiry notices, and bot permission diagnostics.",
+    "changes": [
+      {
+        "type": "feat",
+        "scope": "ai",
+        "text": "Thinking effort slider and Finance AI model picker",
+        "desc": "Added a unified model and thinking effort selector with a draggable slider to web chat and Eiryn Finance Desk chat, while keeping structured chart and trade analysis on capable reasoning defaults.",
+        "timestamp": "2026-12-05T08:15:00Z"
+      },
+      {
+        "type": "feat",
+        "scope": "dashboard",
+        "text": "Upgrade prompts, gift expiry notices, and bot permission diagnostics",
+        "desc": "Added upgrade links across AI usage and limit panels, clearer Discord DM reminders when a gifted tier is about to expire, and a live Bot permissions diagnostics checklist on server dashboards.",
+        "timestamp": "2026-12-05T08:16:00Z"
+      },
+      {
+        "type": "fix",
+        "scope": "finance",
+        "text": "Live TV stream resolution in the Finance terminal",
+        "desc": "Fixed Bloomberg and CNBC live stream resolution in the Live TV drawer and added direct fallback links when an embedded stream is unavailable.",
+        "timestamp": "2026-12-05T08:17:00Z"
+      }
+    ]
+  },
+  {
     "version": "4.3.1",
     "major": 4,
     "minor": 3,
