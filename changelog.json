@@ -25,6 +25,13 @@
       {
         "type": "fix",
         "scope": "finance",
+        "text": "Feed timestamp normalization and Federal Register wire batch cap",
+        "desc": "Normalized date-only and future-dated news feed timestamps to ingest time and capped routine daily Federal Register filings so live breaking headlines stay at the top of the wire.",
+        "timestamp": "2026-12-05T14:18:00Z"
+      },
+      {
+        "type": "fix",
+        "scope": "finance",
         "text": "Risk Calculator prefill, Live TV fallback, and real-time connection status",
         "desc": "Fixed Fill Risk Calc so entry, stop loss, and take profit all populate together, loaded YouTube Live TV channel embeds immediately without waiting on video scraping, and synced Finance drawer live badges with the SSE connection state.",
         "timestamp": "2026-12-05T14:04:00Z"
