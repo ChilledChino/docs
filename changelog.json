@@ -25,6 +25,13 @@
       {
         "type": "fix",
         "scope": "finance",
+        "text": "Risk Calculator prefill, Live TV fallback, and real-time connection status",
+        "desc": "Fixed Fill Risk Calc so entry, stop loss, and take profit all populate together, loaded YouTube Live TV channel embeds immediately without waiting on video scraping, and synced Finance drawer live badges with the SSE connection state.",
+        "timestamp": "2026-12-05T14:04:00Z"
+      },
+      {
+        "type": "fix",
+        "scope": "finance",
         "text": "Live TV stream resolution in the Finance terminal",
         "desc": "Fixed Bloomberg and CNBC live stream resolution in the Live TV drawer and added direct fallback links when an embedded stream is unavailable.",
         "timestamp": "2026-12-05T08:17:00Z"
